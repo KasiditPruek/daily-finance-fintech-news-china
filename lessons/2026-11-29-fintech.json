@@ -1,0 +1,591 @@
+{
+  "date": "2026-11-29",
+  "category": "fintech",
+  "title_zh": "东盟和中日韩成立工作组，研究怎样让跨境数字支付更方便",
+  "title_en": "ASEAN, China, Japan and South Korea set up a working group to study how to make cross-border digital payments easier",
+  "paragraphs": [
+    {
+      "zh": "据移动支付网11月26日报道，东盟十国和中国、日本、韩国（简称“东盟+3”）的财政和央行副职官员在日本京都开了两天会。会议结束时，大家确认正式成立一个跨境数字支付工作组。",
+      "en": "According to a Mpaypass report on November 26, deputy-level finance and central bank officials from the ten ASEAN countries plus China, Japan and South Korea (known as \"ASEAN+3\") held a two-day meeting in Kyoto, Japan. At the end of the meeting, they confirmed the formal setting-up of a cross-border digital payments working group."
+    },
+    {
+      "zh": "这个工作组放在东盟与中日韩宏观经济研究办公室（AMRO）下面。AMRO是这个地区的一个经济研究机构，主要负责观察各成员的经济情况。",
+      "en": "The working group sits under the ASEAN+3 Macroeconomic Research Office (AMRO). AMRO is an economic research body for the region, mainly responsible for monitoring the economic situation of each member."
+    },
+    {
+      "zh": "现在，每个国家的数字支付系统大多是为本国用户建立的。工作组要研究怎样把这些系统连起来，让人们在这个地区跨国付款时更快、更方便。",
+      "en": "At present, most countries' digital payment systems were built for their own domestic users. The working group will study how to link these systems so that people can pay across borders in the region faster and more easily."
+    },
+    {
+      "zh": "另外，稳定币和数字货币发展得很快。工作组还会让各成员在管理方法上互相协调，减少跨境监管中的空白，也会讨论金融主权和数据保护等问题。",
+      "en": "In addition, stablecoins and digital currencies are growing quickly. The working group will also help members coordinate how they manage them, reduce gaps in cross-border regulation, and discuss issues such as financial sovereignty and data protection."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202611/26180634.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "东盟",
+      "pinyin": "Dōngméng",
+      "en": "ASEAN (Association of Southeast Asian Nations)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to set up; to establish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "工作组",
+      "pinyin": "gōngzuòzǔ",
+      "en": "working group",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "跨境",
+      "pinyin": "kuàjìng",
+      "en": "cross-border",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "数字支付",
+      "pinyin": "shùzì zhīfù",
+      "en": "digital payment",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to (据…报道 = according to a report by…)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "简称",
+      "pinyin": "jiǎnchēng",
+      "en": "to be called for short; abbreviation",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "财政",
+      "pinyin": "cáizhèng",
+      "en": "public finance (government finances)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "央行",
+      "pinyin": "yāngháng",
+      "en": "central bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "副职",
+      "pinyin": "fùzhí",
+      "en": "deputy post; deputy-level",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "官员",
+      "pinyin": "guānyuán",
+      "en": "official (government)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "京都",
+      "pinyin": "Jīngdū",
+      "en": "Kyoto (city in Japan)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "quèrèn",
+      "en": "to confirm",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "宏观经济",
+      "pinyin": "hóngguān jīngjì",
+      "en": "macroeconomy; macroeconomic",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "地区",
+      "pinyin": "dìqū",
+      "en": "region; area",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "institution; organisation",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "en": "mainly; main",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "观察",
+      "pinyin": "guānchá",
+      "en": "to observe; to monitor",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "成员",
+      "pinyin": "chéngyuán",
+      "en": "member",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "本国",
+      "pinyin": "běnguó",
+      "en": "one's own country; domestic",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "建立",
+      "pinyin": "jiànlì",
+      "en": "to build; to establish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "跨国",
+      "pinyin": "kuàguó",
+      "en": "cross-country; transnational",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "稳定币",
+      "pinyin": "wěndìngbì",
+      "en": "stablecoin",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "数字货币",
+      "pinyin": "shùzì huòbì",
+      "en": "digital currency",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "协调",
+      "pinyin": "xiétiáo",
+      "en": "to coordinate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "en": "regulation; to regulate and supervise",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "空白",
+      "pinyin": "kòngbái",
+      "en": "gap; blank",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "金融",
+      "pinyin": "jīnróng",
+      "en": "finance; financial",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "主权",
+      "pinyin": "zhǔquán",
+      "en": "sovereignty",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "跨境",
+      "pinyin": "kuàjìng",
+      "pos": "adjective / attributive",
+      "en": "cross-border",
+      "note": "跨 = to step across, 境 = border. Usually placed before a noun: 跨境支付 (cross-border payment), 跨境电商 (cross-border e-commerce), 跨境汇款 (cross-border remittance), 跨境监管.",
+      "examples": [
+        {
+          "zh": "这家公司的跨境支付业务今年增长很快。",
+          "py": "Zhè jiā gōngsī de kuàjìng zhīfù yèwù jīnnián zēngzhǎng hěn kuài.",
+          "en": "This company's cross-border payment business grew quickly this year."
+        },
+        {
+          "zh": "我在报告里把跨境交易和本地交易分开统计。",
+          "py": "Wǒ zài bàogào lǐ bǎ kuàjìng jiāoyì hé běndì jiāoyì fēnkāi tǒngjì.",
+          "en": "In my report I counted cross-border transactions and local transactions separately."
+        },
+        {
+          "zh": "我妈妈喜欢在跨境电商网站上买日本的东西。",
+          "py": "Wǒ māma xǐhuan zài kuàjìng diànshāng wǎngzhàn shang mǎi Rìběn de dōngxi.",
+          "en": "My mum likes buying Japanese products on cross-border e-commerce websites."
+        }
+      ]
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "pos": "verb / noun",
+      "en": "to regulate and supervise; regulation",
+      "note": "Used for government oversight of finance and business. Common: 金融监管, 监管部门 (regulator), 加强监管 (tighten regulation), 监管要求 (regulatory requirements).",
+      "examples": [
+        {
+          "zh": "监管部门要求支付公司保护好用户数据。",
+          "py": "Jiānguǎn bùmén yāoqiú zhīfù gōngsī bǎohù hǎo yònghù shùjù.",
+          "en": "Regulators require payment companies to protect user data well."
+        },
+        {
+          "zh": "新产品上线以前，我们要先确认它符合监管要求。",
+          "py": "Xīn chǎnpǐn shàngxiàn yǐqián, wǒmen yào xiān quèrèn tā fúhé jiānguǎn yāoqiú.",
+          "en": "Before a new product goes live, we first need to confirm it meets regulatory requirements."
+        },
+        {
+          "zh": "我弟弟说，妈妈对他玩手机的监管比银行还严格。",
+          "py": "Wǒ dìdi shuō, māma duì tā wán shǒujī de jiānguǎn bǐ yínháng hái yángé.",
+          "en": "My younger brother says Mum supervises his phone use more strictly than banks are regulated."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "中日韩",
+      "py": "Zhōng-Rì-Hán",
+      "en": "China, Japan and South Korea"
+    },
+    {
+      "w": "研究",
+      "py": "yánjiū",
+      "en": "to study; research"
+    },
+    {
+      "w": "怎样",
+      "py": "zěnyàng",
+      "en": "how"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to make; to let"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "方便",
+      "py": "fāngbiàn",
+      "en": "convenient; easy"
+    },
+    {
+      "w": "移动支付网",
+      "py": "Yídòng Zhīfù Wǎng",
+      "en": "Mpaypass (China Mobile Payment Network)"
+    },
+    {
+      "w": "11月26日",
+      "py": "shíyī yuè èrshíliù rì",
+      "en": "November 26"
+    },
+    {
+      "w": "十国",
+      "py": "shí guó",
+      "en": "ten countries"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "日本",
+      "py": "Rìběn",
+      "en": "Japan"
+    },
+    {
+      "w": "韩国",
+      "py": "Hánguó",
+      "en": "South Korea"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "possessive / modifying particle"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "开了",
+      "py": "kāi le",
+      "en": "held"
+    },
+    {
+      "w": "两天",
+      "py": "liǎng tiān",
+      "en": "two days"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "meeting; will"
+    },
+    {
+      "w": "会议",
+      "py": "huìyì",
+      "en": "meeting; conference"
+    },
+    {
+      "w": "结束",
+      "py": "jiéshù",
+      "en": "to end"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when; time"
+    },
+    {
+      "w": "大家",
+      "py": "dàjiā",
+      "en": "everyone"
+    },
+    {
+      "w": "正式",
+      "py": "zhèngshì",
+      "en": "formally; official"
+    },
+    {
+      "w": "一个",
+      "py": "yí ge",
+      "en": "one; a"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "放在",
+      "py": "fàng zài",
+      "en": "to put in; to place under"
+    },
+    {
+      "w": "与",
+      "py": "yǔ",
+      "en": "and"
+    },
+    {
+      "w": "研究办公室",
+      "py": "yánjiū bàngōngshì",
+      "en": "research office"
+    },
+    {
+      "w": "下面",
+      "py": "xiàmiàn",
+      "en": "under; below"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "经济",
+      "py": "jīngjì",
+      "en": "economy; economic"
+    },
+    {
+      "w": "负责",
+      "py": "fùzé",
+      "en": "to be responsible for"
+    },
+    {
+      "w": "各",
+      "py": "gè",
+      "en": "each"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "每个",
+      "py": "měi ge",
+      "en": "every"
+    },
+    {
+      "w": "国家",
+      "py": "guójiā",
+      "en": "country"
+    },
+    {
+      "w": "大多",
+      "py": "dàduō",
+      "en": "mostly"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "will; need to"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "particle: puts the object before the verb"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "连起来",
+      "py": "lián qǐlai",
+      "en": "to link up; to connect"
+    },
+    {
+      "w": "人们",
+      "py": "rénmen",
+      "en": "people"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "快",
+      "py": "kuài",
+      "en": "fast"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "发展",
+      "py": "fāzhǎn",
+      "en": "to develop; to grow"
+    },
+    {
+      "w": "得",
+      "py": "de",
+      "en": "particle linking verb and complement"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "management; to manage"
+    },
+    {
+      "w": "方法",
+      "py": "fāngfǎ",
+      "en": "method"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "on; in terms of"
+    },
+    {
+      "w": "互相",
+      "py": "hùxiāng",
+      "en": "each other; mutually"
+    },
+    {
+      "w": "减少",
+      "py": "jiǎnshǎo",
+      "en": "to reduce"
+    },
+    {
+      "w": "中",
+      "py": "zhōng",
+      "en": "in"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "讨论",
+      "py": "tǎolùn",
+      "en": "to discuss"
+    },
+    {
+      "w": "保护",
+      "py": "bǎohù",
+      "en": "protection; to protect"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; such as"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "issue; problem"
+    }
+  ]
+}
