@@ -1,0 +1,642 @@
+{
+  "date": "2026-11-30",
+  "category": "fintech",
+  "title_zh": "支付宝推出车载助手3.0，开车时说话就能付款",
+  "title_en": "Alipay launches In-Car Assistant 3.0: drivers can pay just by speaking",
+  "paragraphs": [
+    {
+      "zh": "11月27日，在广州车展上，支付宝发布了“车载助手3.0”。这是一个装在汽车里的AI助手，司机用说话的方式就能办很多日常小事。",
+      "en": "On November 27, at the Guangzhou Auto Show, Alipay released \"In-Car Assistant 3.0\". It is an AI assistant installed in the car, and drivers can take care of many small everyday tasks just by speaking."
+    },
+    {
+      "zh": "比如，司机想喝咖啡，可以直接告诉助手，助手会推荐附近的咖啡店，再帮司机下单。停车交费、加油、充电和走高速公路的费用，也都可以用这个办法完成。",
+      "en": "For example, if a driver wants a coffee, they can simply tell the assistant; it will recommend nearby coffee shops and then place the order for the driver. Paying for parking, refuelling, charging and highway tolls can all be done the same way."
+    },
+    {
+      "zh": "付钱的时候，司机不用拿出手机，只要用声音确认就可以了。这种方式叫“声纹支付”，系统会通过每个人不一样的声音来确认是不是本人。蚂蚁集团的APASS技术负责管理用户的账号和授权。",
+      "en": "When paying, the driver does not need to take out a phone; confirming by voice is enough. This is called \"voiceprint payment\": the system uses each person's unique voice to check whether it is really them. Ant Group's APASS technology manages users' accounts and authorisations."
+    },
+    {
+      "zh": "支付宝表示，它已经和80多个汽车品牌达成合作，其中有比亚迪、理想和奇瑞。支付宝还说，它的车载服务现在已经用在1800万辆智能汽车上。",
+      "en": "Alipay said it has reached cooperation agreements with more than 80 car brands, including BYD, Li Auto and Chery. Alipay also said its in-car services are now used in 18 million smart cars."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202611/29150101.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "推出",
+      "pinyin": "tuīchū",
+      "en": "to launch; to roll out",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "车载",
+      "pinyin": "chēzài",
+      "en": "in-car; vehicle-mounted",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "助手",
+      "pinyin": "zhùshǒu",
+      "en": "assistant",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "车展",
+      "pinyin": "chēzhǎn",
+      "en": "auto show",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to release; to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "装",
+      "pinyin": "zhuāng",
+      "en": "to install; to fit",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāngshì",
+      "en": "way; method",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "日常",
+      "pinyin": "rìcháng",
+      "en": "everyday; daily",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "推荐",
+      "pinyin": "tuījiàn",
+      "en": "to recommend",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "下单",
+      "pinyin": "xiàdān",
+      "en": "to place an order",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "交费",
+      "pinyin": "jiāofèi",
+      "en": "to pay a fee",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "充电",
+      "pinyin": "chōngdiàn",
+      "en": "to charge (a battery)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "费用",
+      "pinyin": "fèiyòng",
+      "en": "cost; fee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "quèrèn",
+      "en": "to confirm",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "声纹",
+      "pinyin": "shēngwén",
+      "en": "voiceprint",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "to pay; payment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "本人",
+      "pinyin": "běnrén",
+      "en": "oneself; the person in question",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "蚂蚁集团",
+      "pinyin": "Mǎyǐ Jítuán",
+      "en": "Ant Group (Alipay's parent company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "账号",
+      "pinyin": "zhànghào",
+      "en": "account (online)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "授权",
+      "pinyin": "shòuquán",
+      "en": "to authorise; authorisation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "品牌",
+      "pinyin": "pǐnpái",
+      "en": "brand",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "达成",
+      "pinyin": "dáchéng",
+      "en": "to reach (an agreement)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "合作",
+      "pinyin": "hézuò",
+      "en": "to cooperate; cooperation",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "比亚迪",
+      "pinyin": "Bǐyàdí",
+      "en": "BYD (Chinese carmaker)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "奇瑞",
+      "pinyin": "Qíruì",
+      "en": "Chery (Chinese carmaker)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "service",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "智能",
+      "pinyin": "zhìnéng",
+      "en": "smart; intelligent",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "支付宝",
+      "py": "Zhīfùbǎo",
+      "en": "Alipay"
+    },
+    {
+      "w": "开车",
+      "py": "kāichē",
+      "en": "to drive"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when; time"
+    },
+    {
+      "w": "说话",
+      "py": "shuōhuà",
+      "en": "to speak"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then; just"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of month)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "广州",
+      "py": "Guǎngzhōu",
+      "en": "Guangzhou"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "at; on"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "一个",
+      "py": "yí ge",
+      "en": "a; one"
+    },
+    {
+      "w": "汽车",
+      "py": "qìchē",
+      "en": "car"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "inside"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifier particle)"
+    },
+    {
+      "w": "司机",
+      "py": "sījī",
+      "en": "driver"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use; by means of"
+    },
+    {
+      "w": "办",
+      "py": "bàn",
+      "en": "to handle; to do"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "小事",
+      "py": "xiǎoshì",
+      "en": "small matter; little task"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "想",
+      "py": "xiǎng",
+      "en": "to want"
+    },
+    {
+      "w": "喝",
+      "py": "hē",
+      "en": "to drink"
+    },
+    {
+      "w": "咖啡",
+      "py": "kāfēi",
+      "en": "coffee"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "直接",
+      "py": "zhíjiē",
+      "en": "directly"
+    },
+    {
+      "w": "告诉",
+      "py": "gàosu",
+      "en": "to tell"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "附近",
+      "py": "fùjìn",
+      "en": "nearby"
+    },
+    {
+      "w": "咖啡店",
+      "py": "kāfēidiàn",
+      "en": "coffee shop"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then; again"
+    },
+    {
+      "w": "帮",
+      "py": "bāng",
+      "en": "to help"
+    },
+    {
+      "w": "停车",
+      "py": "tíngchē",
+      "en": "to park"
+    },
+    {
+      "w": "加油",
+      "py": "jiāyóu",
+      "en": "to refuel"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "走",
+      "py": "zǒu",
+      "en": "to go along; to take (a road)"
+    },
+    {
+      "w": "高速公路",
+      "py": "gāosù gōnglù",
+      "en": "highway; expressway"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "办法",
+      "py": "bànfǎ",
+      "en": "method; way"
+    },
+    {
+      "w": "完成",
+      "py": "wánchéng",
+      "en": "to complete"
+    },
+    {
+      "w": "付钱",
+      "py": "fùqián",
+      "en": "to pay money"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "不用",
+      "py": "búyòng",
+      "en": "need not"
+    },
+    {
+      "w": "拿出",
+      "py": "náchū",
+      "en": "to take out"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "只要",
+      "py": "zhǐyào",
+      "en": "as long as; only need"
+    },
+    {
+      "w": "声音",
+      "py": "shēngyīn",
+      "en": "voice; sound"
+    },
+    {
+      "w": "就可以了",
+      "py": "jiù kěyǐ le",
+      "en": "that's enough"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to be called"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "through; by means of"
+    },
+    {
+      "w": "每个人",
+      "py": "měi ge rén",
+      "en": "each person"
+    },
+    {
+      "w": "不一样",
+      "py": "bù yíyàng",
+      "en": "different"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "in order to"
+    },
+    {
+      "w": "是不是",
+      "py": "shì bu shì",
+      "en": "whether or not"
+    },
+    {
+      "w": "技术",
+      "py": "jìshù",
+      "en": "technology"
+    },
+    {
+      "w": "负责",
+      "py": "fùzé",
+      "en": "to be responsible for"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to state; to say"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more than"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(measure word)"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "there are; to have"
+    },
+    {
+      "w": "理想",
+      "py": "Lǐxiǎng",
+      "en": "Li Auto (car brand; literally 'ideal')"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "辆",
+      "py": "liàng",
+      "en": "(measure word for vehicles)"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "pos": "verb / noun",
+      "en": "to pay; payment",
+      "note": "More formal than 付钱; used in set terms like 移动支付 (mobile payment), 扫码支付 (QR-code payment), 支付方式 (payment method), 支付平台 (payment platform).",
+      "examples": [
+        {
+          "zh": "现在很多人出门不带钱包，只用手机支付。",
+          "py": "Xiànzài hěn duō rén chūmén bú dài qiánbāo, zhǐ yòng shǒujī zhīfù.",
+          "en": "Nowadays many people go out without a wallet and pay only with their phones."
+        },
+        {
+          "zh": "央行表示，今年移动支付的交易量继续增加。",
+          "py": "Yāngháng biǎoshì, jīnnián yídòng zhīfù de jiāoyìliàng jìxù zēngjiā.",
+          "en": "The central bank said mobile payment transaction volume kept rising this year."
+        },
+        {
+          "zh": "我们在看板上按支付方式统计每天的交易笔数。",
+          "py": "Wǒmen zài kànbǎn shang àn zhīfù fāngshì tǒngjì měitiān de jiāoyì bǐshù.",
+          "en": "On our dashboard we count daily transactions by payment method."
+        }
+      ]
+    },
+    {
+      "hanzi": "授权",
+      "pinyin": "shòuquán",
+      "pos": "verb / noun",
+      "en": "to authorise; authorisation",
+      "note": "Common in apps and banking: 用户授权 (user authorisation), 授权登录 (authorised login), 获得授权 (obtain authorisation), 取消授权 (revoke authorisation).",
+      "examples": [
+        {
+          "zh": "这个小程序需要你授权以后才能看到你的位置。",
+          "py": "Zhège xiǎochéngxù xūyào nǐ shòuquán yǐhòu cái néng kàndào nǐ de wèizhì.",
+          "en": "This mini-program can only see your location after you authorise it."
+        },
+        {
+          "zh": "银行必须先得到客户授权，才能查他的信用信息。",
+          "py": "Yínháng bìxū xiān dédào kèhù shòuquán, cái néng chá tā de xìnyòng xìnxī.",
+          "en": "A bank must get the customer's authorisation before checking their credit information."
+        },
+        {
+          "zh": "报告显示，上个月有百分之三十的新用户在授权这一步离开了。",
+          "py": "Bàogào xiǎnshì, shàng ge yuè yǒu bǎi fēn zhī sānshí de xīn yònghù zài shòuquán zhè yí bù líkāi le.",
+          "en": "The report shows that last month 30% of new users dropped off at the authorisation step."
+        }
+      ]
+    }
+  ]
+}
