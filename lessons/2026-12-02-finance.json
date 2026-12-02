@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-02",
+  "category": "finance",
+  "title_zh": "借钱买股票的门槛降低，第一天就有约573亿元净买入A股",
+  "title_en": "The bar for borrowing to buy stocks is lowered, and on day one about 57.3 billion yuan of net buying went into A-shares",
+  "paragraphs": [
+    {
+      "zh": "在中国，投资者可以先向证券公司借钱，再用借来的钱买股票，这叫“融资”。借钱以前，投资者要先交一部分自己的钱作为“保证金”。",
+      "en": "In China, investors can first borrow money from a securities company and then use the borrowed money to buy stocks; this is called \"margin financing\". Before borrowing, investors must first hand over part of their own money as a \"margin deposit\"."
+    },
+    {
+      "zh": "从11月30日开始，最低保证金比例从100%降到了80%，所以交80万元保证金，最多就能借到100万元。今年1月，这个比例曾经从80%提高到100%；11月22日公布的一组措施里，包括把它重新降回80%。",
+      "en": "Starting from November 30, the minimum margin ratio fell from 100% to 80%, so with a margin deposit of 800,000 yuan you can borrow up to 1 million yuan. In January this year, the ratio had been raised from 80% to 100%; a package of measures announced on November 22 included cutting it back to 80%."
+    },
+    {
+      "zh": "据第一财经12月1日报道，11月30日当天，投资者融资买入股票2741.50亿元，还款2168.85亿元，净买入572.65亿元，是2024年10月8日以后最多的一天。当天参与融资融券交易的投资者有54.02万人，比前一个交易日多了53.50%。",
+      "en": "According to a Yicai report on December 1, on November 30 investors bought 274.150 billion yuan of stocks with borrowed money and repaid 216.885 billion yuan, for net buying of 57.265 billion yuan — the most for any single day since October 8, 2024. That day, 540,200 investors took part in margin trading and short selling, 53.50% more than on the previous trading day."
+    },
+    {
+      "zh": "在31个申万一级行业里，有30个行业获得资金净买入，只有钢铁行业是净卖出；电子行业最多，净买入192.45亿元。同一天，上证指数上涨1.89%，创业板指数上涨4.02%。",
+      "en": "Of the 31 Shenwan level-one industries, 30 received net buying, and only the steel industry saw net selling; the electronics industry had the most, with net buying of 19.245 billion yuan. On the same day, the Shanghai Composite Index rose 1.89% and the ChiNext Index rose 4.02%."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103463137.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; share",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "门槛",
+      "pinyin": "ménkǎn",
+      "en": "threshold; entry bar",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "亿元",
+      "pinyin": "yì yuán",
+      "en": "hundred million yuan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "净",
+      "pinyin": "jìng",
+      "en": "net (after subtracting)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "买入",
+      "pinyin": "mǎirù",
+      "en": "to buy (in markets)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "A股",
+      "pinyin": "A gǔ",
+      "en": "A-shares (yuan-traded stocks on mainland exchanges)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "投资者",
+      "pinyin": "tóuzīzhě",
+      "en": "investor",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "证券公司",
+      "pinyin": "zhèngquàn gōngsī",
+      "en": "securities company; brokerage",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "融资",
+      "pinyin": "róngzī",
+      "en": "margin financing (borrowing to buy stocks); financing",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "作为",
+      "pinyin": "zuòwéi",
+      "en": "as; to serve as",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "保证金",
+      "pinyin": "bǎozhèngjīn",
+      "en": "margin deposit; security deposit",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "比例",
+      "pinyin": "bǐlì",
+      "en": "ratio; proportion",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "降",
+      "pinyin": "jiàng",
+      "en": "to fall; to lower",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "曾经",
+      "pinyin": "céngjīng",
+      "en": "once; at one time (in the past)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "措施",
+      "pinyin": "cuòshī",
+      "en": "measure; step",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "包括",
+      "pinyin": "bāokuò",
+      "en": "to include",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "当天",
+      "pinyin": "dàngtiān",
+      "en": "that same day",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "还款",
+      "pinyin": "huánkuǎn",
+      "en": "to repay a loan; repayment",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "参与",
+      "pinyin": "cānyù",
+      "en": "to take part in",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "融资融券",
+      "pinyin": "róngzī róngquàn",
+      "en": "margin trading and short selling",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "en": "trading; transaction",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "交易日",
+      "pinyin": "jiāoyìrì",
+      "en": "trading day",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "申万",
+      "pinyin": "Shēnwàn",
+      "en": "Shenwan (Shenwan Hongyuan, whose industry classification is widely used)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "en": "industry; sector",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "en": "funds; capital",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "钢铁",
+      "pinyin": "gāngtiě",
+      "en": "steel",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "卖出",
+      "pinyin": "màichū",
+      "en": "to sell (in markets)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "电子",
+      "pinyin": "diànzǐ",
+      "en": "electronics; electronic",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "上证指数",
+      "pinyin": "Shàngzhèng zhǐshù",
+      "en": "Shanghai Composite Index",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上涨",
+      "pinyin": "shàngzhǎng",
+      "en": "to rise (prices, indexes)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "创业板指数",
+      "pinyin": "Chuàngyèbǎn zhǐshù",
+      "en": "ChiNext Index (Shenzhen growth-company board)",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "借钱",
+      "py": "jiè qián",
+      "en": "to borrow money"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "降低",
+      "py": "jiàngdī",
+      "en": "to lower"
+    },
+    {
+      "w": "第一天",
+      "py": "dì yī tiān",
+      "en": "the first day"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "already; right away"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "there is; to have"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "from; towards"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then; again"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "借来",
+      "py": "jièlái",
+      "en": "borrowed"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to be called"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "must; need to"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to hand over; to pay"
+    },
+    {
+      "w": "一部分",
+      "py": "yí bùfen",
+      "en": "a part"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "one's own"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "最低",
+      "py": "zuì dī",
+      "en": "minimum; lowest"
+    },
+    {
+      "w": "到了",
+      "py": "dàole",
+      "en": "to (reach)"
+    },
+    {
+      "w": "所以",
+      "py": "suǒyǐ",
+      "en": "so; therefore"
+    },
+    {
+      "w": "万元",
+      "py": "wàn yuán",
+      "en": "ten thousand yuan"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "at most; the most"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "借到",
+      "py": "jièdào",
+      "en": "to manage to borrow"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to"
+    },
+    {
+      "w": "一组",
+      "py": "yì zǔ",
+      "en": "a set of; a package of"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(object marker)"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "重新",
+      "py": "chóngxīn",
+      "en": "again; anew"
+    },
+    {
+      "w": "回",
+      "py": "huí",
+      "en": "back"
+    },
+    {
+      "w": "第一财经",
+      "py": "Dì-yī Cáijīng",
+      "en": "Yicai (China Business Network)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; since"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "一天",
+      "py": "yì tiān",
+      "en": "one day"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "people"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "previous"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "one"
+    },
+    {
+      "w": "多了",
+      "py": "duōle",
+      "en": "more by"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(measure word)"
+    },
+    {
+      "w": "一级",
+      "py": "yījí",
+      "en": "level one; first-tier"
+    },
+    {
+      "w": "获得",
+      "py": "huòdé",
+      "en": "to receive; to get"
+    },
+    {
+      "w": "只有",
+      "py": "zhǐyǒu",
+      "en": "only"
+    },
+    {
+      "w": "同一天",
+      "py": "tóng yì tiān",
+      "en": "the same day"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "约",
+      "py": "yuē",
+      "en": "about; around"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "融资",
+      "pinyin": "róngzī",
+      "pos": "verb / noun",
+      "en": "to raise or borrow funds; (in stock markets) margin financing",
+      "note": "In stock news 融资 means borrowing from a broker to buy shares: 融资买入, 融资余额, 融资融券. In company news it means raising money: 完成融资, A轮融资, 融资成本.",
+      "examples": [
+        {
+          "zh": "昨天投资者融资买入了很多科技股。",
+          "py": "Zuótiān tóuzīzhě róngzī mǎirùle hěn duō kējìgǔ.",
+          "en": "Yesterday investors bought a lot of tech stocks with borrowed money."
+        },
+        {
+          "zh": "这家小公司刚完成了一轮融资，准备招聘更多员工。",
+          "py": "Zhè jiā xiǎo gōngsī gāng wánchéngle yì lún róngzī, zhǔnbèi zhāopìn gèng duō yuángōng.",
+          "en": "This small company has just finished a funding round and is getting ready to hire more staff."
+        },
+        {
+          "zh": "我朋友想开咖啡店，可是融资很难。",
+          "py": "Wǒ péngyou xiǎng kāi kāfēidiàn, kěshì róngzī hěn nán.",
+          "en": "My friend wants to open a café, but raising money is hard."
+        }
+      ]
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "pos": "noun / verb",
+      "en": "trade; transaction; to trade",
+      "note": "Common collocations: 交易日 (trading day), 交易额/成交额 (turnover), 外汇交易 (FX trading), 完成交易 (complete a deal), 网上交易 (online transaction).",
+      "examples": [
+        {
+          "zh": "今天是这个月最后一个交易日，股市下午三点收盘。",
+          "py": "Jīntiān shì zhège yuè zuìhòu yí gè jiāoyìrì, gǔshì xiàwǔ sān diǎn shōupán.",
+          "en": "Today is the last trading day of the month; the stock market closes at 3 p.m."
+        },
+        {
+          "zh": "这笔交易的金额超过了一百万元。",
+          "py": "Zhè bǐ jiāoyì de jīn'é chāoguòle yìbǎi wàn yuán.",
+          "en": "The amount of this transaction was over one million yuan."
+        },
+        {
+          "zh": "在网上买二手手机时，最好用平台交易，比较安全。",
+          "py": "Zài wǎngshàng mǎi èrshǒu shǒujī shí, zuìhǎo yòng píngtái jiāoyì, bǐjiào ānquán.",
+          "en": "When buying a second-hand phone online, it's best to trade through the platform; it's safer."
+        }
+      ]
+    }
+  ]
+}
