@@ -1,0 +1,863 @@
+{
+  "date": "2026-12-03",
+  "category": "fintech",
+  "title_zh": "两家协会约谈三十多家平台：不能默认给用户开通贷款",
+  "title_en": "Two associations summon over 30 platforms: loans must not be switched on for users by default",
+  "paragraphs": [
+    {
+      "zh": "中国互联网金融协会在12月2日对外宣布，它最近和中国支付清算协会在北京一起召开了一次约谈会，主题是网上营销金融产品。三十多家大型互联网平台和支付机构的负责人参加了会议，中国人民银行有关部门的人也到会指导。",
+      "en": "On December 2, the National Internet Finance Association of China announced that it had recently held a meeting in Beijing together with the Payment & Clearing Association of China to summon firms for talks. The topic was marketing financial products online. Heads of more than 30 large internet platforms and payment institutions attended, and people from the relevant departments of the People's Bank of China came to give guidance."
+    },
+    {
+      "zh": "今年4月，中国公布了一个新的管理办法，专门对在网上宣传和销售金融产品作出了规定。会议指出，一些机构还没有完全按照规定去做。例如，用户还没有同意，平台就先替他们开通了贷款，还把贷款放在付款方式的第一个。",
+      "en": "In April this year, China published new administrative measures that specifically set rules for promoting and selling financial products online. The meeting pointed out that some institutions have not yet fully followed the rules. For example, before users agreed, platforms switched on loans for them and put loans first among the payment methods."
+    },
+    {
+      "zh": "会议还提到了其他问题：关掉贷款服务的步骤太多；在订单页面和付款页面上，用户分不清哪个是普通付款，哪个是借钱；有的机构没有讲清楚产品是什么、由谁提供。另外，在“免密支付”中，用户的知情权和选择权没有得到足够的保护。免密支付是指在一定金额以内付款时，不需要再输入密码。",
+      "en": "The meeting also mentioned other problems: there are too many steps to turn off a loan service; on order pages and payment pages, users cannot tell which option is a normal payment and which is borrowing money; and some institutions do not explain clearly what the product is and who provides it. In addition, in \"password-free payment\", users' right to know and right to choose are not protected enough. Password-free payment means paying amounts under a certain limit without entering a password again."
+    },
+    {
+      "zh": "两家协会要求这些机构自己检查，写下每个问题怎么改、什么时候改完，再交整改报告。参会机构都表示接受。今后，协会会定期检查整改的结果，还会公布反面例子和违规机构的名单；对问题严重的机构，会交给金融管理部门处理。",
+      "en": "The two associations asked these institutions to check themselves, write down how each problem will be fixed and when the fix will be finished, and then hand in a rectification report. All the institutions at the meeting said they accept this. From now on, the associations will regularly check the results of the fixes, and will also publish negative examples and a list of institutions that broke the rules; institutions with serious problems will be handed over to financial regulators."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道（转载自北京商报）",
+    "name_en": "21st Century Business Herald (republished from Beijing Business Today)",
+    "url": "https://21jingji.com/article/20261202/herald/ea894510f9c87a99e1d4c468036ef7b7.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "协会",
+      "pinyin": "xiéhuì",
+      "en": "association",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "约谈",
+      "pinyin": "yuētán",
+      "en": "to summon for a talk (by a regulator or authority)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "平台",
+      "pinyin": "píngtái",
+      "en": "platform",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "默认",
+      "pinyin": "mòrèn",
+      "en": "by default; to default to",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "开通",
+      "pinyin": "kāitōng",
+      "en": "to activate, to switch on (a service)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "en": "loan; to lend/borrow money",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中国互联网金融协会",
+      "pinyin": "Zhōngguó Hùliánwǎng Jīnróng Xiéhuì",
+      "en": "National Internet Finance Association of China (NIFA)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "宣布",
+      "pinyin": "xuānbù",
+      "en": "to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中国支付清算协会",
+      "pinyin": "Zhōngguó Zhīfù Qīngsuàn Xiéhuì",
+      "en": "Payment & Clearing Association of China (PCAC)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "召开",
+      "pinyin": "zhàokāi",
+      "en": "to hold (a meeting)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "主题",
+      "pinyin": "zhǔtí",
+      "en": "topic, theme",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "营销",
+      "pinyin": "yíngxiāo",
+      "en": "marketing; to market",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "金融",
+      "pinyin": "jīnróng",
+      "en": "finance; financial",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "大型",
+      "pinyin": "dàxíng",
+      "en": "large-scale, large",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "institution, organisation",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "en": "person in charge, head",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (PBOC, the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "en": "relevant, related",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "到会",
+      "pinyin": "dàohuì",
+      "en": "to attend a meeting",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "指导",
+      "pinyin": "zhǐdǎo",
+      "en": "to guide; guidance",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to publish, to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "宣传",
+      "pinyin": "xuānchuán",
+      "en": "to promote, to advertise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "销售",
+      "pinyin": "xiāoshòu",
+      "en": "to sell; sales",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "作出",
+      "pinyin": "zuòchū",
+      "en": "to make (a decision, rule, etc.)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "指出",
+      "pinyin": "zhǐchū",
+      "en": "to point out",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "替",
+      "pinyin": "tì",
+      "en": "for, on behalf of; to replace",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "提到",
+      "pinyin": "tídào",
+      "en": "to mention",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "步骤",
+      "pinyin": "bùzhòu",
+      "en": "step (in a process)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "订单",
+      "pinyin": "dìngdān",
+      "en": "order (for goods)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "页面",
+      "pinyin": "yèmiàn",
+      "en": "(web/app) page",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "免密支付",
+      "pinyin": "miǎnmì zhīfù",
+      "en": "password-free payment",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "知情权",
+      "pinyin": "zhīqíngquán",
+      "en": "right to know (be informed)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "选择权",
+      "pinyin": "xuǎnzéquán",
+      "en": "right to choose",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "足够",
+      "pinyin": "zúgòu",
+      "en": "enough, sufficient",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "金额",
+      "pinyin": "jīn'é",
+      "en": "amount of money",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "以内",
+      "pinyin": "yǐnèi",
+      "en": "within, under (a limit)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "输入",
+      "pinyin": "shūrù",
+      "en": "to enter, to input",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "整改",
+      "pinyin": "zhěnggǎi",
+      "en": "rectification; to rectify (fix problems)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报告",
+      "pinyin": "bàogào",
+      "en": "report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "参会",
+      "pinyin": "cānhuì",
+      "en": "to attend a meeting",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "今后",
+      "pinyin": "jīnhòu",
+      "en": "from now on, in future",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "定期",
+      "pinyin": "dìngqī",
+      "en": "regularly, at fixed intervals",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "反面",
+      "pinyin": "fǎnmiàn",
+      "en": "negative (example); reverse side",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "违规",
+      "pinyin": "wéiguī",
+      "en": "to break the rules; rule-breaking",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "名单",
+      "pinyin": "míngdān",
+      "en": "list (of names)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔlǐ",
+      "en": "to handle, to deal with",
+      "hsk": "HSK 5"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "默认",
+      "pinyin": "mòrèn",
+      "pos": "verb / adverb",
+      "en": "to default to; by default",
+      "note": "Common: 默认设置 (default settings), 默认开通 (switched on by default), 默认勾选 (pre-ticked box), 默认选项 (default option).",
+      "examples": [
+        {
+          "zh": "监管部门要求平台不能默认给用户开通贷款。",
+          "py": "Jiānguǎn bùmén yāoqiú píngtái bù néng mòrèn gěi yònghù kāitōng dàikuǎn.",
+          "en": "Regulators require platforms not to switch on loans for users by default."
+        },
+        {
+          "zh": "这个手机的默认语言是英文，我改成了中文。",
+          "py": "Zhège shǒujī de mòrèn yǔyán shì Yīngwén, wǒ gǎi chéng le Zhōngwén.",
+          "en": "This phone's default language is English; I changed it to Chinese."
+        },
+        {
+          "zh": "我们发现，把默认选项改了以后，转化率提高了不少。",
+          "py": "Wǒmen fāxiàn, bǎ mòrèn xuǎnxiàng gǎi le yǐhòu, zhuǎnhuàlǜ tígāo le bù shǎo.",
+          "en": "We found that after changing the default option, the conversion rate went up quite a bit."
+        }
+      ]
+    },
+    {
+      "hanzi": "开通",
+      "pinyin": "kāitōng",
+      "pos": "verb",
+      "en": "to activate, to open (a service or account)",
+      "note": "Common: 开通账户 (open an account), 开通服务 (activate a service), 开通网上银行 (activate online banking); opposite: 关闭 (switch off).",
+      "examples": [
+        {
+          "zh": "用户在手机上就能开通数字人民币钱包。",
+          "py": "Yònghù zài shǒujī shang jiù néng kāitōng shùzì rénmínbì qiánbāo.",
+          "en": "Users can open a digital yuan wallet right on their phones."
+        },
+        {
+          "zh": "我昨天去银行开通了网上银行。",
+          "py": "Wǒ zuótiān qù yínháng kāitōng le wǎngshàng yínháng.",
+          "en": "Yesterday I went to the bank and activated online banking."
+        },
+        {
+          "zh": "上个月新开通这项服务的商户比九月多了百分之二十。",
+          "py": "Shàng ge yuè xīn kāitōng zhè xiàng fúwù de shānghù bǐ Jiǔyuè duō le bǎi fēn zhī èrshí.",
+          "en": "Last month, 20% more merchants activated this service than in September."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "w": "对外",
+      "py": "duìwài",
+      "en": "publicly, to the outside"
+    },
+    {
+      "w": "一个",
+      "py": "yí ge",
+      "en": "a, one"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "专门",
+      "py": "zhuānmén",
+      "en": "specifically"
+    },
+    {
+      "w": "两家",
+      "py": "liǎng jiā",
+      "en": "two (organisations)"
+    },
+    {
+      "w": "三十",
+      "py": "sānshí",
+      "en": "thirty"
+    },
+    {
+      "w": "多家",
+      "py": "duō jiā",
+      "en": "more than … (companies)"
+    },
+    {
+      "w": "不能",
+      "py": "bù néng",
+      "en": "cannot, must not"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "for, to"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and, with"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in, at"
+    },
+    {
+      "w": "北京",
+      "py": "Běijīng",
+      "en": "Beijing"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "一次",
+      "py": "yí cì",
+      "en": "one time, once"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "meeting; will"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "网上",
+      "py": "wǎngshàng",
+      "en": "online"
+    },
+    {
+      "w": "互联网",
+      "py": "hùliánwǎng",
+      "en": "internet"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "参加",
+      "py": "cānjiā",
+      "en": "to attend, to take part"
+    },
+    {
+      "w": "会议",
+      "py": "huìyì",
+      "en": "meeting"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person, people"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "administration, management"
+    },
+    {
+      "w": "办法",
+      "py": "bànfǎ",
+      "en": "measures, method"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "regarding, toward"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rules, regulations"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "still, also"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not (yet)"
+    },
+    {
+      "w": "完全",
+      "py": "wánquán",
+      "en": "completely, fully"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "去",
+      "py": "qù",
+      "en": "to go; (to do)"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do"
+    },
+    {
+      "w": "例如",
+      "py": "lìrú",
+      "en": "for example"
+    },
+    {
+      "w": "同意",
+      "py": "tóngyì",
+      "en": "to agree"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then, already"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first, beforehand"
+    },
+    {
+      "w": "他们",
+      "py": "tāmen",
+      "en": "they, them"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(object marker)"
+    },
+    {
+      "w": "放在",
+      "py": "fàng zài",
+      "en": "to put in/on"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay; payment"
+    },
+    {
+      "w": "方式",
+      "py": "fāngshì",
+      "en": "method, way"
+    },
+    {
+      "w": "第一个",
+      "py": "dì-yī ge",
+      "en": "the first one"
+    },
+    {
+      "w": "其他",
+      "py": "qítā",
+      "en": "other"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "关掉",
+      "py": "guāndiào",
+      "en": "to turn off"
+    },
+    {
+      "w": "服务",
+      "py": "fúwù",
+      "en": "service"
+    },
+    {
+      "w": "太",
+      "py": "tài",
+      "en": "too"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "many, much"
+    },
+    {
+      "w": "上",
+      "py": "shang",
+      "en": "on"
+    },
+    {
+      "w": "分不清",
+      "py": "fēn bu qīng",
+      "en": "cannot tell apart"
+    },
+    {
+      "w": "哪个",
+      "py": "nǎge",
+      "en": "which one"
+    },
+    {
+      "w": "普通",
+      "py": "pǔtōng",
+      "en": "ordinary, normal"
+    },
+    {
+      "w": "借钱",
+      "py": "jiè qián",
+      "en": "to borrow money"
+    },
+    {
+      "w": "有的",
+      "py": "yǒude",
+      "en": "some"
+    },
+    {
+      "w": "讲清楚",
+      "py": "jiǎng qīngchu",
+      "en": "to explain clearly"
+    },
+    {
+      "w": "什么",
+      "py": "shénme",
+      "en": "what"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by"
+    },
+    {
+      "w": "谁",
+      "py": "shéi",
+      "en": "who"
+    },
+    {
+      "w": "提供",
+      "py": "tígōng",
+      "en": "to provide"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "中",
+      "py": "zhōng",
+      "en": "in, within"
+    },
+    {
+      "w": "得到",
+      "py": "dédào",
+      "en": "to get, to receive"
+    },
+    {
+      "w": "保护",
+      "py": "bǎohù",
+      "en": "protection; to protect"
+    },
+    {
+      "w": "指",
+      "py": "zhǐ",
+      "en": "to refer to, to mean"
+    },
+    {
+      "w": "一定",
+      "py": "yídìng",
+      "en": "certain, fixed"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when"
+    },
+    {
+      "w": "不需要",
+      "py": "bù xūyào",
+      "en": "not need"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "again"
+    },
+    {
+      "w": "密码",
+      "py": "mìmǎ",
+      "en": "password"
+    },
+    {
+      "w": "要求",
+      "py": "yāoqiú",
+      "en": "to require, to ask"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself"
+    },
+    {
+      "w": "检查",
+      "py": "jiǎnchá",
+      "en": "to check, to inspect"
+    },
+    {
+      "w": "写下",
+      "py": "xiěxià",
+      "en": "to write down"
+    },
+    {
+      "w": "每个",
+      "py": "měi ge",
+      "en": "each, every"
+    },
+    {
+      "w": "怎么",
+      "py": "zěnme",
+      "en": "how"
+    },
+    {
+      "w": "改",
+      "py": "gǎi",
+      "en": "to fix, to change"
+    },
+    {
+      "w": "什么时候",
+      "py": "shénme shíhou",
+      "en": "when"
+    },
+    {
+      "w": "改完",
+      "py": "gǎi wán",
+      "en": "to finish fixing"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to hand in"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say, to express"
+    },
+    {
+      "w": "接受",
+      "py": "jiēshòu",
+      "en": "to accept"
+    },
+    {
+      "w": "结果",
+      "py": "jiéguǒ",
+      "en": "result"
+    },
+    {
+      "w": "例子",
+      "py": "lìzi",
+      "en": "example"
+    },
+    {
+      "w": "严重",
+      "py": "yánzhòng",
+      "en": "serious"
+    },
+    {
+      "w": "交给",
+      "py": "jiāo gěi",
+      "en": "to hand over to"
+    }
+  ]
+}
