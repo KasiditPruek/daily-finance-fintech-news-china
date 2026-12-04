@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-04",
+  "category": "finance",
+  "title_zh": "人民币中间价升到6.7052，是四年多来最高",
+  "title_en": "The yuan's central parity rate rises to 6.7052, its highest in over four years",
+  "paragraphs": [
+    {
+      "zh": "12月3日，人民币对美元的中间价是6.7052，比前一天升了27个基点。这是2022年7月以来，人民币中间价最高的一天。",
+      "en": "On December 3, the yuan's central parity rate against the US dollar was 6.7052, up 27 basis points from the day before. This was the yuan's highest central parity rate since July 2022."
+    },
+    {
+      "zh": "中间价由中国外汇交易中心在每个交易日早上公布，是当天市场交易的一个参考价格。一个基点等于0.0001。这个数字越小，一美元能换到的人民币就越少，也就是说人民币变得更值钱了。",
+      "en": "The central parity rate is published by the China Foreign Exchange Trade System every trading-day morning, and it is a reference price for that day's market trading. One basis point equals 0.0001. The smaller this number, the less yuan one US dollar can buy — in other words, the yuan has become more valuable."
+    },
+    {
+      "zh": "同一天下午4点半，境内市场上人民币对美元的收盘价是6.6593，和前一天相比只差3个基点。当天美元指数也比较强，盘中最高到了105.02。",
+      "en": "At 4:30 p.m. the same day, the onshore market's closing price for the yuan against the US dollar was 6.6593, only 3 basis points different from the day before. The US dollar index was also fairly strong that day, reaching as high as 105.02 during trading."
+    },
+    {
+      "zh": "11月初，中国人民银行宣布把外汇存款准备金率从4%提高到6%，11月15日开始执行。这是央行五年来第一次使用这个工具。官方数据显示，今年10月银行结汇2702亿美元，售汇2152亿美元，结汇比售汇多550亿美元。",
+      "en": "In early November, the People's Bank of China announced that it would raise the foreign-currency deposit reserve ratio from 4% to 6%, starting on November 15. It was the first time in five years that the central bank had used this tool. Official data show that in October this year, banks bought 270.2 billion US dollars in foreign currency from clients and sold 215.2 billion US dollars to clients, so purchases were 55 billion US dollars more than sales."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103466842.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "RMB, Chinese yuan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中间价",
+      "pinyin": "zhōngjiānjià",
+      "en": "central parity rate (the official daily reference rate)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "升",
+      "pinyin": "shēng",
+      "en": "to rise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "美元",
+      "pinyin": "Měiyuán",
+      "en": "US dollar",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基点",
+      "pinyin": "jīdiǎn",
+      "en": "basis point (0.01%; for exchange rates, 0.0001)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国外汇交易中心",
+      "pinyin": "Zhōngguó Wàihuì Jiāoyì Zhōngxīn",
+      "en": "China Foreign Exchange Trade System (CFETS)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "交易日",
+      "pinyin": "jiāoyìrì",
+      "en": "trading day",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to publish, to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "en": "trading; transaction",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "参考",
+      "pinyin": "cānkǎo",
+      "en": "reference; to refer to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "也就是说",
+      "pinyin": "yě jiù shì shuō",
+      "en": "in other words; that is to say",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "值钱",
+      "pinyin": "zhíqián",
+      "en": "valuable, worth a lot",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "境内",
+      "pinyin": "jìngnèi",
+      "en": "onshore; within the country's borders",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "收盘价",
+      "pinyin": "shōupánjià",
+      "en": "closing price",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "美元指数",
+      "pinyin": "Měiyuán zhǐshù",
+      "en": "US dollar index",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "盘中",
+      "pinyin": "pánzhōng",
+      "en": "during trading (intraday)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (PBOC, the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "宣布",
+      "pinyin": "xuānbù",
+      "en": "to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "外汇",
+      "pinyin": "wàihuì",
+      "en": "foreign exchange; foreign currency",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "en": "deposit (money in a bank)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "准备金率",
+      "pinyin": "zhǔnbèijīnlǜ",
+      "en": "reserve requirement ratio",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "执行",
+      "pinyin": "zhíxíng",
+      "en": "to carry out; to put into effect",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "央行",
+      "pinyin": "yāngháng",
+      "en": "central bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "工具",
+      "pinyin": "gōngjù",
+      "en": "tool; (policy) instrument",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "官方",
+      "pinyin": "guānfāng",
+      "en": "official",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "显示",
+      "pinyin": "xiǎnshì",
+      "en": "to show",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "结汇",
+      "pinyin": "jiéhuì",
+      "en": "FX settlement (banks buying foreign currency from clients for yuan)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "售汇",
+      "pinyin": "shòuhuì",
+      "en": "FX sale (banks selling foreign currency to clients)",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; reaching"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "四年",
+      "py": "sì nián",
+      "en": "four years"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more than; more"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "(since …) up to now"
+    },
+    {
+      "w": "最高",
+      "py": "zuì gāo",
+      "en": "highest"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "3日",
+      "py": "sān rì",
+      "en": "the 3rd (day of the month)"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "against; to"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / descriptive particle)"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "compared with"
+    },
+    {
+      "w": "前一天",
+      "py": "qián yì tiān",
+      "en": "the day before"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "27个",
+      "py": "èrshíqī gè",
+      "en": "27 (with measure word)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "2022年",
+      "py": "èr líng èr èr nián",
+      "en": "the year 2022"
+    },
+    {
+      "w": "7月",
+      "py": "qī yuè",
+      "en": "July"
+    },
+    {
+      "w": "以来",
+      "py": "yǐlái",
+      "en": "since"
+    },
+    {
+      "w": "一天",
+      "py": "yì tiān",
+      "en": "one day"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "每个",
+      "py": "měi gè",
+      "en": "every"
+    },
+    {
+      "w": "早上",
+      "py": "zǎoshang",
+      "en": "morning"
+    },
+    {
+      "w": "当天",
+      "py": "dàngtiān",
+      "en": "that same day"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "one; a"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "等于",
+      "py": "děngyú",
+      "en": "to equal"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "number"
+    },
+    {
+      "w": "越",
+      "py": "yuè",
+      "en": "the more …"
+    },
+    {
+      "w": "小",
+      "py": "xiǎo",
+      "en": "small"
+    },
+    {
+      "w": "一美元",
+      "py": "yì Měiyuán",
+      "en": "one US dollar"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "换",
+      "py": "huàn",
+      "en": "to exchange"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "few, little"
+    },
+    {
+      "w": "变得",
+      "py": "biàn de",
+      "en": "to become"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "同一天",
+      "py": "tóng yì tiān",
+      "en": "the same day"
+    },
+    {
+      "w": "下午",
+      "py": "xiàwǔ",
+      "en": "afternoon"
+    },
+    {
+      "w": "4点半",
+      "py": "sì diǎn bàn",
+      "en": "half past four"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "on"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "with; and"
+    },
+    {
+      "w": "相比",
+      "py": "xiāngbǐ",
+      "en": "compared with"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "差",
+      "py": "chà",
+      "en": "to differ by"
+    },
+    {
+      "w": "3个",
+      "py": "sān gè",
+      "en": "3 (with measure word)"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "fairly, relatively"
+    },
+    {
+      "w": "强",
+      "py": "qiáng",
+      "en": "strong"
+    },
+    {
+      "w": "11月",
+      "py": "shíyī yuè",
+      "en": "November"
+    },
+    {
+      "w": "初",
+      "py": "chū",
+      "en": "beginning (of a period)"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(object-marking particle)"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise"
+    },
+    {
+      "w": "15日",
+      "py": "shíwǔ rì",
+      "en": "the 15th (day of the month)"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "五年",
+      "py": "wǔ nián",
+      "en": "five years"
+    },
+    {
+      "w": "第一次",
+      "py": "dì-yī cì",
+      "en": "the first time"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "10月",
+      "py": "shí yuè",
+      "en": "October"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "中间价",
+      "pinyin": "zhōngjiānjià",
+      "pos": "noun",
+      "en": "central parity rate; official daily reference rate",
+      "note": "Used for the yuan's daily official rate: 人民币中间价, 中间价上调 / 下调 (the midpoint is set stronger/weaker), 中间价报6.70.",
+      "examples": [
+        {
+          "zh": "今天人民币中间价又上调了，很多人都在讨论。",
+          "py": "Jīntiān Rénmínbì zhōngjiānjià yòu shàngtiáo le, hěn duō rén dōu zài tǎolùn.",
+          "en": "The yuan's central parity rate was raised again today, and many people are discussing it."
+        },
+        {
+          "zh": "我出国旅行前，先看了一下美元的中间价。",
+          "py": "Wǒ chūguó lǚxíng qián, xiān kàn le yíxià Měiyuán de zhōngjiānjià.",
+          "en": "Before travelling abroad, I first checked the US dollar's central parity rate."
+        },
+        {
+          "zh": "公司每天早上用中间价来计算外币收入。",
+          "py": "Gōngsī měitiān zǎoshang yòng zhōngjiānjià lái jìsuàn wàibì shōurù.",
+          "en": "Every morning the company uses the central parity rate to calculate its foreign-currency income."
+        }
+      ]
+    },
+    {
+      "hanzi": "外汇",
+      "pinyin": "wàihuì",
+      "pos": "noun",
+      "en": "foreign exchange; foreign currency",
+      "note": "Common collocations: 外汇市场 (FX market), 外汇储备 (FX reserves), 外汇存款 (foreign-currency deposits), 买卖外汇 (buy and sell FX).",
+      "examples": [
+        {
+          "zh": "中国的外汇储备上个月增加了。",
+          "py": "Zhōngguó de wàihuì chǔbèi shàng ge yuè zēngjiā le.",
+          "en": "China's foreign-exchange reserves increased last month."
+        },
+        {
+          "zh": "去日本以前，我在银行换了一些外汇。",
+          "py": "Qù Rìběn yǐqián, wǒ zài yínháng huàn le yìxiē wàihuì.",
+          "en": "Before going to Japan, I exchanged some foreign currency at the bank."
+        },
+        {
+          "zh": "他在银行负责外汇业务，每天都很忙。",
+          "py": "Tā zài yínháng fùzé wàihuì yèwù, měitiān dōu hěn máng.",
+          "en": "He is in charge of foreign-exchange business at the bank and is busy every day."
+        }
+      ]
+    }
+  ]
+}
