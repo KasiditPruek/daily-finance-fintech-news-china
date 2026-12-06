@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-06",
+  "category": "finance",
+  "title_zh": "几家地方小银行把定期存款利率调低了",
+  "title_en": "Several local small banks have lowered their fixed-term deposit rates",
+  "paragraphs": [
+    {
+      "zh": "据央视财经报道，最近又有几家地方上的中小银行调低了存款利率。这次调整既有三个月、半年这样的短期存款，也有三年、五年这样的长期存款。",
+      "en": "According to CCTV Finance, several more local small and medium-sized banks have recently lowered their deposit rates. This round of changes covers both short-term deposits, such as three months or half a year, and long-term deposits, such as three or five years."
+    },
+    {
+      "zh": "江苏银行在北京把三年定期存款的最高利率从1.75%调到1.6%，五年定期存款的最高利率从1.6%调到1.5%。同时，三年定期存款的起存金额从5万元减少到1万元。",
+      "en": "In Beijing, Bank of Jiangsu changed the highest rate on three-year fixed deposits from 1.75% to 1.6%, and the highest rate on five-year fixed deposits from 1.6% to 1.5%. At the same time, the minimum amount for a three-year fixed deposit was reduced from 50,000 yuan to 10,000 yuan."
+    },
+    {
+      "zh": "辽宁振兴银行从12月4日开始用新的利率。三个月存款的利率变成1.05%，半年存款变成1.20%，都下调了20个基点；一年存款变成1.45%，下调了5个基点；两年、三年和五年存款都变成1.55%。一个基点就是0.01个百分点。",
+      "en": "Liaoning Zhenxing Bank began using its new rates on December 4. The rate on three-month deposits became 1.05% and on half-year deposits 1.20%, both cut by 20 basis points; one-year deposits became 1.45%, a cut of 5 basis points; and two-year, three-year and five-year deposits all became 1.55%. One basis point is 0.01 percentage points."
+    },
+    {
+      "zh": "一些村镇银行也降低了利率。比如，上海松江富明村镇银行从11月20日起，把三个月和半年存款的利率都降低了5个基点，变成1.15%和1.35%。这家银行表示，调整的原因包括LPR、市场利率的变化和自己产品结构的调整。",
+      "en": "Some village and township banks have also lowered their rates. For example, from November 20, Shanghai Songjiang Fuming Village Bank cut its rates on three-month and half-year deposits by 5 basis points each, to 1.15% and 1.35%. The bank said the reasons for the change include the LPR, changes in market interest rates and adjustments to its own product structure."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://m.21jingji.com/article/20261205/herald/4e845218444aeb6c8383ac11f2bc583d.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "定期",
+      "pinyin": "dìngqī",
+      "en": "fixed-term; regular",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "en": "bank deposit; savings",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "调低",
+      "pinyin": "tiáodī",
+      "en": "to lower, to adjust downward",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "report; to report (news)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中小银行",
+      "pinyin": "zhōngxiǎo yínháng",
+      "en": "small and medium-sized banks",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "en": "adjustment; to adjust",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "既",
+      "pinyin": "jì",
+      "en": "both… (and…), used in 既…也…",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "短期",
+      "pinyin": "duǎnqī",
+      "en": "short-term",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "长期",
+      "pinyin": "chángqī",
+      "en": "long-term",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "起存金额",
+      "pinyin": "qǐcún jīn'é",
+      "en": "minimum deposit amount",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "下调",
+      "pinyin": "xiàtiáo",
+      "en": "to cut, to lower (a rate or price)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "基点",
+      "pinyin": "jīdiǎn",
+      "en": "basis point (0.01 percentage points)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "en": "percentage point",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "村镇银行",
+      "pinyin": "cūnzhèn yínháng",
+      "en": "village and township bank (small rural bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "包括",
+      "pinyin": "bāokuò",
+      "en": "to include",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "结构",
+      "pinyin": "jiégòu",
+      "en": "structure",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "several"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "地方",
+      "py": "dìfang",
+      "en": "local; place"
+    },
+    {
+      "w": "小",
+      "py": "xiǎo",
+      "en": "small"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(marks the object before the verb)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(marks a completed action or change)"
+    },
+    {
+      "w": "央视财经",
+      "py": "Yāngshì Cáijīng",
+      "en": "CCTV Finance (state TV finance channel)"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "又",
+      "py": "yòu",
+      "en": "again, more"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "there are; to have"
+    },
+    {
+      "w": "地方上",
+      "py": "dìfang shang",
+      "en": "at the local level"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifying particle)"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "半年",
+      "py": "bàn nián",
+      "en": "half a year"
+    },
+    {
+      "w": "这样",
+      "py": "zhèyàng",
+      "en": "like this, such"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "五",
+      "py": "wǔ",
+      "en": "five"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "江苏银行",
+      "py": "Jiāngsū Yínháng",
+      "en": "Bank of Jiangsu"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in, at"
+    },
+    {
+      "w": "北京",
+      "py": "Běijīng",
+      "en": "Beijing"
+    },
+    {
+      "w": "最高",
+      "py": "zuì gāo",
+      "en": "highest"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "调到",
+      "py": "tiáo dào",
+      "en": "to adjust to"
+    },
+    {
+      "w": "同时",
+      "py": "tóngshí",
+      "en": "at the same time"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency)"
+    },
+    {
+      "w": "减少",
+      "py": "jiǎnshǎo",
+      "en": "to reduce"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to"
+    },
+    {
+      "w": "辽宁振兴银行",
+      "py": "Liáoníng Zhènxīng Yínháng",
+      "en": "Liaoning Zhenxing Bank"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (date)"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to begin"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all, both"
+    },
+    {
+      "w": "变成",
+      "py": "biànchéng",
+      "en": "to become"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "就是",
+      "py": "jiù shì",
+      "en": "is exactly, means"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "降低",
+      "py": "jiàngdī",
+      "en": "to lower"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "上海",
+      "py": "Shànghǎi",
+      "en": "Shanghai"
+    },
+    {
+      "w": "松江",
+      "py": "Sōngjiāng",
+      "en": "Songjiang (district of Shanghai)"
+    },
+    {
+      "w": "富明",
+      "py": "Fùmíng",
+      "en": "Fuming (bank name)"
+    },
+    {
+      "w": "起",
+      "py": "qǐ",
+      "en": "starting from"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say, to state"
+    },
+    {
+      "w": "原因",
+      "py": "yuányīn",
+      "en": "reason"
+    },
+    {
+      "w": "变化",
+      "py": "biànhuà",
+      "en": "change"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "own, oneself"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "pos": "noun",
+      "en": "interest rate",
+      "note": "Very common in finance news: 存款利率 (deposit rate), 贷款利率 (loan rate), 下调利率 / 上调利率 (cut / raise rates), 利率下降 (rates fall).",
+      "examples": [
+        {
+          "zh": "很多银行这个月下调了存款利率。",
+          "py": "Hěn duō yínháng zhège yuè xiàtiáo le cúnkuǎn lìlǜ.",
+          "en": "Many banks cut their deposit rates this month."
+        },
+        {
+          "zh": "买房以前，我比较了几家银行的贷款利率。",
+          "py": "Mǎi fáng yǐqián, wǒ bǐjiào le jǐ jiā yínháng de dàikuǎn lìlǜ.",
+          "en": "Before buying a flat, I compared the loan rates of several banks."
+        },
+        {
+          "zh": "利率低的时候，有的人更愿意买基金。",
+          "py": "Lìlǜ dī de shíhou, yǒu de rén gèng yuànyì mǎi jījīn.",
+          "en": "When interest rates are low, some people prefer to buy funds."
+        }
+      ]
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "pos": "noun / verb",
+      "en": "bank deposit, savings; to deposit money",
+      "note": "定期存款 (fixed-term deposit), 活期存款 (demand deposit), 存款利率 (deposit rate), 吸收存款 (to take in deposits).",
+      "examples": [
+        {
+          "zh": "我把一部分工资放在三年定期存款里。",
+          "py": "Wǒ bǎ yí bùfen gōngzī fàng zài sān nián dìngqī cúnkuǎn lǐ.",
+          "en": "I keep part of my salary in a three-year fixed deposit."
+        },
+        {
+          "zh": "今年这家银行的存款增加了百分之八。",
+          "py": "Jīnnián zhè jiā yínháng de cúnkuǎn zēngjiā le bǎi fēn zhī bā.",
+          "en": "This bank's deposits grew by 8% this year."
+        },
+        {
+          "zh": "他的存款不多，所以买东西很节约。",
+          "py": "Tā de cúnkuǎn bù duō, suǒyǐ mǎi dōngxi hěn jiéyuē.",
+          "en": "He doesn't have much savings, so he is careful when he shops."
+        }
+      ]
+    }
+  ]
+}
