@@ -1,15 +1,24 @@
 {
  "words": {
+  "21世纪经济报道": {
+   "py": "Èrshíyī Shìjì Jīngjì Bàodào",
+   "en": "21st Century Business Herald (a Chinese business newspaper)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
+   ]
+  },
   "A股": {
    "py": "A gǔ",
-   "en": "A-shares (yuan-traded shares of mainland Chinese companies)",
+   "en": "A-shares (Chinese company shares traded in yuan in Shanghai and Shenzhen)",
    "hsk": "超纲",
    "seen": [
     "2026-11-15-finance",
     "2026-11-18-finance",
     "2026-11-26-finance",
     "2026-12-02-finance",
-    "2026-12-03-finance"
+    "2026-12-03-finance",
+    "2026-12-07-banking"
    ]
   },
   "POS机": {
@@ -42,6 +51,14 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-11-20-finance"
+   ]
+  },
+  "七成": {
+   "py": "qī chéng",
+   "en": "70 percent (成 = one tenth)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "万亿": {
@@ -93,6 +110,15 @@
    "seen": [
     "2026-11-11-finance",
     "2026-11-30-finance"
+   ]
+  },
+  "上市": {
+   "py": "shàngshì",
+   "en": "to be listed (on a stock market); to go public",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-07-banking",
+    "2026-12-07-business"
    ]
   },
   "上市公司": {
@@ -489,10 +515,11 @@
   },
   "中国银行": {
    "py": "Zhōngguó Yínháng",
-   "en": "Bank of China (BOC)",
+   "en": "Bank of China",
    "hsk": "超纲",
    "seen": [
-    "2026-11-27-finance"
+    "2026-11-27-finance",
+    "2026-12-07-banking"
    ]
   },
   "中央银行": {
@@ -532,10 +559,11 @@
   },
   "中期": {
    "py": "zhōngqī",
-   "en": "medium-term",
+   "en": "interim; mid-term (here: the first half of the year)",
    "hsk": "HSK 7–9",
    "seen": [
-    "2026-11-25-finance"
+    "2026-11-25-finance",
+    "2026-12-07-banking"
    ]
   },
   "中期借贷便利": {
@@ -596,10 +624,11 @@
   },
   "为止": {
    "py": "wéizhǐ",
-   "en": "up to, until (到…为止)",
-   "hsk": "HSK 7–9",
+   "en": "up to; until (到…为止 = so far)",
+   "hsk": "HSK 6",
    "seen": [
-    "2026-11-22-fintech"
+    "2026-11-22-fintech",
+    "2026-12-07-banking"
    ]
   },
   "主动": {
@@ -624,6 +653,14 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-11-29-fintech"
+   ]
+  },
+  "主板": {
+   "py": "zhǔbǎn",
+   "en": "main board (of a stock exchange)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
    ]
   },
   "主要": {
@@ -776,6 +813,14 @@
     "2026-11-18-finance"
    ]
   },
+  "云吞": {
+   "py": "yúntūn",
+   "en": "wonton",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
+   ]
+  },
   "云服务": {
    "py": "yún fúwù",
    "en": "cloud services",
@@ -875,11 +920,12 @@
   },
   "交通银行": {
    "py": "Jiāotōng Yínháng",
-   "en": "Bank of Communications (BoCom)",
+   "en": "Bank of Communications",
    "hsk": "超纲",
    "seen": [
     "2026-11-18-fintech",
-    "2026-11-27-finance"
+    "2026-11-27-finance",
+    "2026-12-07-banking"
    ]
   },
   "产品": {
@@ -960,6 +1006,8 @@
     "2026-11-27-fintech",
     "2026-12-03-finance",
     "2026-12-04-finance",
+    "2026-12-07-banking",
+    "2026-12-07-business",
     "2026-12-07-finance"
    ]
   },
@@ -993,6 +1041,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-17-finance"
+   ]
+  },
+  "代码": {
+   "py": "dàimǎ",
+   "en": "code",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-07-business"
    ]
   },
   "以上": {
@@ -1554,6 +1610,7 @@
     "2026-12-02-fintech",
     "2026-12-03-fintech",
     "2026-12-04-finance",
+    "2026-12-07-banking",
     "2026-12-07-finance"
    ]
   },
@@ -1575,14 +1632,23 @@
     "2026-11-08-fintech"
    ]
   },
+  "兴业银行": {
+   "py": "Xīngyè Yínháng",
+   "en": "Industrial Bank (a Chinese bank)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
+   ]
+  },
   "具体": {
    "py": "jùtǐ",
-   "en": "specific; concrete",
+   "en": "specific; concrete; in detail",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-15-fintech",
     "2026-12-01-finance",
-    "2026-12-02-fintech"
+    "2026-12-02-fintech",
+    "2026-12-07-banking"
    ]
   },
   "养老金": {
@@ -1681,6 +1747,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-15-finance"
+   ]
+  },
+  "净利润": {
+   "py": "jìnglìrùn",
+   "en": "net profit",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "准备金率": {
@@ -1786,6 +1860,7 @@
    "en": "dividend; to pay dividends",
    "hsk": "超纲",
    "seen": [
+    "2026-12-07-banking",
     "2026-12-07-finance"
    ]
   },
@@ -1859,6 +1934,14 @@
     "2026-11-12-finance",
     "2026-11-28-finance",
     "2026-12-04-fintech"
+   ]
+  },
+  "利润": {
+   "py": "lìrùn",
+   "en": "profit",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "利率": {
@@ -2059,6 +2142,14 @@
     "2026-11-17-fintech"
    ]
   },
+  "加盟店": {
+   "py": "jiāméngdiàn",
+   "en": "franchise store",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
+   ]
+  },
   "助手": {
    "py": "zhùshǒu",
    "en": "assistant",
@@ -2203,7 +2294,8 @@
    "seen": [
     "2026-11-14-finance",
     "2026-11-15-finance",
-    "2026-11-24-finance"
+    "2026-11-24-finance",
+    "2026-12-07-business"
    ]
   },
   "占用": {
@@ -2405,6 +2497,14 @@
     "2026-11-27-fintech",
     "2026-12-05-fintech",
     "2026-12-07-fintech"
+   ]
+  },
+  "发行价": {
+   "py": "fāxíngjià",
+   "en": "offer price; issue price (of new shares)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
    ]
   },
   "发表": {
@@ -2668,7 +2768,8 @@
    "hsk": "HSK 5",
    "seen": [
     "2026-11-22-finance",
-    "2026-11-30-fintech"
+    "2026-11-30-fintech",
+    "2026-12-07-business"
    ]
   },
   "售汇": {
@@ -2754,6 +2855,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-08-fintech"
+   ]
+  },
+  "回应": {
+   "py": "huíyìng",
+   "en": "to respond to",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "回购": {
@@ -2844,7 +2953,8 @@
    "seen": [
     "2026-11-21-finance",
     "2026-11-27-finance",
-    "2026-11-29-finance"
+    "2026-11-29-finance",
+    "2026-12-07-banking"
    ]
   },
   "土地": {
@@ -3593,7 +3703,8 @@
    "seen": [
     "2026-11-14-fintech",
     "2026-11-22-finance",
-    "2026-11-27-finance"
+    "2026-11-27-finance",
+    "2026-12-07-banking"
    ]
   },
   "工行": {
@@ -3626,6 +3737,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-20-fintech"
+   ]
+  },
+  "市值": {
+   "py": "shìzhí",
+   "en": "market value (of a company)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
    ]
   },
   "市场": {
@@ -3696,6 +3815,14 @@
     "2026-11-17-finance"
    ]
   },
+  "年中": {
+   "py": "niánzhōng",
+   "en": "the middle of the year",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
+   ]
+  },
   "年会": {
    "py": "niánhuì",
    "en": "annual conference; annual meeting",
@@ -3718,6 +3845,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-01-finance"
+   ]
+  },
+  "年底": {
+   "py": "niándǐ",
+   "en": "end of the year",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "年期": {
@@ -3793,6 +3928,7 @@
     "2026-11-22-finance",
     "2026-11-27-finance",
     "2026-12-02-fintech",
+    "2026-12-07-banking",
     "2026-12-07-fintech"
    ]
   },
@@ -3825,10 +3961,19 @@
   },
   "开盘": {
    "py": "kāipán",
-   "en": "(market) open; to open",
+   "en": "(of a market) to open for trading",
    "hsk": "超纲",
    "seen": [
-    "2026-12-03-finance"
+    "2026-12-03-finance",
+    "2026-12-07-business"
+   ]
+  },
+  "开盘价": {
+   "py": "kāipánjià",
+   "en": "opening price (of a stock)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
    ]
   },
   "开通": {
@@ -3885,10 +4030,11 @@
   },
   "当天": {
    "py": "dàngtiān",
-   "en": "that same day",
-   "hsk": "HSK 6",
+   "en": "that day; the same day",
+   "hsk": "HSK 5",
    "seen": [
-    "2026-12-02-finance"
+    "2026-12-02-finance",
+    "2026-12-07-business"
    ]
   },
   "形式": {
@@ -3989,9 +4135,10 @@
   "总额": {
    "py": "zǒng'é",
    "en": "total amount",
-   "hsk": "HSK 7–9",
+   "hsk": "超纲",
    "seen": [
-    "2026-11-17-finance"
+    "2026-11-17-finance",
+    "2026-12-07-banking"
    ]
   },
   "恒生": {
@@ -4041,6 +4188,14 @@
     "2026-11-26-fintech",
     "2026-11-29-fintech",
     "2026-12-05-fintech"
+   ]
+  },
+  "成都银行": {
+   "py": "Chéngdū Yínháng",
+   "en": "Bank of Chengdu",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "战略": {
@@ -4248,7 +4403,9 @@
     "2026-11-18-finance",
     "2026-11-22-finance",
     "2026-11-23-finance",
-    "2026-12-02-finance"
+    "2026-12-02-finance",
+    "2026-12-07-banking",
+    "2026-12-07-business"
    ]
   },
   "折算": {
@@ -4329,10 +4486,11 @@
   },
   "招商银行": {
    "py": "Zhāoshāng Yínháng",
-   "en": "China Merchants Bank (CMB)",
+   "en": "China Merchants Bank",
    "hsk": "超纲",
    "seen": [
-    "2026-11-22-finance"
+    "2026-11-22-finance",
+    "2026-12-07-banking"
    ]
   },
   "拦截": {
@@ -4440,7 +4598,7 @@
   "据": {
    "py": "jù",
    "en": "according to",
-   "hsk": "HSK 5",
+   "hsk": "HSK 7–9",
    "seen": [
     "2026-11-08-fintech",
     "2026-11-16-fintech",
@@ -4454,7 +4612,8 @@
     "2026-11-29-fintech",
     "2026-12-01-finance",
     "2026-12-02-finance",
-    "2026-12-06-finance"
+    "2026-12-06-finance",
+    "2026-12-07-banking"
    ]
   },
   "据介绍": {
@@ -4958,7 +5117,8 @@
    "en": "Singapore",
    "hsk": "超纲",
    "seen": [
-    "2026-11-24-fintech"
+    "2026-11-24-fintech",
+    "2026-12-07-business"
    ]
   },
   "新增": {
@@ -5482,7 +5642,8 @@
    "seen": [
     "2026-11-23-finance",
     "2026-11-24-finance",
-    "2026-12-02-finance"
+    "2026-12-02-finance",
+    "2026-12-07-banking"
    ]
   },
   "水平": {
@@ -5523,6 +5684,14 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-11-08-finance"
+   ]
+  },
+  "江阴银行": {
+   "py": "Jiāngyīn Yínháng",
+   "en": "Jiangyin Bank (a rural commercial bank)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "池州": {
@@ -5701,10 +5870,11 @@
   },
   "海外": {
    "py": "hǎiwài",
-   "en": "overseas; abroad",
+   "en": "overseas",
    "hsk": "HSK 7–9",
    "seen": [
-    "2026-11-11-fintech"
+    "2026-11-11-fintech",
+    "2026-12-07-business"
    ]
   },
   "消费": {
@@ -5846,7 +6016,8 @@
    "en": "Hong Kong dollar",
    "hsk": "超纲",
    "seen": [
-    "2026-12-01-fintech"
+    "2026-12-01-fintech",
+    "2026-12-07-business"
    ]
   },
   "港币": {
@@ -5855,6 +6026,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-02-fintech"
+   ]
+  },
+  "港股": {
+   "py": "Gǎnggǔ",
+   "en": "Hong Kong stock market; Hong Kong-listed shares",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
    ]
   },
   "游客": {
@@ -5992,6 +6171,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-04-fintech"
+   ]
+  },
+  "瑞丰银行": {
+   "py": "Ruìfēng Yínháng",
+   "en": "Ruifeng Bank (a rural commercial bank)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "生产": {
@@ -6198,11 +6385,12 @@
   },
   "目前": {
    "py": "mùqián",
-   "en": "at present, currently",
+   "en": "at present; now",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-11-finance",
-    "2026-11-20-fintech"
+    "2026-11-20-fintech",
+    "2026-12-07-banking"
    ]
   },
   "目标": {
@@ -6223,10 +6411,12 @@
   },
   "相比": {
    "py": "xiāngbǐ",
-   "en": "to compare with",
+   "en": "to compare (和…相比 = compared with)",
    "hsk": "HSK 7–9",
    "seen": [
-    "2026-11-11-finance"
+    "2026-11-11-finance",
+    "2026-12-07-banking",
+    "2026-12-07-business"
    ]
   },
   "相比之下": {
@@ -6613,6 +6803,14 @@
     "2026-12-05-finance"
    ]
   },
+  "管理层": {
+   "py": "guǎnlǐcéng",
+   "en": "management (the managers of a company)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-banking"
+   ]
+  },
   "类似": {
    "py": "lèisì",
    "en": "similar",
@@ -6982,10 +7180,19 @@
   },
   "股": {
    "py": "gǔ",
-   "en": "stock(s), share(s) (e.g. 煤炭股 coal stocks)",
-   "hsk": "HSK 6",
+   "en": "share (of a company)",
+   "hsk": "HSK 7–9",
    "seen": [
-    "2026-12-03-finance"
+    "2026-12-03-finance",
+    "2026-12-07-business"
+   ]
+  },
+  "股东": {
+   "py": "gǔdōng",
+   "en": "shareholder",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-07-banking"
    ]
   },
   "股价": {
@@ -6994,7 +7201,8 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-18-finance",
-    "2026-12-03-finance"
+    "2026-12-03-finance",
+    "2026-12-07-business"
    ]
   },
   "股份": {
@@ -7024,7 +7232,7 @@
   },
   "股票": {
    "py": "gǔpiào",
-   "en": "stock, share",
+   "en": "stock; share",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-13-finance",
@@ -7039,7 +7247,8 @@
     "2026-12-02-finance",
     "2026-12-03-finance",
     "2026-12-04-fintech",
-    "2026-12-05-finance"
+    "2026-12-05-finance",
+    "2026-12-07-business"
    ]
   },
   "背景": {
@@ -7165,6 +7374,14 @@
     "2026-11-18-fintech"
    ]
   },
+  "营收": {
+   "py": "yíngshōu",
+   "en": "revenue (short for 营业收入)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
+   ]
+  },
   "营销": {
    "py": "yíngxiāo",
    "en": "marketing; to market",
@@ -7279,6 +7496,14 @@
    "hsk": "HSK 5",
    "seen": [
     "2026-12-03-finance"
+   ]
+  },
+  "袁记食品": {
+   "py": "Yuánjì Shípǐn",
+   "en": "Yuanji Food (a Chinese dumpling restaurant chain, brand 袁记云饺)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
    ]
   },
   "被执行人": {
@@ -8131,6 +8356,7 @@
    "en": "chain (of stores)",
    "hsk": "HSK 7–9",
    "seen": [
+    "2026-12-07-business",
     "2026-12-07-fintech"
    ]
   },
@@ -8465,6 +8691,14 @@
     "2026-12-06-finance"
    ]
   },
+  "门店": {
+   "py": "méndiàn",
+   "en": "store; shop",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
+   ]
+  },
   "门槛": {
    "py": "ménkǎn",
    "en": "threshold; entry bar",
@@ -8763,6 +8997,14 @@
     "2026-11-11-finance"
    ]
   },
+  "餐饮": {
+   "py": "cānyǐn",
+   "en": "food and drink; restaurant business",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-07-business"
+   ]
+  },
   "饰品": {
    "py": "shìpǐn",
    "en": "accessory; ornament",
@@ -8785,6 +9027,14 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-11-22-finance"
+   ]
+  },
+  "香港交易所": {
+   "py": "Xiānggǎng Jiāoyìsuǒ",
+   "en": "Hong Kong Stock Exchange (HKEX)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-07-business"
    ]
   },
   "香港金管局": {

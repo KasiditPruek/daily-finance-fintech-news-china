@@ -1,0 +1,656 @@
+{
+  "date": "2026-12-07",
+  "category": "banking",
+  "title_zh": "六大银行提高中期分红比例，二十多家银行一共要分近三千亿元",
+  "title_en": "Six big banks raise their interim dividend ratio; more than twenty banks will pay out nearly 300 billion yuan in total",
+  "paragraphs": [
+    {
+      "zh": "据21世纪经济报道12月7日的消息，到目前为止，A股已经有29家上市银行公布了它们今年年中的分红计划。其中，27家银行说明了具体怎么分，一共大约要拿出2986.6亿元现金分给股东。",
+      "en": "According to a December 7 report by the 21st Century Business Herald, so far 29 banks listed on China's A-share market have announced their mid-year dividend plans for this year. Of these, 27 banks have explained exactly how they will pay, and together they plan to give about 298.66 billion yuan in cash to shareholders."
+    },
+    {
+      "zh": "分红就是公司把一部分利润用现金分给股东。现在很多银行一年分两次，一次在年中，一次在年底以后。",
+      "en": "A dividend is when a company gives part of its profit to its shareholders in cash. Many banks now pay twice a year: once in the middle of the year and once after the end of the year."
+    },
+    {
+      "zh": "在这些银行里，中国最大的六家国有银行一共要分大约2209.89亿元，超过总额的七成。和去年的中期分红相比，它们多分了约163亿元，是历史上最多的一次。这六家银行都把中期分红比例从30%提高到了31%，也就是分给股东的钱占净利润的31%。其中，中国银行计划分383.43亿元，交通银行计划分148.45亿元。",
+      "en": "Among these banks, China's six largest state-owned banks will pay about 220.989 billion yuan in total, more than 70% of the whole amount. Compared with last year's interim dividend, they are paying about 16.3 billion yuan more, the most ever. All six banks raised their interim dividend ratio from 30% to 31%, which means the money paid to shareholders is 31% of net profit. Among them, Bank of China plans to pay 38.343 billion yuan and Bank of Communications plans to pay 14.845 billion yuan."
+    },
+    {
+      "zh": "工商银行、建设银行和招商银行的管理层表示，提高分红比例是为了回应投资者的要求。招商银行这次计划分263.04亿元，比例为35.01%。另外，兴业银行、江阴银行、成都银行和瑞丰银行今年是第一次做中期分红。",
+      "en": "The management of ICBC, China Construction Bank and China Merchants Bank said that raising the dividend ratio is a response to investors' requests. China Merchants Bank plans to pay 26.304 billion yuan this time, a ratio of 35.01%. In addition, Industrial Bank, Jiangyin Bank, Bank of Chengdu and Ruifeng Bank are paying an interim dividend for the first time this year."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://www.21jingji.com/article/20261207/herald/5a2b8087b517655b973e9a58cb819905.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "中期",
+      "pinyin": "zhōngqī",
+      "en": "interim; mid-term (here: the first half of the year)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "分红",
+      "pinyin": "fēnhóng",
+      "en": "to pay a dividend; dividend",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "比例",
+      "pinyin": "bǐlì",
+      "en": "ratio; proportion",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "21世纪经济报道",
+      "pinyin": "Èrshíyī Shìjì Jīngjì Bàodào",
+      "en": "21st Century Business Herald (a Chinese business newspaper)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "目前",
+      "pinyin": "mùqián",
+      "en": "at present; now",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "为止",
+      "pinyin": "wéizhǐ",
+      "en": "up to; until (到…为止 = so far)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "A股",
+      "pinyin": "A gǔ",
+      "en": "A-shares (Chinese company shares traded in yuan in Shanghai and Shenzhen)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "en": "to be listed (on a stock market)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "年中",
+      "pinyin": "niánzhōng",
+      "en": "the middle of the year",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "具体",
+      "pinyin": "jùtǐ",
+      "en": "specific; concrete; in detail",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "股东",
+      "pinyin": "gǔdōng",
+      "en": "shareholder",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "利润",
+      "pinyin": "lìrùn",
+      "en": "profit",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "年底",
+      "pinyin": "niándǐ",
+      "en": "end of the year",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "国有",
+      "pinyin": "guóyǒu",
+      "en": "state-owned",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "总额",
+      "pinyin": "zǒng'é",
+      "en": "total amount",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "七成",
+      "pinyin": "qī chéng",
+      "en": "70 percent (成 = one tenth)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "相比",
+      "pinyin": "xiāngbǐ",
+      "en": "to compare (和…相比 = compared with)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "净利润",
+      "pinyin": "jìnglìrùn",
+      "en": "net profit",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国银行",
+      "pinyin": "Zhōngguó Yínháng",
+      "en": "Bank of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "交通银行",
+      "pinyin": "Jiāotōng Yínháng",
+      "en": "Bank of Communications",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "工商银行",
+      "pinyin": "Gōngshāng Yínháng",
+      "en": "Industrial and Commercial Bank of China (ICBC)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "建设银行",
+      "pinyin": "Jiànshè Yínháng",
+      "en": "China Construction Bank (CCB)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "招商银行",
+      "pinyin": "Zhāoshāng Yínháng",
+      "en": "China Merchants Bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "管理层",
+      "pinyin": "guǎnlǐcéng",
+      "en": "management (the managers of a company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "回应",
+      "pinyin": "huíyìng",
+      "en": "to respond to",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "投资者",
+      "pinyin": "tóuzīzhě",
+      "en": "investor",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "兴业银行",
+      "pinyin": "Xīngyè Yínháng",
+      "en": "Industrial Bank (a Chinese bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "江阴银行",
+      "pinyin": "Jiāngyīn Yínháng",
+      "en": "Jiangyin Bank (a rural commercial bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "成都银行",
+      "pinyin": "Chéngdū Yínháng",
+      "en": "Bank of Chengdu",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "瑞丰银行",
+      "pinyin": "Ruìfēng Yínháng",
+      "en": "Ruifeng Bank (a rural commercial bank)",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "六",
+      "py": "liù",
+      "en": "six"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise"
+    },
+    {
+      "w": "二十",
+      "py": "èrshí",
+      "en": "twenty"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more than; many"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "will; to be going to"
+    },
+    {
+      "w": "分",
+      "py": "fēn",
+      "en": "to divide; to give out"
+    },
+    {
+      "w": "近",
+      "py": "jìn",
+      "en": "nearly; close to"
+    },
+    {
+      "w": "三千",
+      "py": "sānqiān",
+      "en": "three thousand"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifying particle)"
+    },
+    {
+      "w": "消息",
+      "py": "xiāoxi",
+      "en": "news; report"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "until; to"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there are"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle for a completed action)"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they; them (things)"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan; to plan"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "说明",
+      "py": "shuōmíng",
+      "en": "to explain"
+    },
+    {
+      "w": "怎么",
+      "py": "zěnme",
+      "en": "how"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about; roughly"
+    },
+    {
+      "w": "拿出",
+      "py": "náchū",
+      "en": "to take out; to put up"
+    },
+    {
+      "w": "现金",
+      "py": "xiànjīn",
+      "en": "cash"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to; for"
+    },
+    {
+      "w": "就是",
+      "py": "jiù shì",
+      "en": "is exactly; means"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(particle that moves the object before the verb)"
+    },
+    {
+      "w": "一部分",
+      "py": "yí bùfen",
+      "en": "a part"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "with; using"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "一年",
+      "py": "yì nián",
+      "en": "one year"
+    },
+    {
+      "w": "两次",
+      "py": "liǎng cì",
+      "en": "twice"
+    },
+    {
+      "w": "一次",
+      "py": "yí cì",
+      "en": "once"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; among"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "最",
+      "py": "zuì",
+      "en": "most"
+    },
+    {
+      "w": "六家",
+      "py": "liù jiā",
+      "en": "six (companies)"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to be more than"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "多分了",
+      "py": "duō fēn le",
+      "en": "paid out more"
+    },
+    {
+      "w": "约",
+      "py": "yuē",
+      "en": "about; around"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "历史",
+      "py": "lìshǐ",
+      "en": "history"
+    },
+    {
+      "w": "上",
+      "py": "shang",
+      "en": "in; on"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "the most"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "也就是",
+      "py": "yě jiù shì",
+      "en": "that is; in other words"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "占",
+      "py": "zhàn",
+      "en": "to make up; to account for"
+    },
+    {
+      "w": "计划分",
+      "py": "jìhuà fēn",
+      "en": "plans to pay out"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "为了",
+      "py": "wèile",
+      "en": "in order to; for"
+    },
+    {
+      "w": "要求",
+      "py": "yāoqiú",
+      "en": "request; demand"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "为",
+      "py": "wéi",
+      "en": "to be"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "第一次",
+      "py": "dì-yī cì",
+      "en": "the first time"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do"
+    },
+    {
+      "w": "们",
+      "py": "men",
+      "en": "(plural suffix)"
+    },
+    {
+      "w": "怎么分",
+      "py": "zěnme fēn",
+      "en": "how to pay out"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "分红",
+      "pinyin": "fēnhóng",
+      "pos": "verb / noun",
+      "en": "to pay a dividend; dividend",
+      "note": "Common phrases: 中期分红 (interim dividend), 年度分红 (annual dividend), 分红比例 (payout ratio), 现金分红 (cash dividend).",
+      "examples": [
+        {
+          "zh": "这家银行今年第一次做中期分红。",
+          "py": "Zhè jiā yínháng jīnnián dì-yī cì zuò zhōngqī fēnhóng.",
+          "en": "This bank is paying an interim dividend for the first time this year."
+        },
+        {
+          "zh": "公司赚钱以后，股东可以拿到分红。",
+          "py": "Gōngsī zhuànqián yǐhòu, gǔdōng kěyǐ nádào fēnhóng.",
+          "en": "After the company makes money, shareholders can receive a dividend."
+        },
+        {
+          "zh": "我做了一张表，比较了十家银行的分红比例。",
+          "py": "Wǒ zuòle yì zhāng biǎo, bǐjiàole shí jiā yínháng de fēnhóng bǐlì.",
+          "en": "I made a table comparing the dividend payout ratios of ten banks."
+        }
+      ]
+    },
+    {
+      "hanzi": "股东",
+      "pinyin": "gǔdōng",
+      "pos": "noun",
+      "en": "shareholder",
+      "note": "Common phrases: 大股东 (major shareholder), 股东大会 (shareholders' meeting), 股东回报 (returns to shareholders).",
+      "examples": [
+        {
+          "zh": "银行把一部分利润用现金分给股东。",
+          "py": "Yínháng bǎ yí bùfen lìrùn yòng xiànjīn fēn gěi gǔdōng.",
+          "en": "The bank gives part of its profit to shareholders in cash."
+        },
+        {
+          "zh": "我爸爸买了这家公司的股票，所以他也是股东。",
+          "py": "Wǒ bàba mǎile zhè jiā gōngsī de gǔpiào, suǒyǐ tā yě shì gǔdōng.",
+          "en": "My dad bought this company's shares, so he is a shareholder too."
+        },
+        {
+          "zh": "下个月的股东大会上，经理要介绍明年的计划。",
+          "py": "Xià ge yuè de gǔdōng dàhuì shang, jīnglǐ yào jièshào míngnián de jìhuà.",
+          "en": "At next month's shareholders' meeting, the manager will present next year's plan."
+        }
+      ]
+    }
+  ]
+}

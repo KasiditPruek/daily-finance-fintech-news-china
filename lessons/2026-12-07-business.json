@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-07",
+  "category": "business",
+  "title_zh": "饺子店袁记食品在香港上市，第一天开盘价比发行价高3.19%",
+  "title_en": "Dumpling chain Yuanji Food lists in Hong Kong; its first-day opening price is 3.19% above the offer price",
+  "paragraphs": [
+    {
+      "zh": "12月7日，做饺子和云吞的连锁品牌袁记食品在香港交易所主板上市，股票代码是03364。它是今年第一家在港股上市的餐饮公司。",
+      "en": "On December 7, Yuanji Food, a chain brand that makes dumplings and wontons, listed on the Main Board of the Hong Kong Stock Exchange under the stock code 03364. It is the first restaurant company to list on the Hong Kong stock market this year."
+    },
+    {
+      "zh": "这次袁记一共卖出1631.23万股，每股价格是24.48港元。当天开盘时，股价到了25.26港元，比发行价高了3.19%，公司市值大约是33.77亿港元。在香港向普通投资者卖的那部分股票，申请买的数量是可卖数量的约22.56倍。",
+      "en": "This time Yuanji sold 16.3123 million shares in total, at a price of 24.48 Hong Kong dollars per share. When trading opened that day, the share price reached 25.26 Hong Kong dollars, 3.19% higher than the offer price, giving the company a market value of about 3.377 billion Hong Kong dollars. For the part of the shares sold to ordinary investors in Hong Kong, the number of shares people applied for was about 22.56 times the number available."
+    },
+    {
+      "zh": "袁记的门店大部分是加盟店，约占99.5%。到2026年5月底，它一共有4773家门店，其中41家在海外，新加坡有36家。",
+      "en": "Most of Yuanji's stores are franchise stores, about 99.5%. By the end of May 2026, it had 4,773 stores in total; 41 of them are overseas, and 36 are in Singapore."
+    },
+    {
+      "zh": "公司2025年的营收是27.95亿元。在2026年的1月到5月，公司营收是13.06亿元，和2025年同一时间相比增加了39.8%。",
+      "en": "The company's revenue in 2025 was 2.795 billion yuan. From January to May 2026, its revenue was 1.306 billion yuan, up 39.8% compared with the same period in 2025."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://www.21jingji.com/article/20261207/herald/e9f11f589074f18354b23ee8592ec565.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "袁记食品",
+      "pinyin": "Yuánjì Shípǐn",
+      "en": "Yuanji Food (a Chinese dumpling restaurant chain, brand 袁记云饺)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "en": "to be listed (on a stock market); to go public",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "开盘价",
+      "pinyin": "kāipánjià",
+      "en": "opening price (of a stock)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发行价",
+      "pinyin": "fāxíngjià",
+      "en": "offer price; issue price (of new shares)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "云吞",
+      "pinyin": "yúntūn",
+      "en": "wonton",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "连锁",
+      "pinyin": "liánsuǒ",
+      "en": "chain (of stores)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "品牌",
+      "pinyin": "pǐnpái",
+      "en": "brand",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "香港交易所",
+      "pinyin": "Xiānggǎng Jiāoyìsuǒ",
+      "en": "Hong Kong Stock Exchange (HKEX)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "主板",
+      "pinyin": "zhǔbǎn",
+      "en": "main board (of a stock exchange)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; share",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "代码",
+      "pinyin": "dàimǎ",
+      "en": "code",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "港股",
+      "pinyin": "Gǎnggǔ",
+      "en": "Hong Kong stock market; Hong Kong-listed shares",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "餐饮",
+      "pinyin": "cānyǐn",
+      "en": "food and drink; restaurant business",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "股",
+      "pinyin": "gǔ",
+      "en": "share (of a company)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "港元",
+      "pinyin": "Gǎngyuán",
+      "en": "Hong Kong dollar",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "当天",
+      "pinyin": "dàngtiān",
+      "en": "that day; the same day",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "开盘",
+      "pinyin": "kāipán",
+      "en": "(of a market) to open for trading",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股价",
+      "pinyin": "gǔjià",
+      "en": "share price",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "市值",
+      "pinyin": "shìzhí",
+      "en": "market value (of a company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投资者",
+      "pinyin": "tóuzīzhě",
+      "en": "investor",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "门店",
+      "pinyin": "méndiàn",
+      "en": "store; shop",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "加盟店",
+      "pinyin": "jiāméngdiàn",
+      "en": "franchise store",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "占",
+      "pinyin": "zhàn",
+      "en": "to make up; to account for",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "海外",
+      "pinyin": "hǎiwài",
+      "en": "overseas",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "新加坡",
+      "pinyin": "Xīnjiāpō",
+      "en": "Singapore",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "营收",
+      "pinyin": "yíngshōu",
+      "en": "revenue (short for 营业收入)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "相比",
+      "pinyin": "xiāngbǐ",
+      "en": "to compare (和…相比 = compared with)",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "饺子店",
+      "py": "jiǎozi diàn",
+      "en": "dumpling shop"
+    },
+    {
+      "w": "饺子",
+      "py": "jiǎozi",
+      "en": "dumpling"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "香港",
+      "py": "Xiānggǎng",
+      "en": "Hong Kong"
+    },
+    {
+      "w": "第一天",
+      "py": "dì-yī tiān",
+      "en": "the first day"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than (comparison)"
+    },
+    {
+      "w": "高",
+      "py": "gāo",
+      "en": "high; higher"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to make"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(modifying particle)"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "第一家",
+      "py": "dì-yī jiā",
+      "en": "the first (company)"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "袁记",
+      "py": "Yuánjì",
+      "en": "Yuanji (the company's short name)"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "卖出",
+      "py": "màichū",
+      "en": "to sell"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "每",
+      "py": "měi",
+      "en": "each; per"
+    },
+    {
+      "w": "每股",
+      "py": "měi gǔ",
+      "en": "per share"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when; time"
+    },
+    {
+      "w": "到了",
+      "py": "dàole",
+      "en": "reached"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle for a completed action)"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "to; towards"
+    },
+    {
+      "w": "普通",
+      "py": "pǔtōng",
+      "en": "ordinary"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "那",
+      "py": "nà",
+      "en": "that"
+    },
+    {
+      "w": "部分",
+      "py": "bùfen",
+      "en": "part"
+    },
+    {
+      "w": "申请",
+      "py": "shēnqǐng",
+      "en": "to apply for"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "数量",
+      "py": "shùliàng",
+      "en": "number; amount"
+    },
+    {
+      "w": "可",
+      "py": "kě",
+      "en": "can; available to"
+    },
+    {
+      "w": "约",
+      "py": "yuē",
+      "en": "about"
+    },
+    {
+      "w": "倍",
+      "py": "bèi",
+      "en": "times (multiple)"
+    },
+    {
+      "w": "大部分",
+      "py": "dà bùfen",
+      "en": "most; the majority"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "by; until"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "底",
+      "py": "dǐ",
+      "en": "end (of a period)"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for stores and companies)"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency)"
+    },
+    {
+      "w": "同一",
+      "py": "tóngyī",
+      "en": "the same"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time; period"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to increase"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "pos": "verb",
+      "en": "to be listed (on a stock exchange); to go public; (of products) to come onto the market",
+      "note": "Common phrases: 在港股上市 (list in Hong Kong), 上市公司 (listed company), 上市首日 (first trading day), 新品上市 (new product launch).",
+      "examples": [
+        {
+          "zh": "这家公司明年想在香港上市。",
+          "py": "Zhè jiā gōngsī míngnián xiǎng zài Xiānggǎng shàngshì.",
+          "en": "This company wants to list in Hong Kong next year."
+        },
+        {
+          "zh": "新的苹果刚上市，价格有点儿贵。",
+          "py": "Xīn de píngguǒ gāng shàngshì, jiàgé yǒudiǎnr guì.",
+          "en": "The new apples have just come onto the market, and the price is a bit high."
+        },
+        {
+          "zh": "我们的平台上有很多上市公司的数据。",
+          "py": "Wǒmen de píngtái shang yǒu hěn duō shàngshì gōngsī de shùjù.",
+          "en": "Our platform has data on many listed companies."
+        }
+      ]
+    },
+    {
+      "hanzi": "营收",
+      "pinyin": "yíngshōu",
+      "pos": "noun",
+      "en": "revenue; operating income",
+      "note": "Short for 营业收入. Common phrases: 营收增长 (revenue growth), 营收下降 (revenue falls), 全年营收 (full-year revenue), 营收和净利润 (revenue and net profit).",
+      "examples": [
+        {
+          "zh": "这家公司今年的营收增加了百分之二十。",
+          "py": "Zhè jiā gōngsī jīnnián de yíngshōu zēngjiāle bǎi fēn zhī èrshí.",
+          "en": "This company's revenue rose by 20 percent this year."
+        },
+        {
+          "zh": "小王的咖啡店开了一年，营收还不错。",
+          "py": "Xiǎo Wáng de kāfēidiàn kāile yì nián, yíngshōu hái búcuò.",
+          "en": "Xiao Wang's coffee shop has been open for a year, and its revenue is quite good."
+        },
+        {
+          "zh": "经理让我把每个月的营收做成一张图。",
+          "py": "Jīnglǐ ràng wǒ bǎ měi ge yuè de yíngshōu zuòchéng yì zhāng tú.",
+          "en": "The manager asked me to turn the monthly revenue into a chart."
+        }
+      ]
+    }
+  ]
+}
