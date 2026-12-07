@@ -1,13 +1,13 @@
 # 每日金融 · 金融科技
 
-Daily Chinese finance, fintech & business news lessons for an HSK 4 learner, plus a daily HSK word list,, published with GitHub Pages.
+Daily Chinese finance, banking, fintech & business news lessons for an HSK 4 learner, plus a daily HSK word list, published with GitHub Pages.
 
 Site: https://kasiditpruek.github.io/daily-finance-fintech-news-china/
 
 ## How it works
 
-- One scheduled Claude task runs every morning (Bangkok time) and writes three lessons, **金融**, **金融科技** and **商业** (business), plus 20 HSK study words.
-- Each lesson is a JSON file in `lessons/`, named `YYYY-MM-DD-<category>.json` with category `finance`, `fintech` or `business`.
+- One scheduled Claude task runs every morning (Bangkok time) and writes four lessons, **金融**, **银行** (banking), **金融科技** and **商业** (business), plus 20 HSK study words.
+- Each lesson is a JSON file in `lessons/`, named `YYYY-MM-DD-<category>.json` with category `finance`, `banking`, `fintech` or `business`.
 - `scripts/publish.py lesson.json --source source.txt` validates a lesson, writes it to `lessons/`, and deletes that category's lessons older than 7 days.
 - `vocab` is the 生词 list (words above HSK 4); `glossary` defines every other word, so readers can tap any word in the article. `publish.py` refuses a lesson where any Chinese character in the title or paragraphs has no definition.
 - `publish.py` also adds each lesson's 生词 to `lessons/vocab-all.json`, a permanent word list (word, pinyin, meaning, level, dates seen; no article text). It is never trimmed, so commit it together with the lesson file. `python3 scripts/publish.py --backfill` rebuilds it from the lessons currently in `lessons/`.

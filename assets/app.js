@@ -4,6 +4,7 @@
 
   var CATS = {
     finance: { zh: "金融", en: "Finance" },
+    banking: { zh: "银行", en: "Banking" },
     fintech: { zh: "金融科技", en: "Fintech" },
     business: { zh: "商业", en: "Business" }
   };
