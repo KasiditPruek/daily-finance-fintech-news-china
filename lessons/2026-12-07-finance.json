@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-07",
+  "category": "finance",
+  "title_zh": "证监会：被违规占用的资金比最高时少了98%",
+  "title_en": "CSRC: Money illegally taken from listed companies is down 98% from its peak",
+  "paragraphs": [
+    {
+      "zh": "12月6日，中国证监会公布了今年整治上市公司问题的一些结果。证监会表示，上市公司被违规占用的资金，现在比最高的时候少了98%。",
+      "en": "On December 6, the China Securities Regulatory Commission (CSRC) released some results of this year's campaign to fix problems at listed companies. The CSRC said that the amount of listed companies' money being illegally used by others is now 98% lower than at its highest point."
+    },
+    {
+      "zh": "“资金占用”是指公司的大股东或者跟大股东有关系的人，不按规定拿走上市公司的钱自己用。今年，证监会督促37家公司的控股股东还回了196亿多元。另外，8家公司的违规担保问题也解决了，金额大约是67亿元。",
+      "en": "\"Fund occupation\" means that a company's major shareholder, or people connected with that shareholder, take a listed company's money for their own use against the rules. This year, the CSRC pushed the controlling shareholders of 37 companies to pay back more than 19.6 billion yuan. In addition, illegal guarantee problems at 8 companies were solved, involving about 6.7 billion yuan."
+    },
+    {
+      "zh": "证监会还处罚了15家上市公司和有关的负责人，并把38条犯罪线索交给了公安机关。到11月底，有495家上市公司已经换掉了不符合要求的董事会秘书，或者改正了兼职的问题。",
+      "en": "The CSRC also punished 15 listed companies and the people responsible, and passed 38 leads on possible crimes to the police. By the end of November, 495 listed companies had replaced board secretaries who did not meet the requirements, or fixed problems with them holding other jobs at the same time."
+    },
+    {
+      "zh": "证监会说，以后会继续严格整治违规占用和违规担保。这次专项行动的范围也扩大了：分红、回购、审计机构轮换和信息披露中的基本错误，现在也都在监管范围里。",
+      "en": "The CSRC said it will keep strictly cracking down on illegal fund occupation and illegal guarantees. The scope of this special campaign has also grown: dividends, share buybacks, the rotation of audit firms and basic mistakes in information disclosure are now all within the scope of supervision."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103469783.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "证监会",
+      "pinyin": "zhèngjiānhuì",
+      "en": "CSRC (China Securities Regulatory Commission)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "违规",
+      "pinyin": "wéiguī",
+      "en": "to break the rules; illegal",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "占用",
+      "pinyin": "zhànyòng",
+      "en": "to take and use; to occupy",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "en": "funds; capital",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "整治",
+      "pinyin": "zhěngzhì",
+      "en": "to rectify; to crack down on",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "上市公司",
+      "pinyin": "shàngshì gōngsī",
+      "en": "listed company",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "大股东",
+      "pinyin": "dà gǔdōng",
+      "en": "major shareholder",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "督促",
+      "pinyin": "dūcù",
+      "en": "to urge; to press (someone to do something)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "控股股东",
+      "pinyin": "kònggǔ gǔdōng",
+      "en": "controlling shareholder",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "担保",
+      "pinyin": "dānbǎo",
+      "en": "guarantee; to guarantee",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "金额",
+      "pinyin": "jīn'é",
+      "en": "amount of money",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "处罚",
+      "pinyin": "chǔfá",
+      "en": "to punish; to penalize",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "en": "related; concerned",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "en": "person in charge; person responsible",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "犯罪",
+      "pinyin": "fànzuì",
+      "en": "crime; to commit a crime",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "线索",
+      "pinyin": "xiànsuǒ",
+      "en": "lead; clue",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "公安机关",
+      "pinyin": "gōng'ān jīguān",
+      "en": "public security organs; the police",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "董事会秘书",
+      "pinyin": "dǒngshìhuì mìshū",
+      "en": "board secretary (of a listed company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "改正",
+      "pinyin": "gǎizhèng",
+      "en": "to correct; to fix",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "兼职",
+      "pinyin": "jiānzhí",
+      "en": "holding another job at the same time; part-time job",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "专项行动",
+      "pinyin": "zhuānxiàng xíngdòng",
+      "en": "special campaign",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "范围",
+      "pinyin": "fànwéi",
+      "en": "scope; range",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "扩大",
+      "pinyin": "kuòdà",
+      "en": "to expand; to widen",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "分红",
+      "pinyin": "fēnhóng",
+      "en": "dividend; to pay dividends",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "回购",
+      "pinyin": "huígòu",
+      "en": "(share) buyback",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "审计",
+      "pinyin": "shěnjì",
+      "en": "audit; to audit",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "institution; firm",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "轮换",
+      "pinyin": "lúnhuàn",
+      "en": "to rotate; rotation",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "信息披露",
+      "pinyin": "xìnxī pīlù",
+      "en": "information disclosure",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "基本",
+      "pinyin": "jīběn",
+      "en": "basic",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "en": "supervision; to regulate",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "12月6日",
+      "py": "shí'èr yuè liù rì",
+      "en": "December 6"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "中国证监会",
+      "py": "Zhōngguó Zhèngjiānhuì",
+      "en": "China Securities Regulatory Commission"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action)"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifier particle)"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "结果",
+      "py": "jiéguǒ",
+      "en": "result"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to state; to say"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(passive marker)"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "compared with"
+    },
+    {
+      "w": "最高",
+      "py": "zuì gāo",
+      "en": "highest"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; moment"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "less; fewer"
+    },
+    {
+      "w": "资金占用",
+      "py": "zījīn zhànyòng",
+      "en": "fund occupation (taking a company's money for other use)"
+    },
+    {
+      "w": "是指",
+      "py": "shì zhǐ",
+      "en": "refers to; means"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "跟",
+      "py": "gēn",
+      "en": "with"
+    },
+    {
+      "w": "有关系",
+      "py": "yǒu guānxì",
+      "en": "to be connected with"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; people"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "按",
+      "py": "àn",
+      "en": "according to"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rules"
+    },
+    {
+      "w": "拿走",
+      "py": "názǒu",
+      "en": "to take away"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "还回",
+      "py": "huánhuí",
+      "en": "to pay back; to return"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more than"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "解决",
+      "py": "jiějué",
+      "en": "to solve"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "并",
+      "py": "bìng",
+      "en": "and also"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(object marker)"
+    },
+    {
+      "w": "条",
+      "py": "tiáo",
+      "en": "(measure word for items such as leads)"
+    },
+    {
+      "w": "交给",
+      "py": "jiāogěi",
+      "en": "to hand over to"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "by; up to"
+    },
+    {
+      "w": "11月底",
+      "py": "shíyī yuè dǐ",
+      "en": "end of November"
+    },
+    {
+      "w": "底",
+      "py": "dǐ",
+      "en": "end (of a month)"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "there are"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "换掉",
+      "py": "huàndiào",
+      "en": "to replace"
+    },
+    {
+      "w": "不符合",
+      "py": "bù fúhé",
+      "en": "not meeting"
+    },
+    {
+      "w": "要求",
+      "py": "yāoqiú",
+      "en": "requirements"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "from now on; in the future"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "继续",
+      "py": "jìxù",
+      "en": "to continue"
+    },
+    {
+      "w": "严格",
+      "py": "yángé",
+      "en": "strictly"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this (time)"
+    },
+    {
+      "w": "中",
+      "py": "zhōng",
+      "en": "in; among"
+    },
+    {
+      "w": "错误",
+      "py": "cuòwù",
+      "en": "mistake"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "to be in"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "inside"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "time; when"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "pos": "noun",
+      "en": "funds; capital",
+      "note": "Money used for a purpose, mostly in business and finance. Common: 资金占用 (fund occupation), 资金安全 (safety of funds), 资金归集 (fund pooling), 筹集资金 (to raise funds), 资金紧张 (short of money).",
+      "examples": [
+        {
+          "zh": "监管部门要求大股东尽快把占用的资金还给公司。",
+          "py": "Jiānguǎn bùmén yāoqiú dà gǔdōng jǐnkuài bǎ zhànyòng de zījīn huán gěi gōngsī.",
+          "en": "The regulator asked the major shareholder to return the funds it had taken to the company as soon as possible."
+        },
+        {
+          "zh": "我们想开一家咖啡店，但是资金还不够。",
+          "py": "Wǒmen xiǎng kāi yì jiā kāfēidiàn, dànshì zījīn hái bú gòu.",
+          "en": "We want to open a coffee shop, but we don't have enough money yet."
+        },
+        {
+          "zh": "这个月公司的资金有点儿紧张，新项目要推迟。",
+          "py": "Zhège yuè gōngsī de zījīn yǒudiǎnr jǐnzhāng, xīn xiàngmù yào tuīchí.",
+          "en": "The company is a bit short of funds this month, so the new project will be postponed."
+        }
+      ]
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "pos": "verb / noun",
+      "en": "to supervise and regulate; supervision",
+      "note": "Used for government or official oversight of an industry. Common: 金融监管 (financial regulation), 监管部门 (regulator), 加强监管 (to tighten supervision), 监管范围 (scope of supervision).",
+      "examples": [
+        {
+          "zh": "监管部门今年加强了对上市公司的监管。",
+          "py": "Jiānguǎn bùmén jīnnián jiāqiáng le duì shàngshì gōngsī de jiānguǎn.",
+          "en": "The regulator tightened its supervision of listed companies this year."
+        },
+        {
+          "zh": "银行做新业务以前，要先看看监管有什么规定。",
+          "py": "Yínháng zuò xīn yèwù yǐqián, yào xiān kànkan jiānguǎn yǒu shénme guīdìng.",
+          "en": "Before a bank starts a new business, it should first check what the regulations say."
+        },
+        {
+          "zh": "学校食堂的卫生需要有人监管。",
+          "py": "Xuéxiào shítáng de wèishēng xūyào yǒu rén jiānguǎn.",
+          "en": "The hygiene of the school canteen needs someone to supervise it."
+        }
+      ]
+    }
+  ]
+}

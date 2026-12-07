@@ -1,0 +1,627 @@
+{
+  "date": "2026-12-07",
+  "category": "fintech",
+  "title_zh": "建设银行在池州为一家企业开通数字人民币的“母子钱包”",
+  "title_en": "CCB sets up a digital yuan \"parent-child wallet\" for a company in Chizhou",
+  "paragraphs": [
+    {
+      "zh": "中国建设银行池州市分行最近完成了池州市第一笔数字人民币“母子钱包”业务。池州是安徽省的一个城市。移动支付网12月4日报道了这个消息。",
+      "en": "China Construction Bank's Chizhou branch recently completed the first digital yuan \"parent-child wallet\" deal in the city of Chizhou. Chizhou is a city in Anhui Province. Mpaypass reported the news on December 4."
+    },
+    {
+      "zh": "这次的客户是一家企业，有8家分支机构，一年的收单金额超过5000万元。因为分支机构在不同的地方，用传统的结算方式，公司很难一层一层地管理资金，也很难分开记账和集中管理现金。",
+      "en": "The customer is a company with 8 branch offices and more than 50 million yuan a year in merchant acquiring volume (payments it collects from buyers). Because the branches are in different places, with traditional settlement methods it was hard for the company to manage its money level by level, and hard to keep separate accounts while managing cash centrally."
+    },
+    {
+      "zh": "建设银行给公司总部开了一个“母钱包”，又给下面开了几个“子钱包”，还加上了资金归集功能。这样，每个分支机构可以自己单独记账，钱会自动集中到母钱包，最后由总部统一结算。",
+      "en": "CCB opened a \"parent wallet\" for the company's headquarters and several \"child wallets\" under it, and also added a fund-pooling function. This way, each branch can keep its own separate books, the money automatically gathers in the parent wallet, and finally the headquarters settles everything together."
+    },
+    {
+      "zh": "数字人民币是中国人民银行发行的数字形式的人民币。母子钱包是一种分层的钱包结构：一个企业母钱包下面可以有很多子钱包，适合集团企业和连锁企业使用。",
+      "en": "The digital yuan is the digital form of the renminbi issued by the People's Bank of China. A parent-child wallet is a layered wallet structure: one corporate parent wallet can have many child wallets under it, which suits company groups and chain businesses."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/04165129.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "建设银行",
+      "pinyin": "Jiànshè Yínháng",
+      "en": "China Construction Bank (CCB)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "池州",
+      "pinyin": "Chízhōu",
+      "en": "Chizhou (a city in Anhui Province)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分行",
+      "pinyin": "fēnháng",
+      "en": "branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "enterprise; company",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "开通",
+      "pinyin": "kāitōng",
+      "en": "to open (an account or service); to set up",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "数字人民币",
+      "pinyin": "shùzì rénmínbì",
+      "en": "digital yuan (e-CNY)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "母子钱包",
+      "pinyin": "mǔzǐ qiánbāo",
+      "en": "parent-child wallet (a main wallet with linked sub-wallets)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "en": "(measure word for deals or sums of money)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; service; transaction",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "安徽省",
+      "pinyin": "Ānhuī Shěng",
+      "en": "Anhui Province",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "移动支付网",
+      "pinyin": "Yídòng Zhīfù Wǎng",
+      "en": "Mpaypass (China Mobile Payment Network)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report (news)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "client; customer",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "分支机构",
+      "pinyin": "fēnzhī jīgòu",
+      "en": "branch office",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "收单",
+      "pinyin": "shōudān",
+      "en": "merchant acquiring (processing card/QR payments for merchants)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "金额",
+      "pinyin": "jīn'é",
+      "en": "amount of money",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "传统",
+      "pinyin": "chuántǒng",
+      "en": "traditional",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "结算",
+      "pinyin": "jiésuàn",
+      "en": "settlement; to settle (accounts)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāngshì",
+      "en": "way; method",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "en": "funds; money",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "记账",
+      "pinyin": "jìzhàng",
+      "en": "to keep accounts; bookkeeping",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "集中",
+      "pinyin": "jízhōng",
+      "en": "to gather together; centrally",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "en": "headquarters",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "资金归集",
+      "pinyin": "zījīn guījí",
+      "en": "fund pooling (cash sweeping)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "功能",
+      "pinyin": "gōngnéng",
+      "en": "function; feature",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "单独",
+      "pinyin": "dāndú",
+      "en": "separately; on one's own",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "自动",
+      "pinyin": "zìdòng",
+      "en": "automatically",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "统一",
+      "pinyin": "tǒngyī",
+      "en": "unified; together as one",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "发行",
+      "pinyin": "fāxíng",
+      "en": "to issue (money, shares)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "形式",
+      "pinyin": "xíngshì",
+      "en": "form",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "分层",
+      "pinyin": "fēncéng",
+      "en": "layered; in layers",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "结构",
+      "pinyin": "jiégòu",
+      "en": "structure",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "集团",
+      "pinyin": "jítuán",
+      "en": "group (of companies)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "连锁",
+      "pinyin": "liánsuǒ",
+      "en": "chain (of stores)",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "中国建设银行",
+      "py": "Zhōngguó Jiànshè Yínháng",
+      "en": "China Construction Bank"
+    },
+    {
+      "w": "池州市",
+      "py": "Chízhōu Shì",
+      "en": "Chizhou City"
+    },
+    {
+      "w": "市",
+      "py": "shì",
+      "en": "city"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "完成",
+      "py": "wánchéng",
+      "en": "to complete"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action)"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifier particle)"
+    },
+    {
+      "w": "一个",
+      "py": "yí ge",
+      "en": "a; one"
+    },
+    {
+      "w": "城市",
+      "py": "chéngshì",
+      "en": "city"
+    },
+    {
+      "w": "12月4日",
+      "py": "shí'èr yuè sì rì",
+      "en": "December 4"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "消息",
+      "py": "xiāoxi",
+      "en": "news"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this (time)"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have"
+    },
+    {
+      "w": "一年",
+      "py": "yì nián",
+      "en": "one year; a year"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to exceed"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "to be in"
+    },
+    {
+      "w": "不同",
+      "py": "bùtóng",
+      "en": "different"
+    },
+    {
+      "w": "地方",
+      "py": "dìfang",
+      "en": "place"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "很难",
+      "py": "hěn nán",
+      "en": "very difficult"
+    },
+    {
+      "w": "一层一层",
+      "py": "yì céng yì céng",
+      "en": "level by level"
+    },
+    {
+      "w": "层",
+      "py": "céng",
+      "en": "level; layer"
+    },
+    {
+      "w": "地",
+      "py": "de",
+      "en": "(adverb particle)"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "分开",
+      "py": "fēnkāi",
+      "en": "separately"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "现金",
+      "py": "xiànjīn",
+      "en": "cash"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "for; to"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to open"
+    },
+    {
+      "w": "母钱包",
+      "py": "mǔ qiánbāo",
+      "en": "parent wallet"
+    },
+    {
+      "w": "子钱包",
+      "py": "zǐ qiánbāo",
+      "en": "child wallet"
+    },
+    {
+      "w": "钱包",
+      "py": "qiánbāo",
+      "en": "wallet"
+    },
+    {
+      "w": "母",
+      "py": "mǔ",
+      "en": "parent; mother"
+    },
+    {
+      "w": "子",
+      "py": "zǐ",
+      "en": "child"
+    },
+    {
+      "w": "又",
+      "py": "yòu",
+      "en": "also; and then"
+    },
+    {
+      "w": "下面",
+      "py": "xiàmian",
+      "en": "below; under"
+    },
+    {
+      "w": "几个",
+      "py": "jǐ ge",
+      "en": "several"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "加上",
+      "py": "jiāshang",
+      "en": "to add"
+    },
+    {
+      "w": "这样",
+      "py": "zhèyàng",
+      "en": "this way"
+    },
+    {
+      "w": "每个",
+      "py": "měi ge",
+      "en": "each"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to"
+    },
+    {
+      "w": "最后",
+      "py": "zuìhòu",
+      "en": "finally"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by"
+    },
+    {
+      "w": "中国人民银行",
+      "py": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "digital"
+    },
+    {
+      "w": "人民币",
+      "py": "rénmínbì",
+      "en": "renminbi (RMB)"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "适合",
+      "py": "shìhé",
+      "en": "to suit"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "结算",
+      "pinyin": "jiésuàn",
+      "pos": "verb / noun",
+      "en": "to settle (accounts); settlement",
+      "note": "Used for moving money to close a deal or a period of business. Common: 统一结算 (settle centrally), 结算方式 (settlement method), 跨境结算 (cross-border settlement), T+1结算 (next-day settlement), 结算周期 (settlement cycle).",
+      "examples": [
+        {
+          "zh": "这家银行用数字人民币帮企业做跨境结算。",
+          "py": "Zhè jiā yínháng yòng shùzì rénmínbì bāng qǐyè zuò kuàjìng jiésuàn.",
+          "en": "This bank uses the digital yuan to help companies with cross-border settlement."
+        },
+        {
+          "zh": "我们在报表里加了一列，看每个商户的平均结算时间。",
+          "py": "Wǒmen zài bàobiǎo lǐ jiā le yí liè, kàn měi ge shānghù de píngjūn jiésuàn shíjiān.",
+          "en": "We added a column to the report to see each merchant's average settlement time."
+        },
+        {
+          "zh": "吃完饭以后，我们一起去前台结算吧。",
+          "py": "Chī wán fàn yǐhòu, wǒmen yìqǐ qù qiántái jiésuàn ba.",
+          "en": "After the meal, let's go to the front desk together to pay the bill."
+        }
+      ]
+    },
+    {
+      "hanzi": "收单",
+      "pinyin": "shōudān",
+      "pos": "noun / verb",
+      "en": "merchant acquiring; to process payments for merchants",
+      "note": "An industry term for the service that lets shops accept card, QR-code or wallet payments and receive the money. Common: 收单业务 (acquiring business), 收单机构 (acquirer), 收单金额 (acquiring volume), 线下收单 (offline acquiring).",
+      "examples": [
+        {
+          "zh": "这家支付公司主要做线下收单业务。",
+          "py": "Zhè jiā zhīfù gōngsī zhǔyào zuò xiànxià shōudān yèwù.",
+          "en": "This payment company mainly does offline merchant acquiring."
+        },
+        {
+          "zh": "我们的平台这个月的收单金额比上个月增加了百分之十二。",
+          "py": "Wǒmen de píngtái zhège yuè de shōudān jīn'é bǐ shàng ge yuè zēngjiā le bǎi fēn zhī shí'èr.",
+          "en": "Our platform's acquiring volume this month rose 12% compared with last month."
+        },
+        {
+          "zh": "小王开了一家奶茶店，银行给他装了收单机器，顾客扫码就能付钱。",
+          "py": "Xiǎo Wáng kāi le yì jiā nǎichádiàn, yínháng gěi tā zhuāng le shōudān jīqì, gùkè sǎo mǎ jiù néng fù qián.",
+          "en": "Xiao Wang opened a milk-tea shop, and the bank installed a payment terminal for him, so customers can pay by scanning a code."
+        }
+      ]
+    }
+  ]
+}
