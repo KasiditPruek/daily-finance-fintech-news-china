@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-08",
+  "category": "banking",
+  "title_zh": "任期到了，许建平不再担任兰州银行董事长",
+  "title_en": "His term over, Xu Jianping steps down as chairman of Bank of Lanzhou",
+  "paragraphs": [
+    {
+      "zh": "12月7日，兰州银行发布公告说，董事会收到了董事长许建平的辞职报告。他辞职的原因是任期已经满了。辞职以后，他在这家银行不再有任何职务。",
+      "en": "On December 7, Bank of Lanzhou released an announcement saying its board of directors had received a resignation report from chairman Xu Jianping. The reason for his resignation is that his term of office has ended. After resigning, he no longer holds any position at the bank."
+    },
+    {
+      "zh": "许建平从2019年开始担任兰州银行董事长，以前在建设银行和甘肃银行工作过。公告发布时，他还持有这家银行19.1万股股票。",
+      "en": "Xu Jianping became chairman of Bank of Lanzhou in 2019. Before that, he worked at China Construction Bank and Bank of Gansu. When the announcement was released, he still held 191,000 shares of the bank."
+    },
+    {
+      "zh": "在选出新董事长以前，由行长刘敏暂时负责董事长的工作。董事会还提名贾正晞为董事候选人，这还需要股东大会同意。贾正晞1982年出生，曾经在工商银行工作，今年12月开始担任兰州银行党委书记。",
+      "en": "Until a new chairman is chosen, the bank's president, Liu Min, will temporarily take charge of the chairman's work. The board also nominated Jia Zhengxi as a director candidate; this still needs approval from the shareholders' meeting. Jia Zhengxi was born in 1982, once worked at ICBC, and became the bank's Party secretary in December this year."
+    },
+    {
+      "zh": "兰州银行是甘肃省的一家上市银行。今年前三个季度，它的营业收入是63.07亿元，比去年同期增长6.47%；净利润是13.53亿元，比去年同期下降10.03%。",
+      "en": "Bank of Lanzhou is a listed bank in Gansu Province. In the first three quarters of this year, its operating revenue was 6.307 billion yuan, up 6.47% from the same period last year; its net profit was 1.353 billion yuan, down 10.03% from the same period last year."
+    }
+  ],
+  "source": {
+    "name": "澎湃新闻",
+    "name_en": "The Paper",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34647872"
+  },
+  "vocab": [
+    {
+      "hanzi": "担任",
+      "pinyin": "dānrèn",
+      "en": "to serve as; to hold (a post)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "董事长",
+      "pinyin": "dǒngshìzhǎng",
+      "en": "chairman (of a company's board)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "董事",
+      "pinyin": "dǒngshì",
+      "en": "director (board member)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to release; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "en": "announcement; public notice",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "董事会",
+      "pinyin": "dǒngshìhuì",
+      "en": "board of directors",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "辞职",
+      "pinyin": "cízhí",
+      "en": "to resign; resignation",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报告",
+      "pinyin": "bàogào",
+      "en": "report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "职务",
+      "pinyin": "zhíwù",
+      "en": "post; position (at work)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "持有",
+      "pinyin": "chíyǒu",
+      "en": "to hold (shares, assets)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "股",
+      "pinyin": "gǔ",
+      "en": "share (of a company)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; share",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "选出",
+      "pinyin": "xuǎnchū",
+      "en": "to choose; to elect",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "行长",
+      "pinyin": "hángzhǎng",
+      "en": "president (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "提名",
+      "pinyin": "tímíng",
+      "en": "to nominate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "候选人",
+      "pinyin": "hòuxuǎnrén",
+      "en": "candidate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "股东大会",
+      "pinyin": "gǔdōng dàhuì",
+      "en": "shareholders' meeting",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "曾经",
+      "pinyin": "céngjīng",
+      "en": "once; at one time (in the past)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "党委书记",
+      "pinyin": "dǎngwěi shūjì",
+      "en": "Party secretary (head of the Party committee)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "en": "listed (on a stock exchange); to go public",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "en": "quarter (of a year)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "营业收入",
+      "pinyin": "yíngyè shōurù",
+      "en": "operating revenue",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million (100,000,000)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "en": "the same period",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "增长",
+      "pinyin": "zēngzhǎng",
+      "en": "to grow; to increase",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "净利润",
+      "pinyin": "jìnglìrùn",
+      "en": "net profit",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "en": "to fall; to decline",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "任期",
+      "py": "rènqī",
+      "en": "term of office"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "up to; by"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action / change)"
+    },
+    {
+      "w": "许建平",
+      "py": "Xǔ Jiànpíng",
+      "en": "Xu Jianping (a person's name)"
+    },
+    {
+      "w": "不再",
+      "py": "bú zài",
+      "en": "no longer"
+    },
+    {
+      "w": "兰州",
+      "py": "Lánzhōu",
+      "en": "Lanzhou (capital of Gansu Province)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "收到",
+      "py": "shōudào",
+      "en": "to receive"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / attributive particle)"
+    },
+    {
+      "w": "他",
+      "py": "tā",
+      "en": "he; him"
+    },
+    {
+      "w": "原因",
+      "py": "yuányīn",
+      "en": "reason"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "满",
+      "py": "mǎn",
+      "en": "to expire; be full (of a term)"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies, banks)"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have"
+    },
+    {
+      "w": "任何",
+      "py": "rènhé",
+      "en": "any"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before; previously"
+    },
+    {
+      "w": "建设银行",
+      "py": "Jiànshè Yínháng",
+      "en": "China Construction Bank (CCB)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "甘肃银行",
+      "py": "Gānsù Yínháng",
+      "en": "Bank of Gansu"
+    },
+    {
+      "w": "工作",
+      "py": "gōngzuò",
+      "en": "to work; work"
+    },
+    {
+      "w": "过",
+      "py": "guo",
+      "en": "(particle: past experience)"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when; at the time"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "19.1万",
+      "py": "shíjiǔ diǎn yī wàn",
+      "en": "191,000"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by (someone)"
+    },
+    {
+      "w": "刘敏",
+      "py": "Liú Mǐn",
+      "en": "Liu Min (a person's name)"
+    },
+    {
+      "w": "暂时",
+      "py": "zànshí",
+      "en": "temporarily"
+    },
+    {
+      "w": "负责",
+      "py": "fùzé",
+      "en": "to be responsible for"
+    },
+    {
+      "w": "贾正晞",
+      "py": "Jiǎ Zhèngxī",
+      "en": "Jia Zhengxi (a person's name)"
+    },
+    {
+      "w": "为",
+      "py": "wéi",
+      "en": "as"
+    },
+    {
+      "w": "需要",
+      "py": "xūyào",
+      "en": "to need"
+    },
+    {
+      "w": "同意",
+      "py": "tóngyì",
+      "en": "to agree; approve"
+    },
+    {
+      "w": "出生",
+      "py": "chūshēng",
+      "en": "to be born"
+    },
+    {
+      "w": "工商银行",
+      "py": "Gōngshāng Yínháng",
+      "en": "Industrial and Commercial Bank of China (ICBC)"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "甘肃省",
+      "py": "Gānsù Shěng",
+      "en": "Gansu Province"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "first (… months/quarters)"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "compared with"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "董事长",
+      "pinyin": "dǒngshìzhǎng",
+      "pos": "noun",
+      "en": "chairman (of the board of a company or bank)",
+      "note": "Different from 行长 (bank president, who runs daily business). Common phrases: 担任董事长 (to serve as chairman), 新任董事长 (newly appointed chairman), 董事长辞职 (the chairman resigns).",
+      "examples": [
+        {
+          "zh": "这家银行的董事长今天辞职了。",
+          "py": "Zhè jiā yínháng de dǒngshìzhǎng jīntiān cízhí le.",
+          "en": "The chairman of this bank resigned today."
+        },
+        {
+          "zh": "我叔叔开了一家小公司，他自己就是董事长。",
+          "py": "Wǒ shūshu kāi le yì jiā xiǎo gōngsī, tā zìjǐ jiù shì dǒngshìzhǎng.",
+          "en": "My uncle opened a small company, and he is the chairman himself."
+        },
+        {
+          "zh": "董事长下个月要看我们部门的数据报告。",
+          "py": "Dǒngshìzhǎng xià gè yuè yào kàn wǒmen bùmén de shùjù bàogào.",
+          "en": "The chairman wants to see our department's data report next month."
+        }
+      ]
+    },
+    {
+      "hanzi": "净利润",
+      "pinyin": "jìnglìrùn",
+      "pos": "noun",
+      "en": "net profit",
+      "note": "The profit left after all costs and taxes. Common phrases: 净利润增长/下降 (net profit rises/falls), 归母净利润 (net profit attributable to shareholders), 净利润率 (net profit margin).",
+      "examples": [
+        {
+          "zh": "今年前三个季度，这家银行的净利润下降了百分之十。",
+          "py": "Jīnnián qián sān gè jìdù, zhè jiā yínháng de jìnglìrùn xiàjiàng le bǎi fēn zhī shí.",
+          "en": "In the first three quarters of this year, the bank's net profit fell by 10%."
+        },
+        {
+          "zh": "我朋友的咖啡店收入不少，可是净利润很低。",
+          "py": "Wǒ péngyou de kāfēidiàn shōurù bù shǎo, kěshì jìnglìrùn hěn dī.",
+          "en": "My friend's coffee shop has quite a lot of income, but its net profit is very low."
+        },
+        {
+          "zh": "请把每个产品的净利润都放进这张表格。",
+          "py": "Qǐng bǎ měi gè chǎnpǐn de jìnglìrùn dōu fàng jìn zhè zhāng biǎogé.",
+          "en": "Please put the net profit of every product into this table."
+        }
+      ]
+    }
+  ]
+}

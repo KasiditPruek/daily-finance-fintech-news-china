@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-08",
+  "category": "business",
+  "title_zh": "珠海航展第一天，中国商飞拿到约250架飞机订单",
+  "title_en": "On the first day of the Zhuhai Airshow, COMAC wins orders for about 250 planes",
+  "paragraphs": [
+    {
+      "zh": "第十六届中国航展12月7日在广东珠海开幕。到今年，这个航展已经有30年的历史了。1100多家企业和机构参加了这次展览。",
+      "en": "The 16th China Airshow opened in Zhuhai, Guangdong on December 7. As of this year, the airshow has a 30-year history. More than 1,100 companies and organizations took part in this exhibition."
+    },
+    {
+      "zh": "开幕当天，中国商飞和多家航空公司、租赁公司签了订单，一共约250架C919和C909飞机。买家包括中国国际航空、四川航空和中银金融租赁等。",
+      "en": "On the opening day, COMAC signed orders with several airlines and leasing companies for about 250 C919 and C909 planes in total. The buyers include Air China, Sichuan Airlines and Bank of China Financial Leasing."
+    },
+    {
+      "zh": "中国商飞是中国生产大型客机的公司。C919是它生产的大型客机，C909是一种小一点儿的支线客机。",
+      "en": "COMAC is the Chinese company that makes large passenger planes. The C919 is its large passenger jet, and the C909 is a slightly smaller regional jet."
+    },
+    {
+      "zh": "到12月7日，中国商飞已经交付了45架C919。今年1月到11月，C919一共飞了40283个航班，比去年同期增加了101%。",
+      "en": "By December 7, COMAC had delivered 45 C919 planes. From January to November this year, the C919 flew 40,283 flights in total, 101% more than in the same period last year."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103471697.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "航展",
+      "pinyin": "hángzhǎn",
+      "en": "airshow (aviation exhibition)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国商飞",
+      "pinyin": "Zhōngguó Shāngfēi",
+      "en": "COMAC (Commercial Aircraft Corporation of China)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "en": "about; approximately",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "架",
+      "pinyin": "jià",
+      "en": "(measure word for planes)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "订单",
+      "pinyin": "dìngdān",
+      "en": "order (for goods)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "届",
+      "pinyin": "jiè",
+      "en": "(measure word for regular events: session, edition)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "开幕",
+      "pinyin": "kāimù",
+      "en": "to open (an event)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "organization; institution",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "展览",
+      "pinyin": "zhǎnlǎn",
+      "en": "exhibition",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "当天",
+      "pinyin": "dàngtiān",
+      "en": "that day; the same day",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "航空公司",
+      "pinyin": "hángkōng gōngsī",
+      "en": "airline",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "租赁",
+      "pinyin": "zūlìn",
+      "en": "leasing; to lease",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "签",
+      "pinyin": "qiān",
+      "en": "to sign",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "买家",
+      "pinyin": "mǎijiā",
+      "en": "buyer",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "包括",
+      "pinyin": "bāokuò",
+      "en": "to include",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "生产",
+      "pinyin": "shēngchǎn",
+      "en": "to produce; to make",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "大型",
+      "pinyin": "dàxíng",
+      "en": "large (in size or scale)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "客机",
+      "pinyin": "kèjī",
+      "en": "passenger plane",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支线",
+      "pinyin": "zhīxiàn",
+      "en": "regional (route); branch line",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "交付",
+      "pinyin": "jiāofù",
+      "en": "to deliver (finished products to a buyer)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "en": "the same period",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "珠海",
+      "py": "Zhūhǎi",
+      "en": "Zhuhai (a city in Guangdong)"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "天",
+      "py": "tiān",
+      "en": "day"
+    },
+    {
+      "w": "拿到",
+      "py": "nádào",
+      "en": "to get; obtain"
+    },
+    {
+      "w": "飞机",
+      "py": "fēijī",
+      "en": "airplane"
+    },
+    {
+      "w": "第",
+      "py": "dì",
+      "en": "(prefix for ordinal numbers)"
+    },
+    {
+      "w": "十六",
+      "py": "shíliù",
+      "en": "sixteen"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "广东",
+      "py": "Guǎngdōng",
+      "en": "Guangdong Province"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "up to; by"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / attributive particle)"
+    },
+    {
+      "w": "历史",
+      "py": "lìshǐ",
+      "en": "history"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action / change)"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more than; many"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies, banks)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "参加",
+      "py": "cānjiā",
+      "en": "to take part in"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "中国国际航空",
+      "py": "Zhōngguó Guójì Hángkōng",
+      "en": "Air China"
+    },
+    {
+      "w": "四川航空",
+      "py": "Sìchuān Hángkōng",
+      "en": "Sichuan Airlines"
+    },
+    {
+      "w": "中银金融租赁",
+      "py": "Zhōngyín Jīnróng Zūlìn",
+      "en": "Bank of China Financial Leasing"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; etc."
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "一种",
+      "py": "yì zhǒng",
+      "en": "a kind of"
+    },
+    {
+      "w": "小",
+      "py": "xiǎo",
+      "en": "small"
+    },
+    {
+      "w": "一点儿",
+      "py": "yìdiǎnr",
+      "en": "a little"
+    },
+    {
+      "w": "飞",
+      "py": "fēi",
+      "en": "to fly"
+    },
+    {
+      "w": "航班",
+      "py": "hángbān",
+      "en": "flight"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "compared with"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to increase"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "订单",
+      "pinyin": "dìngdān",
+      "pos": "noun",
+      "en": "order (for goods or services)",
+      "note": "Measure word: 一笔订单 / 一个订单. Common phrases: 签订单 (to sign an order), 拿到订单 (to win an order), 大订单 (a big order), 订单量 (order volume).",
+      "examples": [
+        {
+          "zh": "这家工厂今年拿到了很多海外订单。",
+          "py": "Zhè jiā gōngchǎng jīnnián nádào le hěn duō hǎiwài dìngdān.",
+          "en": "This factory won a lot of overseas orders this year."
+        },
+        {
+          "zh": "我在网上买了一本书，订单显示明天能到。",
+          "py": "Wǒ zài wǎngshang mǎi le yì běn shū, dìngdān xiǎnshì míngtiān néng dào.",
+          "en": "I bought a book online, and the order shows it will arrive tomorrow."
+        },
+        {
+          "zh": "请帮我查一下上个月平台订单量的变化。",
+          "py": "Qǐng bāng wǒ chá yíxià shàng gè yuè píngtái dìngdānliàng de biànhuà.",
+          "en": "Please check the change in the platform's order volume last month for me."
+        }
+      ]
+    },
+    {
+      "hanzi": "交付",
+      "pinyin": "jiāofù",
+      "pos": "verb",
+      "en": "to deliver (finished products, e.g. planes, cars, homes, to the buyer)",
+      "note": "Used for big products and projects, not for small parcels (use 送 / 配送 for those). Common phrases: 交付使用 (to hand over for use), 交付量 (number delivered), 按时交付 (to deliver on time).",
+      "examples": [
+        {
+          "zh": "这家汽车公司上个月交付了三万辆新车。",
+          "py": "Zhè jiā qìchē gōngsī shàng gè yuè jiāofù le sān wàn liàng xīn chē.",
+          "en": "This car company delivered 30,000 new cars last month."
+        },
+        {
+          "zh": "我们买的新房子明年夏天交付。",
+          "py": "Wǒmen mǎi de xīn fángzi míngnián xiàtiān jiāofù.",
+          "en": "The new apartment we bought will be handed over next summer."
+        },
+        {
+          "zh": "这个数据项目必须在月底以前交付给客户。",
+          "py": "Zhège shùjù xiàngmù bìxū zài yuèdǐ yǐqián jiāofù gěi kèhù.",
+          "en": "This data project must be delivered to the client before the end of the month."
+        }
+      ]
+    }
+  ]
+}
