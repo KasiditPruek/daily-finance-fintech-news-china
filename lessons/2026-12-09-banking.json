@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-09",
+  "category": "banking",
+  "title_zh": "为了“开门红”，安徽和湖北几家农商行暂停午休和周末轮休",
+  "title_en": "For the \"strong start\" season, several rural commercial banks in Anhui and Hubei suspend lunch-break and weekend rest rotations",
+  "paragraphs": [
+    {
+      "zh": "“开门红”是中国银行业常用的一个说法，指新一年的第一个季度。每年这个时候，很多银行都会努力吸引新的存款和客户。",
+      "en": "\"Kaimenhong\" (a \"strong start\") is a common expression in China's banking industry, meaning the first quarter of a new year. At this time every year, many banks work hard to attract new deposits and customers."
+    },
+    {
+      "zh": "最近，安徽和湖北的一些农村商业银行发了通知，暂时取消网点员工中午和周末的轮流休息。比如，安徽的颍淮农商行和颍东农商行从12月5日起，所有网点从周一到周日都营业。",
+      "en": "Recently, some rural commercial banks in Anhui and Hubei sent out notices that temporarily cancel the rotating rest for branch staff at midday and on weekends. For example, Anhui's Yinghuai Rural Commercial Bank and Yingdong Rural Commercial Bank have had all branches open from Monday to Sunday since December 5."
+    },
+    {
+      "zh": "湖北的罗田农商行也表示，从2026年12月2日到2027年3月31日，网点不再安排周末和中午轮休。安徽的蚌埠农商行在12月4日公布了一个约17.75万元的装修项目，要在12月31日以前把40个网点装修成“开门红”的样子。",
+      "en": "Hubei's Luotian Rural Commercial Bank also said that from December 2, 2026 to March 31, 2027, its branches will no longer arrange weekend and midday rest rotations. Anhui's Bengbu Rural Commercial Bank announced on December 4 a decoration project of about 177,500 yuan, to decorate 40 branches in the \"strong start\" style before December 31."
+    },
+    {
+      "zh": "第一财经12月8日报道了这些消息。另外，中国人民银行在11月底发布了关于存款和贷款利率的新规定，第一次对“高息揽储”作了明确的说明。“高息揽储”是指银行用过高的利息来拉存款。",
+      "en": "Yicai reported this news on December 8. In addition, the People's Bank of China released new rules on deposit and loan interest rates at the end of November, giving a clear definition of \"high-interest deposit grabbing\" for the first time. \"High-interest deposit grabbing\" means a bank using overly high interest to pull in deposits."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103473653.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "开门红",
+      "pinyin": "kāiménhóng",
+      "en": "\"strong start\": the banks' sales push in the first quarter of the year",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "农商行",
+      "pinyin": "nóngshāngháng",
+      "en": "rural commercial bank (short for 农村商业银行)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "暂停",
+      "pinyin": "zàntíng",
+      "en": "to suspend; to pause",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "午休",
+      "pinyin": "wǔxiū",
+      "en": "lunch break",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "轮休",
+      "pinyin": "lúnxiū",
+      "en": "to take rest days in rotation",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "银行业",
+      "pinyin": "yínhángyè",
+      "en": "banking industry",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "常用",
+      "pinyin": "chángyòng",
+      "en": "commonly used",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "说法",
+      "pinyin": "shuōfǎ",
+      "en": "expression; way of saying something",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "en": "quarter (of a year)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "en": "deposit; savings",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "农村",
+      "pinyin": "nóngcūn",
+      "en": "countryside; rural area",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商业",
+      "pinyin": "shāngyè",
+      "en": "commerce; commercial",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "取消",
+      "pinyin": "qǔxiāo",
+      "en": "to cancel",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "网点",
+      "pinyin": "wǎngdiǎn",
+      "en": "branch; service outlet",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "staff; employee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "轮流",
+      "pinyin": "lúnliú",
+      "en": "to take turns",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "营业",
+      "pinyin": "yíngyè",
+      "en": "to be open for business",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "en": "about; approximately",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "装修",
+      "pinyin": "zhuāngxiū",
+      "en": "to decorate; to renovate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "en": "project; item",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report (news)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to release; to issue",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "en": "loan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "高息揽储",
+      "pinyin": "gāoxī lǎnchǔ",
+      "en": "attracting deposits with improperly high interest",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "明确",
+      "pinyin": "míngquè",
+      "en": "clear; explicit",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "利息",
+      "pinyin": "lìxī",
+      "en": "interest (on money)",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/structural particle)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to want; will"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "为了",
+      "py": "wèile",
+      "en": "for; in order to"
+    },
+    {
+      "w": "安徽",
+      "py": "Ānhuī",
+      "en": "Anhui (a province in China)"
+    },
+    {
+      "w": "湖北",
+      "py": "Húběi",
+      "en": "Hubei (a province in China)"
+    },
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "several; a few"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies, banks)"
+    },
+    {
+      "w": "周末",
+      "py": "zhōumò",
+      "en": "weekend"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "指",
+      "py": "zhǐ",
+      "en": "to mean; to refer to"
+    },
+    {
+      "w": "第一",
+      "py": "dìyī",
+      "en": "first"
+    },
+    {
+      "w": "每年",
+      "py": "měinián",
+      "en": "every year"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "努力",
+      "py": "nǔlì",
+      "en": "to work hard"
+    },
+    {
+      "w": "吸引",
+      "py": "xīyǐn",
+      "en": "to attract"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to send out; to issue"
+    },
+    {
+      "w": "通知",
+      "py": "tōngzhī",
+      "en": "notice"
+    },
+    {
+      "w": "暂时",
+      "py": "zànshí",
+      "en": "temporarily"
+    },
+    {
+      "w": "中午",
+      "py": "zhōngwǔ",
+      "en": "noon; midday"
+    },
+    {
+      "w": "休息",
+      "py": "xiūxi",
+      "en": "rest; to rest"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "颍淮农商行",
+      "py": "Yǐnghuái Nóngshāngháng",
+      "en": "Yinghuai Rural Commercial Bank"
+    },
+    {
+      "w": "颍东农商行",
+      "py": "Yǐngdōng Nóngshāngháng",
+      "en": "Yingdong Rural Commercial Bank"
+    },
+    {
+      "w": "起",
+      "py": "qǐ",
+      "en": "(从…起) starting from"
+    },
+    {
+      "w": "所有",
+      "py": "suǒyǒu",
+      "en": "all"
+    },
+    {
+      "w": "周一",
+      "py": "zhōuyī",
+      "en": "Monday"
+    },
+    {
+      "w": "周日",
+      "py": "zhōurì",
+      "en": "Sunday"
+    },
+    {
+      "w": "罗田农商行",
+      "py": "Luótián Nóngshāngháng",
+      "en": "Luotian Rural Commercial Bank"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "不再",
+      "py": "bú zài",
+      "en": "no longer"
+    },
+    {
+      "w": "安排",
+      "py": "ānpái",
+      "en": "to arrange"
+    },
+    {
+      "w": "蚌埠农商行",
+      "py": "Bèngbù Nóngshāngháng",
+      "en": "Bengbu Rural Commercial Bank"
+    },
+    {
+      "w": "公布",
+      "py": "gōngbù",
+      "en": "to announce"
+    },
+    {
+      "w": "万元",
+      "py": "wàn yuán",
+      "en": "ten thousand yuan"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(particle putting the object before the verb)"
+    },
+    {
+      "w": "成",
+      "py": "chéng",
+      "en": "into; to become"
+    },
+    {
+      "w": "样子",
+      "py": "yàngzi",
+      "en": "look; style"
+    },
+    {
+      "w": "第一财经",
+      "py": "Dì-yī Cáijīng",
+      "en": "Yicai (China Business Network)"
+    },
+    {
+      "w": "消息",
+      "py": "xiāoxi",
+      "en": "news"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "中国人民银行",
+      "py": "Zhōngguó Rénmín Yínháng",
+      "en": "the People's Bank of China (central bank)"
+    },
+    {
+      "w": "底",
+      "py": "dǐ",
+      "en": "end (of a month or year)"
+    },
+    {
+      "w": "关于",
+      "py": "guānyú",
+      "en": "about; on"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "第一次",
+      "py": "dì-yī cì",
+      "en": "the first time"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "to; regarding"
+    },
+    {
+      "w": "作",
+      "py": "zuò",
+      "en": "to make; to do"
+    },
+    {
+      "w": "说明",
+      "py": "shuōmíng",
+      "en": "explanation"
+    },
+    {
+      "w": "过高",
+      "py": "guò gāo",
+      "en": "too high"
+    },
+    {
+      "w": "拉",
+      "py": "lā",
+      "en": "to pull in; to attract"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "(links method and purpose)"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "pos": "noun",
+      "en": "deposit; savings",
+      "note": "Common collocations: 存款利率 (deposit rate), 定期存款 (fixed-term deposit), 活期存款 (demand deposit), 吸收存款 (take in deposits).",
+      "examples": [
+        {
+          "zh": "很多银行最近下调了定期存款的利率。",
+          "py": "Hěn duō yínháng zuìjìn xiàtiáo le dìngqī cúnkuǎn de lìlǜ.",
+          "en": "Many banks have recently lowered their fixed-term deposit rates."
+        },
+        {
+          "zh": "我们每个月都会分析用户存款余额的变化。",
+          "py": "Wǒmen měi gè yuè dōu huì fēnxī yònghù cúnkuǎn yú'é de biànhuà.",
+          "en": "Every month we analyze changes in users' deposit balances."
+        },
+        {
+          "zh": "他工作了三年，已经有了一笔不少的存款。",
+          "py": "Tā gōngzuò le sān nián, yǐjīng yǒu le yì bǐ bù shǎo de cúnkuǎn.",
+          "en": "He has worked for three years and already has quite a lot of savings."
+        }
+      ]
+    },
+    {
+      "hanzi": "网点",
+      "pinyin": "wǎngdiǎn",
+      "pos": "noun",
+      "en": "branch; service outlet",
+      "note": "Used for bank branches and service points: 银行网点 (bank branch), 营业网点 (business outlet), 网点数量 (number of branches); 关闭网点 / 新开网点.",
+      "examples": [
+        {
+          "zh": "这家银行今年关闭了二十多个网点。",
+          "py": "Zhè jiā yínháng jīnnián guānbì le èrshí duō gè wǎngdiǎn.",
+          "en": "This bank closed more than twenty branches this year."
+        },
+        {
+          "zh": "线上用户越来越多，去网点办业务的人越来越少。",
+          "py": "Xiànshàng yònghù yuè lái yuè duō, qù wǎngdiǎn bàn yèwù de rén yuè lái yuè shǎo.",
+          "en": "As online users grow, fewer and fewer people go to branches to do their banking."
+        },
+        {
+          "zh": "我家附近有一个快递网点，取包裹很方便。",
+          "py": "Wǒ jiā fùjìn yǒu yí gè kuàidì wǎngdiǎn, qǔ bāoguǒ hěn fāngbiàn.",
+          "en": "There's a delivery service point near my home, so picking up parcels is convenient."
+        }
+      ]
+    }
+  ]
+}

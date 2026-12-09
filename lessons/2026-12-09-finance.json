@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-09",
+  "category": "finance",
+  "title_zh": "中国今年前11个月的进出口比去年多了20.8%",
+  "title_en": "China's imports and exports in the first 11 months of this year were 20.8% higher than last year",
+  "paragraphs": [
+    {
+      "zh": "12月8日，海关总署公布了新的外贸数据。海关总署是中国管理进出口的政府部门。数据显示，今年1月到11月，中国货物进出口的总额是49.8万亿元人民币，比去年同期增长了20.8%。",
+      "en": "On December 8, the General Administration of Customs released new foreign trade data. The General Administration of Customs is the Chinese government department that manages imports and exports. The data show that from January to November this year, the total value of China's goods imports and exports was 49.8 trillion yuan, up 20.8% from the same period last year."
+    },
+    {
+      "zh": "其中，出口有28.87万亿元，比去年多18.1%；进口有20.93万亿元，比去年多24.6%，进口涨得比出口快。在出口的商品里，集成电路和3D打印机的出口都增加了一倍，锂电池的出口增加了39.4%。",
+      "en": "Of this, exports were 28.87 trillion yuan, 18.1% more than last year; imports were 20.93 trillion yuan, 24.6% more than last year, so imports rose faster than exports. Among exported goods, exports of integrated circuits and 3D printers both doubled, and exports of lithium batteries rose 39.4%."
+    },
+    {
+      "zh": "只看11月一个月，中国的进出口是4.99万亿元，比去年11月多了27.8%。从今年3月到11月，每个月的进出口都超过了4万亿元。",
+      "en": "Looking at November alone, China's imports and exports were 4.99 trillion yuan, 27.8% more than in November last year. From March to November this year, imports and exports went above 4 trillion yuan every month."
+    },
+    {
+      "zh": "中国和东盟之间的贸易最多，一共8.52万亿元，多了24.8%。东盟有十一个东南亚国家，包括泰国、越南和马来西亚等。中国和欧盟、美国之间的贸易分别是5.85万亿元和4万亿元，增长了8.9%和8.6%。",
+      "en": "Trade between China and ASEAN was the largest, 8.52 trillion yuan in total, up 24.8%. ASEAN has eleven Southeast Asian countries, including Thailand, Vietnam and Malaysia. China's trade with the EU and with the United States was 5.85 trillion yuan and 4 trillion yuan respectively, up 8.9% and 8.6%."
+    }
+  ],
+  "source": {
+    "name": "新华社",
+    "name_en": "Xinhua",
+    "url": "https://www.news.cn/fortune/20261208/8c0b7efae1b14e4bb66baa45e25e4aa7/c.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "进出口",
+      "pinyin": "jìnchūkǒu",
+      "en": "imports and exports; foreign trade",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "海关总署",
+      "pinyin": "Hǎiguān Zǒngshǔ",
+      "en": "General Administration of Customs (China)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to make public",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "外贸",
+      "pinyin": "wàimào",
+      "en": "foreign trade",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "en": "government",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "显示",
+      "pinyin": "xiǎnshì",
+      "en": "to show; to display",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "货物",
+      "pinyin": "huòwù",
+      "en": "goods; cargo",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "总额",
+      "pinyin": "zǒng'é",
+      "en": "total amount",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "万亿",
+      "pinyin": "wànyì",
+      "en": "trillion",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi (RMB), China's currency",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "en": "the same period",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "增长",
+      "pinyin": "zēngzhǎng",
+      "en": "to grow; to increase",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "出口",
+      "pinyin": "chūkǒu",
+      "en": "export; to export",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "进口",
+      "pinyin": "jìnkǒu",
+      "en": "import; to import",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "涨",
+      "pinyin": "zhǎng",
+      "en": "to rise; to go up (prices, numbers)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商品",
+      "pinyin": "shāngpǐn",
+      "en": "goods; commodity",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "集成电路",
+      "pinyin": "jíchéng diànlù",
+      "en": "integrated circuit (computer chip)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "打印机",
+      "pinyin": "dǎyìnjī",
+      "en": "printer",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "锂电池",
+      "pinyin": "lǐ diànchí",
+      "en": "lithium battery",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "东盟",
+      "pinyin": "Dōngméng",
+      "en": "ASEAN (Association of Southeast Asian Nations)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "贸易",
+      "pinyin": "màoyì",
+      "en": "trade",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "东南亚",
+      "pinyin": "Dōngnányà",
+      "en": "Southeast Asia",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "包括",
+      "pinyin": "bāokuò",
+      "en": "to include",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "欧盟",
+      "pinyin": "Ōuméng",
+      "en": "the European Union (EU)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分别",
+      "pinyin": "fēnbié",
+      "en": "respectively; separately",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/structural particle)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "去",
+      "py": "qù",
+      "en": "to go"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "the first (… months)"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "数据显示",
+      "py": "shùjù xiǎnshì",
+      "en": "the data show"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (unit of money)"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them; of this"
+    },
+    {
+      "w": "得",
+      "py": "de",
+      "en": "(particle linking a verb and its result)"
+    },
+    {
+      "w": "快",
+      "py": "kuài",
+      "en": "fast"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to increase"
+    },
+    {
+      "w": "倍",
+      "py": "bèi",
+      "en": "times; -fold"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "看",
+      "py": "kàn",
+      "en": "to look at"
+    },
+    {
+      "w": "每",
+      "py": "měi",
+      "en": "every"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to exceed; to go above"
+    },
+    {
+      "w": "之间",
+      "py": "zhījiān",
+      "en": "between"
+    },
+    {
+      "w": "最",
+      "py": "zuì",
+      "en": "most"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "十一",
+      "py": "shíyī",
+      "en": "eleven"
+    },
+    {
+      "w": "国家",
+      "py": "guójiā",
+      "en": "country"
+    },
+    {
+      "w": "泰国",
+      "py": "Tàiguó",
+      "en": "Thailand"
+    },
+    {
+      "w": "越南",
+      "py": "Yuènán",
+      "en": "Vietnam"
+    },
+    {
+      "w": "马来西亚",
+      "py": "Mǎláixīyà",
+      "en": "Malaysia"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; etc."
+    },
+    {
+      "w": "美国",
+      "py": "Měiguó",
+      "en": "the United States"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "出口",
+      "pinyin": "chūkǒu",
+      "pos": "noun / verb",
+      "en": "export; to export",
+      "note": "Common collocations: 出口额 (export value), 出口增长 (export growth), 扩大出口 (expand exports); opposite: 进口 (import). Also means \"exit\" in places like stations.",
+      "examples": [
+        {
+          "zh": "今年中国汽车的出口增长得很快。",
+          "py": "Jīnnián Zhōngguó qìchē de chūkǒu zēngzhǎng de hěn kuài.",
+          "en": "China's car exports have grown quickly this year."
+        },
+        {
+          "zh": "这家公司把水果出口到很多国家。",
+          "py": "Zhè jiā gōngsī bǎ shuǐguǒ chūkǒu dào hěn duō guójiā.",
+          "en": "This company exports fruit to many countries."
+        },
+        {
+          "zh": "地铁站的出口在左边，别走错了。",
+          "py": "Dìtiězhàn de chūkǒu zài zuǒbian, bié zǒu cuò le.",
+          "en": "The subway station exit is on the left; don't go the wrong way."
+        }
+      ]
+    },
+    {
+      "hanzi": "贸易",
+      "pinyin": "màoyì",
+      "pos": "noun",
+      "en": "trade",
+      "note": "Common collocations: 国际贸易 (international trade), 贸易伙伴 (trade partner), 贸易额 (trade volume), 对外贸易 / 外贸 (foreign trade).",
+      "examples": [
+        {
+          "zh": "东盟是中国最大的贸易伙伴。",
+          "py": "Dōngméng shì Zhōngguó zuì dà de màoyì huǒbàn.",
+          "en": "ASEAN is China's largest trading partner."
+        },
+        {
+          "zh": "我们的数据平台每个月都会更新贸易数据。",
+          "py": "Wǒmen de shùjù píngtái měi gè yuè dōu huì gēngxīn màoyì shùjù.",
+          "en": "Our data platform updates the trade data every month."
+        },
+        {
+          "zh": "我哥哥在大学学的是国际贸易专业。",
+          "py": "Wǒ gēge zài dàxué xué de shì guójì màoyì zhuānyè.",
+          "en": "My older brother majored in international trade at university."
+        }
+      ]
+    }
+  ]
+}

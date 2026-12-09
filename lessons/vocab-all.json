@@ -76,7 +76,8 @@
     "2026-11-26-finance",
     "2026-11-29-finance",
     "2026-12-01-finance",
-    "2026-12-03-finance"
+    "2026-12-03-finance",
+    "2026-12-09-finance"
    ]
   },
   "三大": {
@@ -160,7 +161,8 @@
     "2026-11-11-fintech",
     "2026-11-16-fintech",
     "2026-11-18-fintech",
-    "2026-12-01-fintech"
+    "2026-12-01-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "上证指数": {
@@ -195,7 +197,8 @@
    "en": "to place an order",
    "hsk": "超纲",
    "seen": [
-    "2026-11-30-fintech"
+    "2026-11-30-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "下调": {
@@ -225,7 +228,8 @@
    "en": "to download",
    "hsk": "HSK 5",
    "seen": [
-    "2026-11-11-fintech"
+    "2026-11-11-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "下降": {
@@ -319,7 +323,7 @@
   },
   "业务": {
    "py": "yèwù",
-   "en": "business; service; transaction",
+   "en": "business; line of business",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-12-fintech",
@@ -334,7 +338,8 @@
     "2026-12-04-fintech",
     "2026-12-05-fintech",
     "2026-12-06-fintech",
-    "2026-12-07-fintech"
+    "2026-12-07-fintech",
+    "2026-12-09-business"
    ]
   },
   "业绩": {
@@ -350,7 +355,8 @@
    "en": "Southeast Asia",
    "hsk": "超纲",
    "seen": [
-    "2026-11-11-fintech"
+    "2026-11-11-fintech",
+    "2026-12-09-finance"
    ]
   },
   "东盟": {
@@ -358,7 +364,8 @@
    "en": "ASEAN (Association of Southeast Asian Nations)",
    "hsk": "超纲",
    "seen": [
-    "2026-11-29-fintech"
+    "2026-11-29-fintech",
+    "2026-12-09-finance"
    ]
   },
   "两市": {
@@ -379,14 +386,15 @@
   },
   "个人": {
    "py": "gèrén",
-   "en": "individual; personal",
+   "en": "personal; individual",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-12-finance",
     "2026-11-14-finance",
     "2026-11-15-fintech",
     "2026-11-20-finance",
-    "2026-11-26-fintech"
+    "2026-11-26-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "个股": {
@@ -892,8 +900,8 @@
   },
   "交易": {
    "py": "jiāoyì",
-   "en": "transaction, trade",
-   "hsk": "HSK 5",
+   "en": "trade; transaction",
+   "hsk": "HSK 6",
    "seen": [
     "2026-11-13-fintech",
     "2026-11-18-finance",
@@ -907,7 +915,8 @@
     "2026-12-04-finance",
     "2026-12-04-fintech",
     "2026-12-05-finance",
-    "2026-12-06-fintech"
+    "2026-12-06-fintech",
+    "2026-12-09-business"
    ]
   },
   "交易所": {
@@ -969,7 +978,8 @@
     "2026-11-25-fintech",
     "2026-11-30-finance",
     "2026-12-03-fintech",
-    "2026-12-06-finance"
+    "2026-12-06-finance",
+    "2026-12-09-business"
    ]
   },
   "京东探索研究院": {
@@ -1003,19 +1013,21 @@
    "seen": [
     "2026-11-12-fintech",
     "2026-11-15-finance",
-    "2026-12-08-fintech"
+    "2026-12-08-fintech",
+    "2026-12-09-business"
    ]
   },
   "人民币": {
    "py": "rénmínbì",
-   "en": "RMB, Chinese yuan",
+   "en": "renminbi (RMB), China's currency",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-10-fintech",
     "2026-11-14-finance",
     "2026-11-18-fintech",
     "2026-11-25-fintech",
-    "2026-12-04-finance"
+    "2026-12-04-finance",
+    "2026-12-09-finance"
    ]
   },
   "人身保险": {
@@ -1065,6 +1077,14 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-12-03-fintech"
+   ]
+  },
+  "今日头条": {
+   "py": "Jīnrì Tóutiáo",
+   "en": "Toutiao (news app)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-business"
    ]
   },
   "从中": {
@@ -1462,7 +1482,8 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-11-13-finance",
-    "2026-12-05-finance"
+    "2026-12-05-finance",
+    "2026-12-09-business"
    ]
   },
   "停摆": {
@@ -1545,6 +1566,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-08-banking"
+   ]
+  },
+  "全体": {
+   "py": "quántǐ",
+   "en": "all; the whole (staff)",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-09-business"
    ]
   },
   "全功能": {
@@ -1663,7 +1692,7 @@
   "公布": {
    "py": "gōngbù",
    "en": "to announce; to make public",
-   "hsk": "HSK 5",
+   "hsk": "HSK 6",
    "seen": [
     "2026-11-08-finance",
     "2026-11-09-finance",
@@ -1688,7 +1717,8 @@
     "2026-12-03-fintech",
     "2026-12-04-finance",
     "2026-12-07-banking",
-    "2026-12-07-finance"
+    "2026-12-07-finance",
+    "2026-12-09-finance"
    ]
   },
   "公开": {
@@ -1774,7 +1804,8 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-11-12-fintech",
-    "2026-12-01-fintech"
+    "2026-12-01-fintech",
+    "2026-12-09-business"
    ]
   },
   "写明": {
@@ -1803,18 +1834,20 @@
   },
   "农商行": {
    "py": "nóngshāngháng",
-   "en": "rural commercial bank (short form)",
+   "en": "rural commercial bank (short for 农村商业银行)",
    "hsk": "超纲",
    "seen": [
-    "2026-11-15-fintech"
+    "2026-11-15-fintech",
+    "2026-12-09-banking"
    ]
   },
   "农村": {
    "py": "nóngcūn",
-   "en": "rural area; countryside",
+   "en": "countryside; rural area",
    "hsk": "HSK 5",
    "seen": [
-    "2026-11-29-finance"
+    "2026-11-29-finance",
+    "2026-12-09-banking"
    ]
   },
   "农村商业银行": {
@@ -1892,12 +1925,28 @@
     "2026-11-30-finance"
    ]
   },
+  "出口": {
+   "py": "chūkǒu",
+   "en": "export; to export",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-finance"
+   ]
+  },
   "出款": {
    "py": "chū kuǎn",
    "en": "to pay out funds; payout",
    "hsk": "超纲",
    "seen": [
     "2026-11-23-fintech"
+   ]
+  },
+  "出行": {
+   "py": "chūxíng",
+   "en": "travel; getting around",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-fintech"
    ]
   },
   "出错": {
@@ -1922,7 +1971,8 @@
    "hsk": "HSK 5",
    "seen": [
     "2026-11-12-finance",
-    "2026-11-18-finance"
+    "2026-11-18-finance",
+    "2026-12-09-finance"
    ]
   },
   "分层": {
@@ -2052,7 +2102,8 @@
    "seen": [
     "2026-11-12-finance",
     "2026-11-28-finance",
-    "2026-12-04-fintech"
+    "2026-12-04-fintech",
+    "2026-12-09-banking"
    ]
   },
   "利润": {
@@ -2076,7 +2127,8 @@
     "2026-11-20-finance",
     "2026-11-28-finance",
     "2026-12-01-finance",
-    "2026-12-06-finance"
+    "2026-12-06-finance",
+    "2026-12-09-banking"
    ]
   },
   "利用": {
@@ -2180,6 +2232,14 @@
     "2026-11-17-fintech"
    ]
   },
+  "剪映": {
+   "py": "Jiǎnyìng",
+   "en": "CapCut (Jianying, video-editing app)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-business"
+   ]
+  },
   "副": {
    "py": "fù",
    "en": "vice-; deputy",
@@ -2213,18 +2273,20 @@
     "2026-11-21-fintech",
     "2026-11-24-fintech",
     "2026-11-28-fintech",
-    "2026-12-07-fintech"
+    "2026-12-07-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "加入": {
    "py": "jiārù",
    "en": "to join",
-   "hsk": "HSK 5",
+   "hsk": "HSK 7–9",
    "seen": [
     "2026-11-09-finance",
     "2026-11-09-fintech",
     "2026-11-24-fintech",
-    "2026-12-01-fintech"
+    "2026-12-01-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "加工": {
@@ -2272,10 +2334,11 @@
   "助手": {
    "py": "zhùshǒu",
    "en": "assistant",
-   "hsk": "HSK 5",
+   "hsk": "HSK 7–9",
    "seen": [
     "2026-11-21-fintech",
-    "2026-11-30-fintech"
+    "2026-11-30-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "劳工部": {
@@ -2301,7 +2364,8 @@
     "2026-12-05-finance",
     "2026-12-06-finance",
     "2026-12-06-fintech",
-    "2026-12-08-business"
+    "2026-12-08-business",
+    "2026-12-09-finance"
    ]
   },
   "北美洲": {
@@ -2337,6 +2401,14 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-11-24-fintech"
+   ]
+  },
+  "午休": {
+   "py": "wǔxiū",
+   "en": "lunch break",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-banking"
    ]
   },
   "协会": {
@@ -2570,7 +2642,7 @@
   },
   "发布": {
    "py": "fābù",
-   "en": "to release; to publish (rules, data, news)",
+   "en": "to release; to launch",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-08-fintech",
@@ -2587,7 +2659,9 @@
     "2026-12-04-fintech",
     "2026-12-05-finance",
     "2026-12-08-banking",
-    "2026-12-08-finance"
+    "2026-12-08-finance",
+    "2026-12-09-banking",
+    "2026-12-09-fintech"
    ]
   },
   "发布会": {
@@ -2671,6 +2745,14 @@
     "2026-11-12-finance"
    ]
   },
+  "取消": {
+   "py": "qǔxiāo",
+   "en": "to cancel",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-banking"
+   ]
+  },
   "受理": {
    "py": "shòulǐ",
    "en": "to accept (cards / payments); to handle",
@@ -2701,6 +2783,14 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-11-26-fintech"
+   ]
+  },
+  "合": {
+   "py": "hé",
+   "en": "to combine; to put together",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-business"
    ]
   },
   "合作": {
@@ -2819,7 +2909,8 @@
     "2026-11-14-finance",
     "2026-11-21-finance",
     "2026-12-08-banking",
-    "2026-12-08-business"
+    "2026-12-08-business",
+    "2026-12-09-finance"
    ]
   },
   "同样": {
@@ -2888,6 +2979,15 @@
     "2026-11-28-finance"
    ]
   },
+  "员工": {
+   "py": "yuángōng",
+   "en": "staff; employee",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-banking",
+    "2026-12-09-business"
+   ]
+  },
   "咨询": {
    "py": "zīxún",
    "en": "consulting; consult",
@@ -2928,7 +3028,8 @@
    "en": "commerce; commercial",
    "hsk": "HSK 5",
    "seen": [
-    "2026-11-19-fintech"
+    "2026-11-19-fintech",
+    "2026-12-09-banking"
    ]
   },
   "商务": {
@@ -2944,7 +3045,8 @@
    "en": "goods; commodity",
    "hsk": "HSK 5",
    "seen": [
-    "2026-11-10-finance"
+    "2026-11-10-finance",
+    "2026-12-09-finance"
    ]
   },
   "商场": {
@@ -2957,11 +3059,12 @@
   },
   "商家": {
    "py": "shāngjiā",
-   "en": "merchant, business",
-   "hsk": "HSK 7–9",
+   "en": "merchant; business",
+   "hsk": "超纲",
    "seen": [
     "2026-11-16-fintech",
-    "2026-11-21-fintech"
+    "2026-11-21-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "商户": {
@@ -3013,7 +3116,8 @@
    "en": "team",
    "hsk": "HSK 6",
    "seen": [
-    "2026-11-12-fintech"
+    "2026-11-12-fintech",
+    "2026-12-09-business"
    ]
   },
   "固定": {
@@ -3247,7 +3351,8 @@
     "2026-11-19-fintech",
     "2026-11-21-finance",
     "2026-11-30-finance",
-    "2026-12-08-banking"
+    "2026-12-08-banking",
+    "2026-12-09-finance"
    ]
   },
   "墨西哥": {
@@ -3349,6 +3454,14 @@
     "2026-11-08-finance"
    ]
   },
+  "外贸": {
+   "py": "wàimào",
+   "en": "foreign trade",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-finance"
+   ]
+  },
   "多数": {
    "py": "duōshù",
    "en": "majority; most",
@@ -3414,7 +3527,8 @@
    "en": "large (AI) model",
    "hsk": "超纲",
    "seen": [
-    "2026-12-08-fintech"
+    "2026-12-08-fintech",
+    "2026-12-09-business"
    ]
   },
   "大洋洲": {
@@ -3532,6 +3646,14 @@
     "2026-11-12-fintech"
    ]
   },
+  "字节跳动": {
+   "py": "Zìjié Tiàodòng",
+   "en": "ByteDance",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-business"
+   ]
+  },
   "存储": {
    "py": "cúnchǔ",
    "en": "storage; to store",
@@ -3542,8 +3664,8 @@
   },
   "存款": {
    "py": "cúnkuǎn",
-   "en": "deposit(s) (money in a bank)",
-   "hsk": "HSK 6",
+   "en": "deposit; savings",
+   "hsk": "HSK 5",
    "seen": [
     "2026-11-09-finance",
     "2026-11-12-finance",
@@ -3551,7 +3673,8 @@
     "2026-12-01-finance",
     "2026-12-04-finance",
     "2026-12-06-finance",
-    "2026-12-08-finance"
+    "2026-12-08-finance",
+    "2026-12-09-banking"
    ]
   },
   "存贷款": {
@@ -3581,7 +3704,7 @@
   "季度": {
    "py": "jìdù",
    "en": "quarter (of a year)",
-   "hsk": "HSK 7–9",
+   "hsk": "HSK 6",
    "seen": [
     "2026-11-10-fintech",
     "2026-11-12-finance",
@@ -3590,7 +3713,8 @@
     "2026-11-19-fintech",
     "2026-11-22-finance",
     "2026-11-24-finance",
-    "2026-12-08-banking"
+    "2026-12-08-banking",
+    "2026-12-09-banking"
    ]
   },
   "学术": {
@@ -3687,7 +3811,7 @@
   },
   "客户": {
    "py": "kèhù",
-   "en": "client; customer",
+   "en": "customer; client",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-14-fintech",
@@ -3696,7 +3820,8 @@
     "2026-11-28-finance",
     "2026-11-29-finance",
     "2026-12-02-fintech",
-    "2026-12-07-fintech"
+    "2026-12-07-fintech",
+    "2026-12-09-banking"
    ]
   },
   "客机": {
@@ -3776,11 +3901,12 @@
   },
   "小程序": {
    "py": "xiǎochéngxù",
-   "en": "mini-program (app inside a super-app)",
+   "en": "mini-program (small app inside a super-app)",
    "hsk": "超纲",
    "seen": [
     "2026-11-21-fintech",
-    "2026-11-28-fintech"
+    "2026-11-28-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "小额": {
@@ -3981,13 +4107,14 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-11-14-finance",
-    "2026-11-16-finance"
+    "2026-11-16-finance",
+    "2026-12-09-banking"
    ]
   },
   "平台": {
    "py": "píngtái",
    "en": "platform",
-   "hsk": "HSK 6",
+   "hsk": "HSK 7–9",
    "seen": [
     "2026-11-08-fintech",
     "2026-11-12-fintech",
@@ -3995,7 +4122,8 @@
     "2026-11-14-fintech",
     "2026-11-19-finance",
     "2026-12-02-fintech",
-    "2026-12-03-fintech"
+    "2026-12-03-fintech",
+    "2026-12-09-business"
    ]
   },
   "平均": {
@@ -4089,10 +4217,11 @@
   },
   "应用": {
    "py": "yìngyòng",
-   "en": "application; to apply",
+   "en": "application; app",
    "hsk": "HSK 5",
    "seen": [
-    "2026-12-08-fintech"
+    "2026-12-08-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "建立": {
@@ -4202,6 +4331,14 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-11-10-finance"
+   ]
+  },
+  "开门红": {
+   "py": "kāiménhóng",
+   "en": "\"strong start\": the banks' sales push in the first quarter of the year",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-banking"
    ]
   },
   "异常": {
@@ -4345,10 +4482,11 @@
   "总额": {
    "py": "zǒng'é",
    "en": "total amount",
-   "hsk": "超纲",
+   "hsk": "HSK 7–9",
    "seen": [
     "2026-11-17-finance",
-    "2026-12-07-banking"
+    "2026-12-07-banking",
+    "2026-12-09-finance"
    ]
   },
   "恒生": {
@@ -4397,7 +4535,8 @@
     "2026-11-23-fintech",
     "2026-11-26-fintech",
     "2026-11-29-fintech",
-    "2026-12-05-fintech"
+    "2026-12-05-fintech",
+    "2026-12-09-business"
    ]
   },
   "成都银行": {
@@ -4477,6 +4616,22 @@
     "2026-11-24-fintech"
    ]
   },
+  "打印机": {
+   "py": "dǎyìnjī",
+   "en": "printer",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-finance"
+   ]
+  },
+  "打字": {
+   "py": "dǎzì",
+   "en": "to type",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-fintech"
+   ]
+  },
   "扛得住": {
    "py": "káng de zhù",
    "en": "to be able to withstand; to hold up under",
@@ -4550,14 +4705,15 @@
   },
   "批": {
    "py": "pī",
-   "en": "batch; group",
-   "hsk": "HSK 5",
+   "en": "batch",
+   "hsk": "HSK 6",
    "seen": [
     "2026-11-11-fintech",
     "2026-11-13-finance",
     "2026-11-23-finance",
     "2026-12-01-fintech",
-    "2026-12-08-fintech"
+    "2026-12-08-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "批准": {
@@ -4621,6 +4777,14 @@
     "2026-12-07-business"
    ]
   },
+  "抖音": {
+   "py": "Dǒuyīn",
+   "en": "Douyin (Chinese TikTok)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-business"
+   ]
+  },
   "折算": {
    "py": "zhésuàn",
    "en": "convert (at a rate)",
@@ -4672,7 +4836,9 @@
     "2026-12-02-finance",
     "2026-12-02-fintech",
     "2026-12-06-finance",
-    "2026-12-07-fintech"
+    "2026-12-07-fintech",
+    "2026-12-09-banking",
+    "2026-12-09-business"
    ]
   },
   "抵押": {
@@ -4822,7 +4988,7 @@
   "据": {
    "py": "jù",
    "en": "according to",
-   "hsk": "HSK 7–9",
+   "hsk": "HSK 6",
    "seen": [
     "2026-11-08-fintech",
     "2026-11-16-fintech",
@@ -4837,7 +5003,8 @@
     "2026-12-01-finance",
     "2026-12-02-finance",
     "2026-12-06-finance",
-    "2026-12-07-banking"
+    "2026-12-07-banking",
+    "2026-12-09-business"
    ]
   },
   "据介绍": {
@@ -4867,13 +5034,14 @@
   },
   "接入": {
    "py": "jiērù",
-   "en": "to connect to; to access",
+   "en": "to connect to; to plug into (a system)",
    "hsk": "超纲",
    "seen": [
     "2026-11-21-fintech",
     "2026-11-28-fintech",
     "2026-12-06-fintech",
-    "2026-12-08-fintech"
+    "2026-12-08-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "接口": {
@@ -4952,10 +5120,11 @@
   },
   "提出": {
    "py": "tíchū",
-   "en": "to put forward; to propose",
+   "en": "to put forward; to raise",
    "hsk": "HSK 5",
    "seen": [
-    "2026-11-15-finance"
+    "2026-11-15-finance",
+    "2026-12-09-fintech"
    ]
   },
   "提到": {
@@ -5040,7 +5209,8 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-13-fintech",
-    "2026-11-16-fintech"
+    "2026-11-16-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "支付机构": {
@@ -5202,7 +5372,8 @@
    "seen": [
     "2026-11-11-finance",
     "2026-11-15-finance",
-    "2026-11-21-finance"
+    "2026-11-21-finance",
+    "2026-12-09-finance"
    ]
   },
   "政策": {
@@ -5300,7 +5471,8 @@
     "2026-11-22-finance",
     "2026-11-29-fintech",
     "2026-12-04-finance",
-    "2026-12-08-fintech"
+    "2026-12-08-fintech",
+    "2026-12-09-finance"
    ]
   },
   "数百万": {
@@ -5397,7 +5569,8 @@
     "2026-11-17-fintech",
     "2026-11-23-finance",
     "2026-11-30-fintech",
-    "2026-12-07-fintech"
+    "2026-12-07-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "无线": {
@@ -5450,6 +5623,14 @@
     "2026-11-30-finance"
    ]
   },
+  "明确": {
+   "py": "míngquè",
+   "en": "clear; explicit",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-banking"
+   ]
+  },
   "易通商联": {
    "py": "Yìtōng Shānglián",
    "en": "Yitong Shanglian (a Shaanxi payment company)",
@@ -5468,14 +5649,15 @@
   },
   "显示": {
    "py": "xiǎnshì",
-   "en": "to show",
+   "en": "to show; to display",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-11-finance",
     "2026-11-13-fintech",
     "2026-11-14-finance",
     "2026-11-22-finance",
-    "2026-12-04-finance"
+    "2026-12-04-finance",
+    "2026-12-09-finance"
    ]
   },
   "景点": {
@@ -5514,10 +5696,11 @@
   },
   "暂停": {
    "py": "zàntíng",
-   "en": "to suspend, to pause",
-   "hsk": "HSK 6",
+   "en": "to suspend; to pause",
+   "hsk": "HSK 7–9",
    "seen": [
-    "2026-12-06-fintech"
+    "2026-12-06-fintech",
+    "2026-12-09-banking"
    ]
   },
   "暗示": {
@@ -5633,7 +5816,8 @@
     "2026-11-26-fintech",
     "2026-11-30-fintech",
     "2026-12-01-fintech",
-    "2026-12-04-fintech"
+    "2026-12-04-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "服务业": {
@@ -5797,6 +5981,14 @@
     "2026-11-12-fintech"
    ]
   },
+  "查看": {
+   "py": "chákàn",
+   "en": "to check; to look up",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-fintech"
+   ]
+  },
   "查询": {
    "py": "cháxún",
    "en": "to look up; to query",
@@ -5879,6 +6071,14 @@
     "2026-11-10-fintech"
    ]
   },
+  "欧盟": {
+   "py": "Ōuméng",
+   "en": "the European Union (EU)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-finance"
+   ]
+  },
   "款": {
    "py": "kuǎn",
    "en": "measure word for products/models; type",
@@ -5945,6 +6145,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-01-fintech"
+   ]
+  },
+  "汇报": {
+   "py": "huìbào",
+   "en": "to report (to a superior)",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-09-business"
    ]
   },
   "汇款": {
@@ -6145,6 +6353,14 @@
     "2026-12-01-fintech"
    ]
   },
+  "海关总署": {
+   "py": "Hǎiguān Zǒngshǔ",
+   "en": "General Administration of Customs (China)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-finance"
+   ]
+  },
   "海外": {
    "py": "hǎiwài",
    "en": "overseas",
@@ -6205,11 +6421,12 @@
   },
   "涨": {
    "py": "zhǎng",
-   "en": "to rise (prices)",
+   "en": "to rise; to go up (prices, numbers)",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-10-finance",
-    "2026-12-03-finance"
+    "2026-12-03-finance",
+    "2026-12-09-finance"
    ]
   },
   "涨幅": {
@@ -6330,6 +6547,14 @@
     "2026-12-01-fintech"
    ]
   },
+  "灵光": {
+   "py": "Língguāng",
+   "en": "Lingguang (Ant Group's AI assistant app)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-fintech"
+   ]
+  },
   "点位": {
    "py": "diǎnwèi",
    "en": "index level; point level",
@@ -6442,6 +6667,14 @@
     "2026-11-11-finance"
    ]
   },
+  "理财": {
+   "py": "lǐcái",
+   "en": "wealth management; to manage money",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-fintech"
+   ]
+  },
   "理财产品": {
    "py": "lǐcái chǎnpǐn",
    "en": "wealth-management product",
@@ -6516,7 +6749,16 @@
     "2026-12-01-fintech",
     "2026-12-03-fintech",
     "2026-12-04-fintech",
-    "2026-12-05-fintech"
+    "2026-12-05-fintech",
+    "2026-12-09-fintech"
+   ]
+  },
+  "用法": {
+   "py": "yòngfǎ",
+   "en": "usage; how to use",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-fintech"
    ]
   },
   "申万": {
@@ -6599,6 +6841,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-11-fintech"
+   ]
+  },
+  "番茄小说": {
+   "py": "Fānqié Xiǎoshuō",
+   "en": "Fanqie Novel (reading app)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-business"
    ]
   },
   "登记": {
@@ -6770,6 +7020,14 @@
     "2026-11-10-finance"
    ]
   },
+  "研发": {
+   "py": "yánfā",
+   "en": "research and development (R&D)",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-business"
+   ]
+  },
   "研究所": {
    "py": "yánjiūsuǒ",
    "en": "research institute",
@@ -6788,13 +7046,14 @@
   },
   "确认": {
    "py": "quèrèn",
-   "en": "to confirm; verification",
+   "en": "to confirm",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-21-fintech",
     "2026-11-29-fintech",
     "2026-11-30-fintech",
-    "2026-12-01-fintech"
+    "2026-12-01-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "碰": {
@@ -7051,6 +7310,14 @@
     "2026-12-05-finance"
    ]
   },
+  "策略": {
+   "py": "cèlüè",
+   "en": "strategy",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-business"
+   ]
+  },
   "签": {
    "py": "qiān",
    "en": "to sign",
@@ -7101,7 +7368,8 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-12-fintech",
-    "2026-12-05-finance"
+    "2026-12-05-finance",
+    "2026-12-09-business"
    ]
   },
   "管理人": {
@@ -7168,6 +7436,14 @@
     "2026-12-04-fintech"
    ]
   },
+  "红果短剧": {
+   "py": "Hóngguǒ Duǎnjù",
+   "en": "Hongguo Short Drama (short-video drama app)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-business"
+   ]
+  },
   "约": {
    "py": "yuē",
    "en": "about; approximately",
@@ -7176,7 +7452,8 @@
     "2026-11-08-finance",
     "2026-11-14-finance",
     "2026-11-19-fintech",
-    "2026-12-08-business"
+    "2026-12-08-business",
+    "2026-12-09-banking"
    ]
   },
   "约束": {
@@ -7233,6 +7510,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-27-finance"
+   ]
+  },
+  "组织": {
+   "py": "zǔzhī",
+   "en": "organization; to organize",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-business"
    ]
   },
   "组织架构": {
@@ -7352,11 +7637,12 @@
   },
   "网点": {
    "py": "wǎngdiǎn",
-   "en": "branch outlet; service point",
+   "en": "branch; service outlet",
    "hsk": "超纲",
    "seen": [
     "2026-11-18-fintech",
-    "2026-11-26-fintech"
+    "2026-11-26-fintech",
+    "2026-12-09-banking"
    ]
   },
   "网络": {
@@ -7488,6 +7774,14 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-12-08-banking"
+   ]
+  },
+  "职能": {
+   "py": "zhínéng",
+   "en": "function; job function",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-business"
    ]
   },
   "联名卡": {
@@ -7665,6 +7959,14 @@
     "2026-11-20-finance"
    ]
   },
+  "芝麻信用": {
+   "py": "Zhīma Xìnyòng",
+   "en": "Zhima Credit (Alipay's credit-score service)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-fintech"
+   ]
+  },
   "花呗": {
    "py": "Huābei",
    "en": "Huabei (Ant's buy-now-pay-later product)",
@@ -7720,6 +8022,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-11-fintech"
+   ]
+  },
+  "营业": {
+   "py": "yíngyè",
+   "en": "to be open for business",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-09-banking"
    ]
   },
   "营业厅": {
@@ -7789,10 +8099,11 @@
   },
   "蚂蚁": {
    "py": "Mǎyǐ",
-   "en": "Ant (Ant Group); literally \"ant\"",
+   "en": "Ant (short for Ant Group, the company behind Alipay); ant",
    "hsk": "HSK 7–9",
    "seen": [
-    "2026-11-16-fintech"
+    "2026-11-16-fintech",
+    "2026-12-09-fintech"
    ]
   },
   "蚂蚁国际": {
@@ -7919,6 +8230,14 @@
     "2026-11-30-fintech"
    ]
   },
+  "装修": {
+   "py": "zhuāngxiū",
+   "en": "to decorate; to renovate",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-09-banking"
+   ]
+  },
   "装饰": {
    "py": "zhuāngshì",
    "en": "decoration",
@@ -7993,6 +8312,14 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-12-03-finance"
+   ]
+  },
+  "订": {
+   "py": "dìng",
+   "en": "to book; to order",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-fintech"
    ]
   },
   "订单": {
@@ -8144,10 +8471,11 @@
   },
   "说法": {
    "py": "shuōfǎ",
-   "en": "claim; way of putting it",
+   "en": "expression; way of saying something",
    "hsk": "HSK 5",
    "seen": [
-    "2026-11-19-finance"
+    "2026-11-19-finance",
+    "2026-12-09-banking"
    ]
   },
   "调低": {
@@ -8160,14 +8488,15 @@
   },
   "调整": {
    "py": "tiáozhěng",
-   "en": "adjustment; to adjust",
+   "en": "to adjust; to reorganize",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-09-finance",
     "2026-11-12-fintech",
     "2026-11-23-finance",
     "2026-12-01-finance",
-    "2026-12-06-finance"
+    "2026-12-06-finance",
+    "2026-12-09-business"
    ]
   },
   "谣言": {
@@ -8241,6 +8570,14 @@
     "2026-12-08-finance"
    ]
   },
+  "账单": {
+   "py": "zhàngdān",
+   "en": "bill",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-09-fintech"
+   ]
+  },
   "账号": {
    "py": "zhànghào",
    "en": "account (online)",
@@ -8299,6 +8636,14 @@
     "2026-12-02-fintech"
    ]
   },
+  "货物": {
+   "py": "huòwù",
+   "en": "goods; cargo",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-09-finance"
+   ]
+  },
   "购买": {
    "py": "gòumǎi",
    "en": "to buy; to purchase",
@@ -8327,7 +8672,7 @@
   "贷款": {
    "py": "dàikuǎn",
    "en": "loan",
-   "hsk": "HSK 6",
+   "hsk": "HSK 5",
    "seen": [
     "2026-11-08-fintech",
     "2026-11-09-finance",
@@ -8336,7 +8681,16 @@
     "2026-11-20-finance",
     "2026-11-28-finance",
     "2026-12-03-fintech",
-    "2026-12-08-fintech"
+    "2026-12-08-fintech",
+    "2026-12-09-banking"
+   ]
+  },
+  "贸易": {
+   "py": "màoyì",
+   "en": "trade",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-finance"
    ]
   },
   "费用": {
@@ -8558,12 +8912,36 @@
     "2026-12-01-fintech"
    ]
   },
+  "轮": {
+   "py": "lún",
+   "en": "round (measure word)",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-09-business"
+   ]
+  },
+  "轮休": {
+   "py": "lúnxiū",
+   "en": "to take rest days in rotation",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-banking"
+   ]
+  },
   "轮换": {
    "py": "lúnhuàn",
    "en": "to rotate; rotation",
    "hsk": "超纲",
    "seen": [
     "2026-12-07-finance"
+   ]
+  },
+  "轮流": {
+   "py": "lúnliú",
+   "en": "to take turns",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-banking"
    ]
   },
   "轻度": {
@@ -8698,6 +9076,22 @@
    "seen": [
     "2026-11-19-finance",
     "2026-11-27-finance"
+   ]
+  },
+  "进出口": {
+   "py": "jìnchūkǒu",
+   "en": "imports and exports; foreign trade",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-finance"
+   ]
+  },
+  "进口": {
+   "py": "jìnkǒu",
+   "en": "import; to import",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-finance"
    ]
   },
   "违反": {
@@ -8884,7 +9278,9 @@
     "2026-11-19-finance",
     "2026-11-23-finance",
     "2026-11-23-fintech",
-    "2026-12-03-fintech"
+    "2026-12-03-fintech",
+    "2026-12-09-business",
+    "2026-12-09-finance"
    ]
   },
   "采购": {
@@ -9069,6 +9465,14 @@
     "2026-11-24-fintech"
    ]
   },
+  "银行业": {
+   "py": "yínhángyè",
+   "en": "banking industry",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-banking"
+   ]
+  },
   "银行卡": {
    "py": "yínhángkǎ",
    "en": "bank card",
@@ -9104,6 +9508,14 @@
     "2026-12-05-finance"
    ]
   },
+  "锂电池": {
+   "py": "lǐ diànchí",
+   "en": "lithium battery",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-finance"
+   ]
+  },
   "长时间": {
    "py": "cháng shíjiān",
    "en": "a long time",
@@ -9118,7 +9530,8 @@
    "hsk": "HSK 5",
    "seen": [
     "2026-11-15-finance",
-    "2026-12-06-finance"
+    "2026-12-06-finance",
+    "2026-12-09-business"
    ]
   },
   "门店": {
@@ -9272,7 +9685,16 @@
     "2026-11-12-fintech",
     "2026-11-16-fintech",
     "2026-11-29-finance",
-    "2026-12-07-fintech"
+    "2026-12-07-fintech",
+    "2026-12-09-fintech"
+   ]
+  },
+  "集成电路": {
+   "py": "jíchéng diànlù",
+   "en": "integrated circuit (computer chip)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-09-finance"
    ]
   },
   "零售": {
@@ -9380,7 +9802,16 @@
     "2026-11-17-fintech",
     "2026-11-23-finance",
     "2026-11-29-finance",
-    "2026-12-04-fintech"
+    "2026-12-04-fintech",
+    "2026-12-09-fintech"
+   ]
+  },
+  "项目": {
+   "py": "xiàngmù",
+   "en": "project; item",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-09-banking"
    ]
   },
   "预付卡": {
@@ -9514,10 +9945,11 @@
   },
   "高息揽储": {
    "py": "gāoxī lǎnchǔ",
-   "en": "attracting deposits with high interest rates",
+   "en": "attracting deposits with improperly high interest",
    "hsk": "超纲",
    "seen": [
-    "2026-11-28-finance"
+    "2026-11-28-finance",
+    "2026-12-09-banking"
    ]
   },
   "高技术": {

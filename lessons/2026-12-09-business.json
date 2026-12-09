@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-09",
+  "category": "business",
+  "title_zh": "字节跳动调整组织，CEO梁汝波同时负责大模型部门",
+  "title_en": "ByteDance reorganizes; CEO Liang Rubo will also head the large-model department",
+  "paragraphs": [
+    {
+      "zh": "据澎湃新闻报道，字节跳动在12月8日对公司的组织做了新一轮调整。字节跳动是一家互联网公司，抖音和TikTok都是它的产品。",
+      "en": "According to The Paper, ByteDance made a new round of changes to its company organization on December 8. ByteDance is an internet company; Douyin and TikTok are both its products."
+    },
+    {
+      "zh": "这次调整以后，公司CEO梁汝波将同时管理大模型部门。抖音、TikTok、今日头条、番茄小说和红果短剧这几个产品的策略、研发和算法团队，被合在了一起。",
+      "en": "After this change, the company's CEO Liang Rubo will also manage the large-model department. The strategy, R&D and algorithm teams of products such as Douyin, TikTok, Toutiao, Fanqie Novel and Hongguo Short Drama have been put together."
+    },
+    {
+      "zh": "公司还成立了一个新的“产品策略”部门，由支颖负责，剪映也放到了这个部门下面。另外，抖音向张利东汇报，TikTok向周受资汇报。",
+      "en": "The company also set up a new \"product strategy\" department, led by Zhi Ying, and CapCut (Jianying) was also placed under this department. In addition, Douyin reports to Zhang Lidong, and TikTok reports to Shou Zi Chew."
+    },
+    {
+      "zh": "梁汝波在给全体员工的内部邮件里表示，按照职能来组织团队是字节跳动长期的做法。现在，字节跳动有三个主要业务：信息平台、人工智能和交易平台。",
+      "en": "In an internal email to all staff, Liang Rubo said that organizing teams by function is ByteDance's long-standing practice. ByteDance now has three main businesses: information platforms, artificial intelligence and trading platforms."
+    }
+  ],
+  "source": {
+    "name": "澎湃新闻",
+    "name_en": "The Paper",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34654589"
+  },
+  "vocab": [
+    {
+      "hanzi": "字节跳动",
+      "pinyin": "Zìjié Tiàodòng",
+      "en": "ByteDance",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "en": "to adjust; to reorganize",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "组织",
+      "pinyin": "zǔzhī",
+      "en": "organization; to organize",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "大模型",
+      "pinyin": "dàmóxíng",
+      "en": "large (AI) model",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report (news)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "轮",
+      "pinyin": "lún",
+      "en": "round (measure word)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "抖音",
+      "pinyin": "Dǒuyīn",
+      "en": "Douyin (Chinese TikTok)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "今日头条",
+      "pinyin": "Jīnrì Tóutiáo",
+      "en": "Toutiao (news app)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "番茄小说",
+      "pinyin": "Fānqié Xiǎoshuō",
+      "en": "Fanqie Novel (reading app)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "红果短剧",
+      "pinyin": "Hóngguǒ Duǎnjù",
+      "en": "Hongguo Short Drama (short-video drama app)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "策略",
+      "pinyin": "cèlüè",
+      "en": "strategy",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "研发",
+      "pinyin": "yánfā",
+      "en": "research and development (R&D)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "算法",
+      "pinyin": "suànfǎ",
+      "en": "algorithm",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "团队",
+      "pinyin": "tuánduì",
+      "en": "team",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "合",
+      "pinyin": "hé",
+      "en": "to combine; to put together",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to set up; to establish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "剪映",
+      "pinyin": "Jiǎnyìng",
+      "en": "CapCut (Jianying, video-editing app)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "汇报",
+      "pinyin": "huìbào",
+      "en": "to report (to a superior)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "全体",
+      "pinyin": "quántǐ",
+      "en": "all; the whole (staff)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "staff; employee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "内部",
+      "pinyin": "nèibù",
+      "en": "internal",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "职能",
+      "pinyin": "zhínéng",
+      "en": "function; job function",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "长期",
+      "pinyin": "chángqī",
+      "en": "long-term",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "做法",
+      "pinyin": "zuòfǎ",
+      "en": "way of doing things; practice",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; line of business",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "平台",
+      "pinyin": "píngtái",
+      "en": "platform",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "人工智能",
+      "pinyin": "réngōng zhìnéng",
+      "en": "artificial intelligence (AI)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "en": "trade; transaction",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/structural particle)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to want; will"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "梁汝波",
+      "py": "Liáng Rǔbō",
+      "en": "Liang Rubo (ByteDance CEO)"
+    },
+    {
+      "w": "同时",
+      "py": "tóngshí",
+      "en": "at the same time; also"
+    },
+    {
+      "w": "负责",
+      "py": "fùzé",
+      "en": "to be in charge of"
+    },
+    {
+      "w": "澎湃新闻",
+      "py": "Péngpài Xīnwén",
+      "en": "The Paper (news outlet)"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "to; regarding"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do; to make"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "互联网",
+      "py": "hùliánwǎng",
+      "en": "internet"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "次",
+      "py": "cì",
+      "en": "time (occurrence)"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after"
+    },
+    {
+      "w": "将",
+      "py": "jiāng",
+      "en": "will"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "几个",
+      "py": "jǐ gè",
+      "en": "several"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(passive marker)"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    },
+    {
+      "w": "新的",
+      "py": "xīn de",
+      "en": "new"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by"
+    },
+    {
+      "w": "支颖",
+      "py": "Zhī Yǐng",
+      "en": "Zhi Ying (ByteDance manager)"
+    },
+    {
+      "w": "放到",
+      "py": "fàngdào",
+      "en": "to put into"
+    },
+    {
+      "w": "下面",
+      "py": "xiàmiàn",
+      "en": "under; below"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "to; towards"
+    },
+    {
+      "w": "张利东",
+      "py": "Zhāng Lìdōng",
+      "en": "Zhang Lidong (ByteDance executive)"
+    },
+    {
+      "w": "周受资",
+      "py": "Zhōu Shòuzī",
+      "en": "Shou Zi Chew (TikTok CEO)"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to; for"
+    },
+    {
+      "w": "邮件",
+      "py": "yóujiàn",
+      "en": "email"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to; by"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "(links method and purpose)"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main"
+    },
+    {
+      "w": "信息",
+      "py": "xìnxī",
+      "en": "information"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "pos": "verb / noun",
+      "en": "to adjust; to reorganize; adjustment",
+      "note": "Common collocations: 调整价格 (adjust prices), 调整利率 (adjust interest rates), 组织调整 / 架构调整 (organizational restructuring), 做出调整 (make an adjustment).",
+      "examples": [
+        {
+          "zh": "这家公司今年调整了两次组织架构。",
+          "py": "Zhè jiā gōngsī jīnnián tiáozhěng le liǎng cì zǔzhī jiàgòu.",
+          "en": "This company restructured its organization twice this year."
+        },
+        {
+          "zh": "看了上周的数据，我们决定调整推送的时间。",
+          "py": "Kàn le shàngzhōu de shùjù, wǒmen juédìng tiáozhěng tuīsòng de shíjiān.",
+          "en": "After looking at last week's data, we decided to adjust the timing of push notifications."
+        },
+        {
+          "zh": "天气变冷了，我调整了一下早上跑步的时间。",
+          "py": "Tiānqì biàn lěng le, wǒ tiáozhěng le yíxià zǎoshang pǎobù de shíjiān.",
+          "en": "The weather got colder, so I adjusted my morning running time a bit."
+        }
+      ]
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "pos": "noun",
+      "en": "business; line of business; professional work",
+      "note": "Common collocations: 主要业务 / 核心业务 (main / core business), 海外业务 (overseas business), 开展业务 (carry out business), 业务部门 (business unit), 办业务 (do one's banking).",
+      "examples": [
+        {
+          "zh": "这家电商公司正在扩大东南亚的业务。",
+          "py": "Zhè jiā diànshāng gōngsī zhèngzài kuòdà Dōngnányà de yèwù.",
+          "en": "This e-commerce company is expanding its business in Southeast Asia."
+        },
+        {
+          "zh": "数据团队每周都要给业务部门做一份报告。",
+          "py": "Shùjù tuánduì měi zhōu dōu yào gěi yèwù bùmén zuò yí fèn bàogào.",
+          "en": "The data team makes a report for the business units every week."
+        },
+        {
+          "zh": "我明天要去银行办一点儿业务。",
+          "py": "Wǒ míngtiān yào qù yínháng bàn yìdiǎnr yèwù.",
+          "en": "Tomorrow I need to go to the bank to take care of some business."
+        }
+      ]
+    }
+  ]
+}
