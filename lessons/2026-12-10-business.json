@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-10",
+  "category": "business",
+  "title_zh": "东山精密计划在苏州投资约51亿元，建总部和光电项目",
+  "title_en": "Dongshan Precision plans to invest about 5.1 billion yuan in Suzhou to build a headquarters and optoelectronics projects",
+  "paragraphs": [
+    {
+      "zh": "东山精密是一家中国的电子公司，主要生产电路板、光模块和光芯片等产品。光模块是数据中心里用来传输数据的重要部件。",
+      "en": "Dongshan Precision is a Chinese electronics company. It mainly makes products such as circuit boards, optical modules and optical chips. Optical modules are important parts used in data centres to transmit data."
+    },
+    {
+      "zh": "12月8日晚上，东山精密发公告说，公司和苏州市吴中区政府签了一份框架协议。根据这份协议，公司计划在吴中区建集团总部和光电产业项目，投资目标一共大约51亿元。",
+      "en": "On the evening of December 8, Dongshan Precision announced that it had signed a framework agreement with the government of Wuzhong District in Suzhou. Under the agreement, the company plans to build a group headquarters and optoelectronics industry projects in Wuzhong, with a total investment target of about 5.1 billion yuan."
+    },
+    {
+      "zh": "其中，总部大约要投8亿元，新的光模块项目和光芯片项目各投大约10亿元。另外，旗下的苏州维信电子要扩大生产，投资大约2亿美元。公司还会和其他投资方一起设立一个规模约10亿元的产业基金。",
+      "en": "Of this, the headquarters will take about 800 million yuan, and the new optical module project and optical chip project about 1 billion yuan each. In addition, its subsidiary Suzhou Weixin Electronics will expand production with an investment of about 200 million US dollars. The company will also set up an industry fund of about 1 billion yuan together with other investors."
+    },
+    {
+      "zh": "公司在公告里说，这份协议只是一个框架，最后的金额、钱从哪里来和具体时间，以后还要再决定。今年10月，东山精密的H股已经在香港交易所上市。",
+      "en": "The company said in the announcement that the agreement is only a framework; the final amounts, where the money will come from and the exact timing still have to be decided later. In October this year, Dongshan Precision's H shares were listed on the Hong Kong Stock Exchange."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103475346.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "to invest; investment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "en": "headquarters",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "光电",
+      "pinyin": "guāngdiàn",
+      "en": "optoelectronics; photoelectric",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "en": "project",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "电子",
+      "pinyin": "diànzǐ",
+      "en": "electronics; electronic",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "生产",
+      "pinyin": "shēngchǎn",
+      "en": "to produce; production",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "电路板",
+      "pinyin": "diànlùbǎn",
+      "en": "circuit board",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "光模块",
+      "pinyin": "guāngmókuài",
+      "en": "optical module (optical transceiver)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "光芯片",
+      "pinyin": "guāngxīnpiàn",
+      "en": "optical chip",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "数据中心",
+      "pinyin": "shùjù zhōngxīn",
+      "en": "data centre",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "传输",
+      "pinyin": "chuánshū",
+      "en": "to transmit",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "部件",
+      "pinyin": "bùjiàn",
+      "en": "part; component",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "en": "announcement; notice",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "en": "government",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "框架",
+      "pinyin": "kuàngjià",
+      "en": "framework",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "协议",
+      "pinyin": "xiéyì",
+      "en": "agreement",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "集团",
+      "pinyin": "jítuán",
+      "en": "group (of companies)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "产业",
+      "pinyin": "chǎnyè",
+      "en": "industry",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "目标",
+      "pinyin": "mùbiāo",
+      "en": "target; goal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "旗下",
+      "pinyin": "qíxià",
+      "en": "under (a company); its subsidiary",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "扩大",
+      "pinyin": "kuòdà",
+      "en": "to expand",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "美元",
+      "pinyin": "měiyuán",
+      "en": "US dollar",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投资方",
+      "pinyin": "tóuzīfāng",
+      "en": "investor (party)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "设立",
+      "pinyin": "shèlì",
+      "en": "to set up; to establish",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "规模",
+      "pinyin": "guīmó",
+      "en": "scale; size",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "基金",
+      "pinyin": "jījīn",
+      "en": "fund",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "金额",
+      "pinyin": "jīn'é",
+      "en": "amount of money",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "具体",
+      "pinyin": "jùtǐ",
+      "en": "specific; exact",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "H股",
+      "pinyin": "H gǔ",
+      "en": "H shares (shares of a mainland company listed in Hong Kong)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "交易所",
+      "pinyin": "jiāoyìsuǒ",
+      "en": "exchange (stock exchange)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "en": "to be listed (on a stock exchange)",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(structural particle)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "will; needs to"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later; in the future"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about; around"
+    },
+    {
+      "w": "他",
+      "py": "tā",
+      "en": "he"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "中",
+      "py": "zhōng",
+      "en": "in; among"
+    },
+    {
+      "w": "后",
+      "py": "hòu",
+      "en": "after"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "a (company, bank)"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies, banks)"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; etc."
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "新的",
+      "py": "xīn de",
+      "en": "new"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly; main"
+    },
+    {
+      "w": "重要",
+      "py": "zhòngyào",
+      "en": "important"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "亿元",
+      "py": "yì yuán",
+      "en": "hundred million yuan"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (RMB)"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then; again"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    },
+    {
+      "w": "其他",
+      "py": "qítā",
+      "en": "other"
+    },
+    {
+      "w": "只是",
+      "py": "zhǐshì",
+      "en": "only; just"
+    },
+    {
+      "w": "最后",
+      "py": "zuìhòu",
+      "en": "final; last"
+    },
+    {
+      "w": "哪里",
+      "py": "nǎlǐ",
+      "en": "where"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "to come"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "起",
+      "py": "qǐ",
+      "en": "(从…起 / …起) starting from"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "a; one"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "on; above"
+    },
+    {
+      "w": "下",
+      "py": "xià",
+      "en": "below; down"
+    },
+    {
+      "w": "东山精密",
+      "py": "Dōngshān Jīngmì",
+      "en": "Dongshan Precision (an electronics manufacturer)"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "to plan"
+    },
+    {
+      "w": "苏州",
+      "py": "Sūzhōu",
+      "en": "Suzhou (a city in Jiangsu)"
+    },
+    {
+      "w": "约",
+      "py": "yuē",
+      "en": "about; around"
+    },
+    {
+      "w": "建",
+      "py": "jiàn",
+      "en": "to build"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to issue; to send out"
+    },
+    {
+      "w": "苏州市",
+      "py": "Sūzhōu Shì",
+      "en": "Suzhou City"
+    },
+    {
+      "w": "吴中区",
+      "py": "Wúzhōng Qū",
+      "en": "Wuzhong District (in Suzhou)"
+    },
+    {
+      "w": "签",
+      "py": "qiān",
+      "en": "to sign"
+    },
+    {
+      "w": "一份",
+      "py": "yí fèn",
+      "en": "a; one (document)"
+    },
+    {
+      "w": "份",
+      "py": "fèn",
+      "en": "(measure word for documents)"
+    },
+    {
+      "w": "这份",
+      "py": "zhè fèn",
+      "en": "this (document)"
+    },
+    {
+      "w": "根据",
+      "py": "gēnjù",
+      "en": "according to; under"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "投",
+      "py": "tóu",
+      "en": "to invest (short for 投资)"
+    },
+    {
+      "w": "各",
+      "py": "gè",
+      "en": "each"
+    },
+    {
+      "w": "苏州维信电子",
+      "py": "Sūzhōu Wéixìn Diànzǐ",
+      "en": "Suzhou Weixin Electronics (a Dongshan subsidiary)"
+    },
+    {
+      "w": "香港",
+      "py": "Xiānggǎng",
+      "en": "Hong Kong"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "亿",
+      "py": "yì",
+      "en": "hundred million"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "pos": "verb / noun",
+      "en": "to invest; investment",
+      "note": "Common: 投资项目 (investment project), 总投资 (total investment), 投资者 / 投资方 (investor), 加大投资 (increase investment), 在…投资 (invest in a place).",
+      "examples": [
+        {
+          "zh": "这家汽车公司打算在泰国投资建新工厂。",
+          "py": "Zhè jiā qìchē gōngsī dǎsuàn zài Tàiguó tóuzī jiàn xīn gōngchǎng.",
+          "en": "This car company plans to invest in a new factory in Thailand."
+        },
+        {
+          "zh": "我刚开始工作，还不太懂投资。",
+          "py": "Wǒ gāng kāishǐ gōngzuò, hái bú tài dǒng tóuzī.",
+          "en": "I've only just started working and don't know much about investing yet."
+        },
+        {
+          "zh": "我们要算一算这个项目的投资能带来多少新用户。",
+          "py": "Wǒmen yào suàn yí suàn zhège xiàngmù de tóuzī néng dàilái duōshao xīn yònghù.",
+          "en": "We need to work out how many new users this project's investment can bring."
+        }
+      ]
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "pos": "verb",
+      "en": "to be listed (on a stock exchange); to come onto the market (a product)",
+      "note": "Common: 在香港上市 (list in Hong Kong), 上市公司 (listed company), 首次公开上市 / IPO, 新品上市 (new product hits the market).",
+      "examples": [
+        {
+          "zh": "这家公司计划明年在香港上市。",
+          "py": "Zhè jiā gōngsī jìhuà míngnián zài Xiānggǎng shàngshì.",
+          "en": "This company plans to list in Hong Kong next year."
+        },
+        {
+          "zh": "新手机下个月上市，我想第一个买。",
+          "py": "Xīn shǒujī xià gè yuè shàngshì, wǒ xiǎng dì yī gè mǎi.",
+          "en": "The new phone comes out next month, and I want to be the first to buy it."
+        },
+        {
+          "zh": "上市公司每个季度都要公布财务数据。",
+          "py": "Shàngshì gōngsī měi gè jìdù dōu yào gōngbù cáiwù shùjù.",
+          "en": "Listed companies must publish financial data every quarter."
+        }
+      ]
+    }
+  ]
+}
