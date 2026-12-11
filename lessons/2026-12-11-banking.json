@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-11",
+  "category": "banking",
+  "title_zh": "美联储加息以后，汇丰等香港银行也调高了最优惠利率",
+  "title_en": "After the Fed raised rates, HSBC and other Hong Kong banks also raised their prime rates",
+  "paragraphs": [
+    {
+      "zh": "美国联邦储备委员会（美联储）12月9日宣布加息0.25个百分点，把利率的目标范围提高到4.00%到4.25%。这是美联储今年第二次加息。",
+      "en": "On December 9, the US Federal Reserve (the Fed) announced a rate rise of 0.25 percentage points, lifting the target range for its interest rate to 4.00%–4.25%. This is the Fed's second rate rise this year."
+    },
+    {
+      "zh": "因为港元和美元的汇率是挂钩的，香港金融管理局（金管局）第二天也把基本利率调高了0.25个百分点，到4.5%。",
+      "en": "Because the Hong Kong dollar's exchange rate is pegged to the US dollar, the Hong Kong Monetary Authority (HKMA) also raised its base rate by 0.25 percentage points the next day, to 4.5%."
+    },
+    {
+      "zh": "接着，香港几家大银行也调高了自己的“最优惠利率”，不过只加了0.125个百分点。汇丰银行从5%调到5.125%，12月11日开始执行；中银香港也调到5.125%，渣打银行（香港）从5.25%调到5.375%，这两家银行从12月14日开始执行。三家银行还把5000港元以上储蓄存款的利率提高到0.125%。",
+      "en": "Next, several big Hong Kong banks also raised their own \"prime rate\", but only by 0.125 percentage points. HSBC moved from 5% to 5.125%, starting on December 11; Bank of China (Hong Kong) also moved to 5.125%, and Standard Chartered (Hong Kong) moved from 5.25% to 5.375%, with these two banks starting on December 14. The three banks also raised the interest rate on savings deposits of HK$5,000 or more to 0.125%."
+    },
+    {
+      "zh": "最优惠利率由每家银行自己决定，不是金管局定的。香港很多人的房贷和这个利率有关系，所以利率提高以后，这些人每个月要付的房贷会变多。金管局总裁余伟文提醒市民，在买房、投资和借钱的时候，要注意利率风险。",
+      "en": "Each bank decides its own prime rate; it is not set by the HKMA. Many Hong Kong people's mortgages are linked to this rate, so after it goes up, the mortgage these people pay each month will increase. HKMA Chief Executive Eddie Yue reminded the public to pay attention to interest rate risk when buying homes, investing and borrowing money."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://m.21jingji.com/article/20261210/herald/0483e7cd5330e1dc32503e52bb94b3ae.html"
+  },
+  "featured": [
+    {
+      "hanzi": "加息",
+      "pinyin": "jiāxī",
+      "pos": "verb",
+      "en": "to raise interest rates",
+      "note": "Opposite of 降息 (cut rates). Common: 宣布加息 (announce a rate rise), 加息25个基点 (raise by 25 basis points), 跟进加息 (follow with a rate rise).",
+      "examples": [
+        {
+          "zh": "美联储加息以后，很多国家的银行也跟着加息。",
+          "py": "Měiliánchǔ jiāxī yǐhòu, hěn duō guójiā de yínháng yě gēnzhe jiāxī.",
+          "en": "After the Fed raised rates, banks in many countries raised rates too."
+        },
+        {
+          "zh": "银行加息了，我打算把一部分钱存成定期。",
+          "py": "Yínháng jiāxī le, wǒ dǎsuàn bǎ yí bùfen qián cún chéng dìngqī.",
+          "en": "The bank raised its rates, so I plan to put part of my money into a fixed-term deposit."
+        },
+        {
+          "zh": "加息以后，我们要看看平台上的贷款申请是不是减少了。",
+          "py": "Jiāxī yǐhòu, wǒmen yào kànkan píngtái shang de dàikuǎn shēnqǐng shì bu shì jiǎnshǎo le.",
+          "en": "After the rate rise, we should check whether loan applications on the platform have dropped."
+        }
+      ]
+    },
+    {
+      "hanzi": "房贷",
+      "pinyin": "fángdài",
+      "pos": "noun",
+      "en": "home loan; mortgage",
+      "note": "Short for 住房贷款. Common: 还房贷 (pay off a mortgage), 房贷利率 (mortgage rate), 申请房贷 (apply for a mortgage).",
+      "examples": [
+        {
+          "zh": "利率提高以后，他每个月的房贷多了一千块。",
+          "py": "Lìlǜ tígāo yǐhòu, tā měi gè yuè de fángdài duō le yìqiān kuài.",
+          "en": "After interest rates went up, his monthly mortgage payment rose by a thousand yuan."
+        },
+        {
+          "zh": "很多银行今年都降低了房贷利率。",
+          "py": "Hěn duō yínháng jīnnián dōu jiàngdī le fángdài lìlǜ.",
+          "en": "Many banks lowered their mortgage rates this year."
+        },
+        {
+          "zh": "我们在报告里比较了不同年龄客户的房贷金额。",
+          "py": "Wǒmen zài bàogào lǐ bǐjiào le bùtóng niánlíng kèhù de fángdài jīn'é.",
+          "en": "In the report we compared the mortgage amounts of customers of different ages."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "hanzi": "美联储",
+      "pinyin": "Měiliánchǔ",
+      "en": "the US Federal Reserve (Fed)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "加息",
+      "pinyin": "jiāxī",
+      "en": "to raise interest rates",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "调高",
+      "pinyin": "tiáogāo",
+      "en": "to raise (a rate or price)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "汇丰",
+      "pinyin": "Huìfēng",
+      "en": "HSBC",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "最优惠利率",
+      "pinyin": "zuì yōuhuì lìlǜ",
+      "en": "prime rate (a bank's best lending rate)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "联邦储备委员会",
+      "pinyin": "Liánbāng Chǔbèi Wěiyuánhuì",
+      "en": "Federal Reserve Board",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "宣布",
+      "pinyin": "xuānbù",
+      "en": "to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "en": "percentage point",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "目标",
+      "pinyin": "mùbiāo",
+      "en": "target; goal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "范围",
+      "pinyin": "fànwéi",
+      "en": "scope; range",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "港元",
+      "pinyin": "Gǎngyuán",
+      "en": "Hong Kong dollar",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "美元",
+      "pinyin": "měiyuán",
+      "en": "US dollar",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "汇率",
+      "pinyin": "huìlǜ",
+      "en": "exchange rate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "挂钩",
+      "pinyin": "guàgōu",
+      "en": "to be linked/pegged to",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "香港金融管理局",
+      "pinyin": "Xiānggǎng Jīnróng Guǎnlǐjú",
+      "en": "Hong Kong Monetary Authority (HKMA)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "金管局",
+      "pinyin": "Jīnguǎnjú",
+      "en": "HKMA (short for 香港金融管理局)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "基本利率",
+      "pinyin": "jīběn lìlǜ",
+      "en": "base rate",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "执行",
+      "pinyin": "zhíxíng",
+      "en": "to carry out; to put into effect",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "中银香港",
+      "pinyin": "Zhōngyín Xiānggǎng",
+      "en": "Bank of China (Hong Kong)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "渣打银行",
+      "pinyin": "Zhādǎ Yínháng",
+      "en": "Standard Chartered Bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "储蓄",
+      "pinyin": "chǔxù",
+      "en": "savings",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "en": "deposit; savings",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "房贷",
+      "pinyin": "fángdài",
+      "en": "home loan, mortgage",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "总裁",
+      "pinyin": "zǒngcái",
+      "en": "president (of a company); CEO",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "余伟文",
+      "pinyin": "Yú Wěiwén",
+      "en": "Eddie Yue (HKMA Chief Executive)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "市民",
+      "pinyin": "shìmín",
+      "en": "city residents; the public",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "to invest; investment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "风险",
+      "pinyin": "fēngxiǎn",
+      "en": "risk",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and others"
+    },
+    {
+      "w": "香港",
+      "py": "Xiānggǎng",
+      "en": "Hong Kong"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "美国",
+      "py": "Měiguó",
+      "en": "the United States"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "9日",
+      "py": "jiǔ rì",
+      "en": "the 9th (day)"
+    },
+    {
+      "w": "0.25",
+      "py": "líng diǎn èr wǔ",
+      "en": "0.25"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(measure word)"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(marks the object)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(structural particle)"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "第二次",
+      "py": "dì èr cì",
+      "en": "the second time"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "第二天",
+      "py": "dì èr tiān",
+      "en": "the next day"
+    },
+    {
+      "w": "接着",
+      "py": "jiēzhe",
+      "en": "next; then"
+    },
+    {
+      "w": "几家",
+      "py": "jǐ jiā",
+      "en": "several (companies)"
+    },
+    {
+      "w": "大银行",
+      "py": "dà yínháng",
+      "en": "big banks"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "own; oneself"
+    },
+    {
+      "w": "不过",
+      "py": "búguò",
+      "en": "but"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "加",
+      "py": "jiā",
+      "en": "to add"
+    },
+    {
+      "w": "0.125",
+      "py": "líng diǎn yī èr wǔ",
+      "en": "0.125"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "调到",
+      "py": "tiáo dào",
+      "en": "to adjust to"
+    },
+    {
+      "w": "5.125%",
+      "py": "bǎi fēn zhī wǔ diǎn yī èr wǔ",
+      "en": "5.125%"
+    },
+    {
+      "w": "11日",
+      "py": "shíyī rì",
+      "en": "the 11th (day)"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "5.25%",
+      "py": "bǎi fēn zhī wǔ diǎn èr wǔ",
+      "en": "5.25%"
+    },
+    {
+      "w": "5.375%",
+      "py": "bǎi fēn zhī wǔ diǎn sān qī wǔ",
+      "en": "5.375%"
+    },
+    {
+      "w": "这两家",
+      "py": "zhè liǎng jiā",
+      "en": "these two (banks)"
+    },
+    {
+      "w": "14日",
+      "py": "shísì rì",
+      "en": "the 14th (day)"
+    },
+    {
+      "w": "三家",
+      "py": "sān jiā",
+      "en": "three (banks)"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "5000",
+      "py": "wǔqiān",
+      "en": "5,000"
+    },
+    {
+      "w": "以上",
+      "py": "yǐshàng",
+      "en": "or more; above"
+    },
+    {
+      "w": "0.125%",
+      "py": "bǎi fēn zhī líng diǎn yī èr wǔ",
+      "en": "0.125%"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by"
+    },
+    {
+      "w": "每家",
+      "py": "měi jiā",
+      "en": "each (bank)"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "不是",
+      "py": "bú shì",
+      "en": "is not"
+    },
+    {
+      "w": "定",
+      "py": "dìng",
+      "en": "to set; to fix"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "people"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "有关系",
+      "py": "yǒu guānxi",
+      "en": "to be related to"
+    },
+    {
+      "w": "所以",
+      "py": "suǒyǐ",
+      "en": "so"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "每个月",
+      "py": "měi gè yuè",
+      "en": "every month"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "have to"
+    },
+    {
+      "w": "付",
+      "py": "fù",
+      "en": "to pay"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "变多",
+      "py": "biàn duō",
+      "en": "to increase"
+    },
+    {
+      "w": "提醒",
+      "py": "tíxǐng",
+      "en": "to remind"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "买房",
+      "py": "mǎi fáng",
+      "en": "to buy a home"
+    },
+    {
+      "w": "借钱",
+      "py": "jiè qián",
+      "en": "to borrow money"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "注意",
+      "py": "zhùyì",
+      "en": "to pay attention to"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-11",
+  "category": "finance",
+  "title_zh": "经济工作会议说：明年货币政策继续“适度宽松”",
+  "title_en": "Economic work conference: monetary policy will stay \"moderately loose\" next year",
+  "paragraphs": [
+    {
+      "zh": "12月9日到10日，一年一次的中央经济工作会议在北京开了。这个会议一般在每年年底举行，主要总结今年的经济情况，并安排明年的经济工作。习近平在会上讲了话，李强最后作了总结。",
+      "en": "From December 9 to 10, the once-a-year Central Economic Work Conference was held in Beijing. This meeting is usually held at the end of each year; it mainly sums up this year's economic situation and plans next year's economic work. Xi Jinping spoke at the meeting, and Li Qiang gave the closing summary."
+    },
+    {
+      "zh": "在货币政策方面，会议说2027年要实行“适度宽松”的货币政策。也就是说，央行会用降准、降息等办法，让市场上的钱保持充足。降准是降低银行必须放在央行的钱的比例，降息就是降低利率。",
+      "en": "On monetary policy, the meeting said a \"moderately loose\" monetary policy will be carried out in 2027. That means the central bank will use methods such as cutting the reserve requirement ratio and cutting interest rates to keep enough money in the market. Cutting the reserve requirement ratio means lowering the share of money banks must keep at the central bank; cutting rates means lowering interest rates."
+    },
+    {
+      "zh": "会议还要求银行等金融机构多支持科技创新、民营企业和小企业，也要多支持服务消费。同时，人民币汇率要在合理的水平上基本保持稳定。",
+      "en": "The meeting also asked banks and other financial institutions to give more support to science and technology innovation, private companies and small companies, and to support more spending on services. At the same time, the renminbi exchange rate should stay basically stable at a reasonable level."
+    },
+    {
+      "zh": "财政方面，会议说，明年的财政政策要“更加积极有效”，中央会给地方政府更多转移支付。会议还提出，要按计划解决地方政府的债务问题，并且一步一步改革中小金融机构。",
+      "en": "On public finances, the meeting said next year's fiscal policy should be \"more active and effective\", and the central government will give local governments more transfer payments. The meeting also proposed solving local government debt problems according to plan, and reforming small and medium-sized financial institutions step by step."
+    }
+  ],
+  "source": {
+    "name": "第一财经（转载自新华社）",
+    "name_en": "Yicai (China Business Network), republished from Xinhua",
+    "url": "https://www.yicai.com/news/103476937.html"
+  },
+  "featured": [
+    {
+      "hanzi": "货币政策",
+      "pinyin": "huòbì zhèngcè",
+      "pos": "noun",
+      "en": "monetary policy",
+      "note": "The central bank's policy on money supply and interest rates. Common: 适度宽松的货币政策 (moderately loose monetary policy), 稳健的货币政策 (prudent monetary policy), 货币政策工具 (monetary policy tools).",
+      "examples": [
+        {
+          "zh": "央行表示，明年的货币政策会比较宽松。",
+          "py": "Yāngháng biǎoshì, míngnián de huòbì zhèngcè huì bǐjiào kuānsōng.",
+          "en": "The central bank said next year's monetary policy will be fairly loose."
+        },
+        {
+          "zh": "我哥哥在大学里专门研究货币政策。",
+          "py": "Wǒ gēge zài dàxué lǐ zhuānmén yánjiū huòbì zhèngcè.",
+          "en": "My older brother specialises in studying monetary policy at university."
+        },
+        {
+          "zh": "货币政策变了以后，我们要看看平台上的贷款申请有没有增加。",
+          "py": "Huòbì zhèngcè biàn le yǐhòu, wǒmen yào kànkan píngtái shang de dàikuǎn shēnqǐng yǒu méiyǒu zēngjiā.",
+          "en": "After monetary policy changes, we should check whether loan applications on the platform have increased."
+        }
+      ]
+    },
+    {
+      "hanzi": "降息",
+      "pinyin": "jiàngxī",
+      "pos": "verb",
+      "en": "to cut interest rates",
+      "note": "Opposite of 加息 (to raise rates). Often paired with 降准 (cut the reserve requirement ratio): 降准降息. Also: 央行降息 (the central bank cuts rates), 降息25个基点 (cut by 25 basis points).",
+      "examples": [
+        {
+          "zh": "如果央行降息，很多人的房贷会变少。",
+          "py": "Rúguǒ yāngháng jiàngxī, hěn duō rén de fángdài huì biàn shǎo.",
+          "en": "If the central bank cuts rates, many people's mortgage payments will go down."
+        },
+        {
+          "zh": "银行降息了，我把钱存在银行里，利息比以前少了。",
+          "py": "Yínháng jiàngxī le, wǒ bǎ qián cún zài yínháng lǐ, lìxī bǐ yǐqián shǎo le.",
+          "en": "The bank cut its rates, so the interest on the money I keep in the bank is less than before."
+        },
+        {
+          "zh": "降息以后的第一个月，我们的贷款用户增加了百分之五。",
+          "py": "Jiàngxī yǐhòu de dì yī gè yuè, wǒmen de dàikuǎn yònghù zēngjiā le bǎi fēn zhī wǔ.",
+          "en": "In the first month after the rate cut, our loan users increased by five percent."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "hanzi": "货币政策",
+      "pinyin": "huòbì zhèngcè",
+      "en": "monetary policy",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "适度",
+      "pinyin": "shìdù",
+      "en": "moderate; appropriate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "宽松",
+      "pinyin": "kuānsōng",
+      "en": "loose; relaxed (of policy)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "中央",
+      "pinyin": "zhōngyāng",
+      "en": "central (government)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "年底",
+      "pinyin": "niándǐ",
+      "en": "end of the year",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "实行",
+      "pinyin": "shíxíng",
+      "en": "to put into effect; to implement",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "央行",
+      "pinyin": "yāngháng",
+      "en": "central bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "降准",
+      "pinyin": "jiàngzhǔn",
+      "en": "to cut the reserve requirement ratio (RRR)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "降息",
+      "pinyin": "jiàngxī",
+      "en": "to cut interest rates",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "保持",
+      "pinyin": "bǎochí",
+      "en": "to keep; to maintain",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "充足",
+      "pinyin": "chōngzú",
+      "en": "sufficient; ample",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "比例",
+      "pinyin": "bǐlì",
+      "en": "ratio; proportion",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "金融机构",
+      "pinyin": "jīnróng jīgòu",
+      "en": "financial institution",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "科技",
+      "pinyin": "kējì",
+      "en": "science and technology",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "创新",
+      "pinyin": "chuàngxīn",
+      "en": "innovation; innovative",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "民营企业",
+      "pinyin": "mínyíng qǐyè",
+      "en": "private company",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "service",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "消费",
+      "pinyin": "xiāofèi",
+      "en": "consumption; to consume",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi (RMB), China's currency",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "汇率",
+      "pinyin": "huìlǜ",
+      "en": "exchange rate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "合理",
+      "pinyin": "hélǐ",
+      "en": "reasonable; sensibly",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基本",
+      "pinyin": "jīběn",
+      "en": "basic",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "稳定",
+      "pinyin": "wěndìng",
+      "en": "stable; stability",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "财政",
+      "pinyin": "cáizhèng",
+      "en": "public finance (government finances)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "政策",
+      "pinyin": "zhèngcè",
+      "en": "policy",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "更加",
+      "pinyin": "gèngjiā",
+      "en": "even more",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "有效",
+      "pinyin": "yǒuxiào",
+      "en": "valid, in effect",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "en": "government",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "转移支付",
+      "pinyin": "zhuǎnyí zhīfù",
+      "en": "transfer payment (money from central to local government)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "提出",
+      "pinyin": "tíchū",
+      "en": "to put forward; to raise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "债务",
+      "pinyin": "zhàiwù",
+      "en": "debt",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "改革",
+      "pinyin": "gǎigé",
+      "en": "to reform; reform",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中小",
+      "pinyin": "zhōngxiǎo",
+      "en": "small and medium-sized",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "经济",
+      "py": "jīngjì",
+      "en": "economy; economic"
+    },
+    {
+      "w": "工作",
+      "py": "gōngzuò",
+      "en": "work"
+    },
+    {
+      "w": "会议",
+      "py": "huìyì",
+      "en": "meeting; conference"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "明年",
+      "py": "míngnián",
+      "en": "next year"
+    },
+    {
+      "w": "继续",
+      "py": "jìxù",
+      "en": "to continue"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "9日",
+      "py": "jiǔ rì",
+      "en": "the 9th (day)"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "10日",
+      "py": "shí rì",
+      "en": "the 10th (day)"
+    },
+    {
+      "w": "一年一次",
+      "py": "yì nián yí cì",
+      "en": "once a year"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(structural particle)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "北京",
+      "py": "Běijīng",
+      "en": "Beijing"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (a meeting)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "一般",
+      "py": "yìbān",
+      "en": "usually; generally"
+    },
+    {
+      "w": "每年",
+      "py": "měi nián",
+      "en": "every year"
+    },
+    {
+      "w": "举行",
+      "py": "jǔxíng",
+      "en": "to hold (an event)"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly"
+    },
+    {
+      "w": "总结",
+      "py": "zǒngjié",
+      "en": "to sum up; summary"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "并",
+      "py": "bìng",
+      "en": "and; also"
+    },
+    {
+      "w": "安排",
+      "py": "ānpái",
+      "en": "to arrange; to plan"
+    },
+    {
+      "w": "习近平",
+      "py": "Xí Jìnpíng",
+      "en": "Xi Jinping (China's top leader)"
+    },
+    {
+      "w": "会上",
+      "py": "huì shang",
+      "en": "at the meeting"
+    },
+    {
+      "w": "讲",
+      "py": "jiǎng",
+      "en": "to speak"
+    },
+    {
+      "w": "话",
+      "py": "huà",
+      "en": "words; speech"
+    },
+    {
+      "w": "李强",
+      "py": "Lǐ Qiáng",
+      "en": "Li Qiang (China's premier)"
+    },
+    {
+      "w": "最后",
+      "py": "zuìhòu",
+      "en": "finally; at the end"
+    },
+    {
+      "w": "作",
+      "py": "zuò",
+      "en": "to make; to give"
+    },
+    {
+      "w": "方面",
+      "py": "fāngmiàn",
+      "en": "aspect; area"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "should; will"
+    },
+    {
+      "w": "也就是说",
+      "py": "yě jiù shì shuō",
+      "en": "that is to say"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "etc.; and so on"
+    },
+    {
+      "w": "办法",
+      "py": "bànfǎ",
+      "en": "method; way"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; to make"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "on"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "降低",
+      "py": "jiàngdī",
+      "en": "to lower"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "必须",
+      "py": "bìxū",
+      "en": "must"
+    },
+    {
+      "w": "放",
+      "py": "fàng",
+      "en": "to put; to keep"
+    },
+    {
+      "w": "就是",
+      "py": "jiù shì",
+      "en": "is exactly; means"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "要求",
+      "py": "yāoqiú",
+      "en": "to ask; to require"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more"
+    },
+    {
+      "w": "支持",
+      "py": "zhīchí",
+      "en": "to support"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "小",
+      "py": "xiǎo",
+      "en": "small"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "同时",
+      "py": "tóngshí",
+      "en": "at the same time"
+    },
+    {
+      "w": "水平",
+      "py": "shuǐpíng",
+      "en": "level"
+    },
+    {
+      "w": "积极",
+      "py": "jījí",
+      "en": "active; positive"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to give"
+    },
+    {
+      "w": "地方",
+      "py": "dìfāng",
+      "en": "local"
+    },
+    {
+      "w": "更多",
+      "py": "gèng duō",
+      "en": "more"
+    },
+    {
+      "w": "按",
+      "py": "àn",
+      "en": "according to"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan"
+    },
+    {
+      "w": "解决",
+      "py": "jiějué",
+      "en": "to solve"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "并且",
+      "py": "bìngqiě",
+      "en": "and; moreover"
+    },
+    {
+      "w": "一步一步",
+      "py": "yí bù yí bù",
+      "en": "step by step"
+    }
+  ]
+}

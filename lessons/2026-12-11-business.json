@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-11",
+  "category": "business",
+  "title_zh": "东方海外花约113亿元，向中国船厂订购12艘大型集装箱船",
+  "title_en": "OOCL spends about 11.3 billion yuan to order 12 large container ships from Chinese shipyards",
+  "paragraphs": [
+    {
+      "zh": "12月10日晚上，航运公司中远海控发布公告说，它控股的东方海外货柜航运公司当天和中船贸易、沪东中华造船签了合同，一共订购12艘集装箱船。",
+      "en": "On the evening of December 10, shipping company COSCO Shipping Holdings published an announcement saying that Orient Overseas Container Line (OOCL), which it controls, signed contracts that day with CSSC Trading and Hudong-Zhonghua Shipbuilding to order 12 container ships in total."
+    },
+    {
+      "zh": "每艘船可以装11900个标准集装箱，价格大约是1.405亿美元。12艘船一共16.86亿美元，大约等于113亿元人民币。",
+      "en": "Each ship can carry 11,900 standard containers (TEU), and costs about US$140.5 million. The 12 ships cost US$1.686 billion in total, roughly equal to 11.3 billion yuan."
+    },
+    {
+      "zh": "这些新船会在2029年第三季度到2030年第四季度之间陆续交付。公司说，买船的钱最多六成来自外部融资，剩下的用公司自己的钱。新船主要用来代替比较老的船。",
+      "en": "These new ships will be delivered one after another between the third quarter of 2029 and the fourth quarter of 2030. The company said at most 60% of the money for the ships will come from outside financing, and the rest will be the company's own money. The new ships will mainly be used to replace older ships."
+    },
+    {
+      "zh": "同一天，东方海外还决定从中远海发的一家子公司租4艘能装3000个集装箱的船，租15年。中远海发也宣布，会花大约13.6亿元造这4艘船。到12月10日，中远海控的股价是17.55元，今年已经涨了22.66%。",
+      "en": "On the same day, OOCL also decided to rent four ships that can carry 3,000 containers each from a subsidiary of COSCO Shipping Development, for 15 years. COSCO Shipping Development also announced it will spend about 1.36 billion yuan to build these four ships. As of December 10, COSCO Shipping Holdings' share price was 17.55 yuan, up 22.66% so far this year."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://m.21jingji.com/article/20261210/herald/fe08abaf30a6c3a1c8ec7cc1fd4b33e9.html"
+  },
+  "featured": [
+    {
+      "hanzi": "融资",
+      "pinyin": "róngzī",
+      "pos": "verb / noun",
+      "en": "to raise funds; financing",
+      "note": "Getting money from banks or investors. Common: 外部融资 (external financing), 完成融资 (complete a funding round), A轮融资 (Series A funding), 融资成本 (financing cost).",
+      "examples": [
+        {
+          "zh": "这家公司今年完成了两轮融资。",
+          "py": "Zhè jiā gōngsī jīnnián wánchéng le liǎng lún róngzī.",
+          "en": "This company completed two funding rounds this year."
+        },
+        {
+          "zh": "我朋友开咖啡店的钱，一半是向银行融资的。",
+          "py": "Wǒ péngyou kāi kāfēidiàn de qián, yíbàn shì xiàng yínháng róngzī de.",
+          "en": "Half the money my friend used to open a coffee shop was financed by a bank."
+        },
+        {
+          "zh": "我们分析了小企业在平台上的融资需求。",
+          "py": "Wǒmen fēnxī le xiǎo qǐyè zài píngtái shang de róngzī xūqiú.",
+          "en": "We analysed small businesses' financing needs on the platform."
+        }
+      ]
+    },
+    {
+      "hanzi": "交付",
+      "pinyin": "jiāofù",
+      "pos": "verb",
+      "en": "to deliver (a finished product to the buyer)",
+      "note": "Used for ships, planes, cars, houses and projects. Common: 交付使用 (hand over for use), 按时交付 (deliver on time), 交付量 (number delivered).",
+      "examples": [
+        {
+          "zh": "这家车企上个月一共交付了三万辆车。",
+          "py": "Zhè jiā chēqǐ shàng gè yuè yígòng jiāofù le sān wàn liàng chē.",
+          "en": "This carmaker delivered 30,000 cars in total last month."
+        },
+        {
+          "zh": "我们买的新房子明年才能交付。",
+          "py": "Wǒmen mǎi de xīn fángzi míngnián cái néng jiāofù.",
+          "en": "The new flat we bought won't be handed over until next year."
+        },
+        {
+          "zh": "这个数据项目要在月底以前交付给业务部门。",
+          "py": "Zhège shùjù xiàngmù yào zài yuèdǐ yǐqián jiāofù gěi yèwù bùmén.",
+          "en": "This data project must be delivered to the business team before the end of the month."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "hanzi": "东方海外",
+      "pinyin": "Dōngfāng Hǎiwài",
+      "en": "OOCL (Orient Overseas Container Line), a shipping company",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "亿元",
+      "pinyin": "yì yuán",
+      "en": "hundred million yuan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "船厂",
+      "pinyin": "chuánchǎng",
+      "en": "shipyard",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "订购",
+      "pinyin": "dìnggòu",
+      "en": "to order (goods)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "艘",
+      "pinyin": "sōu",
+      "en": "(measure word for ships)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "大型",
+      "pinyin": "dàxíng",
+      "en": "large (in size or scale)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "集装箱",
+      "pinyin": "jízhuāngxiāng",
+      "en": "shipping container",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "航运",
+      "pinyin": "hángyùn",
+      "en": "shipping (by sea)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "中远海控",
+      "pinyin": "Zhōngyuǎn Hǎikòng",
+      "en": "COSCO Shipping Holdings",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to issue; to release",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "en": "announcement; notice",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "控股",
+      "pinyin": "kònggǔ",
+      "en": "to hold a controlling stake in",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "货柜",
+      "pinyin": "huòguì",
+      "en": "container (word used in Hong Kong and Taiwan)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "当天",
+      "pinyin": "dàngtiān",
+      "en": "that day; the same day",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中船贸易",
+      "pinyin": "Zhōngchuán Màoyì",
+      "en": "CSSC Trading (a shipbuilding trade company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "沪东中华",
+      "pinyin": "Hùdōng Zhōnghuá",
+      "en": "Hudong-Zhonghua (a Shanghai shipyard)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "造船",
+      "pinyin": "zàochuán",
+      "en": "to build ships; shipbuilding",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "签",
+      "pinyin": "qiān",
+      "en": "to sign",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "合同",
+      "pinyin": "hétong",
+      "en": "contract",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million (100,000,000)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "美元",
+      "pinyin": "měiyuán",
+      "en": "US dollar",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "等于",
+      "pinyin": "děngyú",
+      "en": "to equal; to be equal to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi (RMB), China's currency",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "en": "quarter (of a year)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "之间",
+      "pinyin": "zhījiān",
+      "en": "between; among",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "陆续",
+      "pinyin": "lùxù",
+      "en": "one after another, gradually",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "交付",
+      "pinyin": "jiāofù",
+      "en": "to deliver (finished products)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "外部",
+      "pinyin": "wàibù",
+      "en": "outside; external",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "融资",
+      "pinyin": "róngzī",
+      "en": "financing; to raise funds",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "中远海发",
+      "pinyin": "Zhōngyuǎn Hǎifā",
+      "en": "COSCO Shipping Development",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "子公司",
+      "pinyin": "zǐgōngsī",
+      "en": "subsidiary company",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "宣布",
+      "pinyin": "xuānbù",
+      "en": "to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "造",
+      "pinyin": "zào",
+      "en": "to build; to make",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "股价",
+      "pinyin": "gǔjià",
+      "en": "share price",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "涨",
+      "pinyin": "zhǎng",
+      "en": "to rise; to go up (in price)",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "花",
+      "py": "huā",
+      "en": "to spend"
+    },
+    {
+      "w": "约",
+      "py": "yuē",
+      "en": "about"
+    },
+    {
+      "w": "113",
+      "py": "yìbǎi yīshísān",
+      "en": "113"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "from; to"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "12",
+      "py": "shí'èr",
+      "en": "12"
+    },
+    {
+      "w": "船",
+      "py": "chuán",
+      "en": "ship"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "10日",
+      "py": "shí rì",
+      "en": "the 10th (day)"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(structural particle)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "with; and"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "每",
+      "py": "měi",
+      "en": "each"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can"
+    },
+    {
+      "w": "装",
+      "py": "zhuāng",
+      "en": "to load; to hold"
+    },
+    {
+      "w": "11900",
+      "py": "yíwàn yìqiān jiǔbǎi",
+      "en": "11,900"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(measure word)"
+    },
+    {
+      "w": "标准",
+      "py": "biāozhǔn",
+      "en": "standard"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "1.405",
+      "py": "yī diǎn sì líng wǔ",
+      "en": "1.405"
+    },
+    {
+      "w": "16.86",
+      "py": "shíliù diǎn bā liù",
+      "en": "16.86"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "第三",
+      "py": "dì sān",
+      "en": "third"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "第四",
+      "py": "dì sì",
+      "en": "fourth"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "at most"
+    },
+    {
+      "w": "六成",
+      "py": "liù chéng",
+      "en": "60 percent"
+    },
+    {
+      "w": "来自",
+      "py": "láizì",
+      "en": "to come from"
+    },
+    {
+      "w": "剩下",
+      "py": "shèngxià",
+      "en": "the rest; remaining"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "own"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly"
+    },
+    {
+      "w": "用来",
+      "py": "yòng lái",
+      "en": "to be used for"
+    },
+    {
+      "w": "代替",
+      "py": "dàitì",
+      "en": "to replace"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "relatively"
+    },
+    {
+      "w": "老",
+      "py": "lǎo",
+      "en": "old"
+    },
+    {
+      "w": "同一天",
+      "py": "tóng yì tiān",
+      "en": "the same day"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "a (company)"
+    },
+    {
+      "w": "租",
+      "py": "zū",
+      "en": "to rent"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "3000",
+      "py": "sānqiān",
+      "en": "3,000"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "13.6",
+      "py": "shísān diǎn liù",
+      "en": "13.6"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "17.55",
+      "py": "shíqī diǎn wǔ wǔ",
+      "en": "17.55"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "22.66%",
+      "py": "bǎi fēn zhī èrshí'èr diǎn liù liù",
+      "en": "22.66%"
+    }
+  ]
+}

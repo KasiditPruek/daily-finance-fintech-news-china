@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-11",
+  "category": "fintech",
+  "title_zh": "小米新AI眼镜可以用虹膜付钱，支持支付宝“AI付”",
+  "title_en": "Xiaomi's new AI glasses can pay with your iris and support Alipay \"AI Pay\"",
+  "paragraphs": [
+    {
+      "zh": "12月10日，小米创始人雷军发了一段视频，介绍小米AI眼镜Pro的识别功能。他说，这副眼镜可以帮用户翻译菜单，还有“金融级”的虹膜支付能力。",
+      "en": "On December 10, Xiaomi founder Lei Jun posted a video introducing the recognition features of the Xiaomi AI Glasses Pro. He said the glasses can help users translate menus and also have \"financial-grade\" iris payment ability."
+    },
+    {
+      "zh": "虹膜是人眼睛里有颜色的那一部分。每个人的虹膜都不一样，所以可以用来确认一个人的身份，就像指纹和人脸一样。",
+      "en": "The iris is the coloured part of the human eye. Everyone's iris is different, so it can be used to confirm a person's identity, just like fingerprints and faces."
+    },
+    {
+      "zh": "小米介绍说，这副眼镜的鼻托里有红外灯和一个很小的高速摄像头，可以跟踪眼睛看的方向。看大约1米远的东西时，误差小于1.5度。",
+      "en": "Xiaomi explained that the nose pads of the glasses hold infrared lights and a very small high-speed camera, which can track the direction the eyes are looking. When looking at things about 1 metre away, the error is less than 1.5 degrees."
+    },
+    {
+      "zh": "同一天，支付宝转发了雷军的视频，并表示这副眼镜支持支付宝的“AI付”功能。在这以前，小米AI眼镜已经可以通过语音和扫码用支付宝付钱。",
+      "en": "On the same day, Alipay reposted Lei Jun's video and said the glasses support Alipay's \"AI Pay\" feature. Before this, Xiaomi AI glasses could already pay with Alipay by voice and by scanning codes."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/10190050.html"
+  },
+  "featured": [
+    {
+      "hanzi": "识别",
+      "pinyin": "shíbié",
+      "pos": "verb",
+      "en": "to recognise; to identify",
+      "note": "Used for machines recognising people or things. Common: 人脸识别 (face recognition), 虹膜识别 (iris recognition), 识别风险 (identify risk), 语音识别 (speech recognition).",
+      "examples": [
+        {
+          "zh": "这家银行的App可以用人脸识别登录。",
+          "py": "Zhè jiā yínháng de App kěyǐ yòng rénliǎn shíbié dēnglù.",
+          "en": "This bank's app lets you log in with face recognition."
+        },
+        {
+          "zh": "我的手机有时候识别不了我的指纹。",
+          "py": "Wǒ de shǒujī yǒu shíhou shíbié bu liǎo wǒ de zhǐwén.",
+          "en": "My phone sometimes can't recognise my fingerprint."
+        },
+        {
+          "zh": "这个模型可以帮我们识别有风险的交易。",
+          "py": "Zhège móxíng kěyǐ bāng wǒmen shíbié yǒu fēngxiǎn de jiāoyì.",
+          "en": "This model can help us identify risky transactions."
+        }
+      ]
+    },
+    {
+      "hanzi": "扫码",
+      "pinyin": "sǎomǎ",
+      "pos": "verb",
+      "en": "to scan a (QR) code",
+      "note": "Very common in China's mobile payments. Common: 扫码支付 (pay by scanning a code), 扫码付款, 扫一扫 (scan), 扫码点餐 (scan to order food).",
+      "examples": [
+        {
+          "zh": "在中国，买东西的时候大家常常扫码付钱。",
+          "py": "Zài Zhōngguó, mǎi dōngxi de shíhou dàjiā chángcháng sǎomǎ fù qián.",
+          "en": "In China, people often pay by scanning a code when they shop."
+        },
+        {
+          "zh": "这家饭馆不用菜单，扫码就可以点菜。",
+          "py": "Zhè jiā fànguǎn bú yòng càidān, sǎomǎ jiù kěyǐ diǎn cài.",
+          "en": "This restaurant doesn't use menus; you can order by scanning a code."
+        },
+        {
+          "zh": "上个月，我们平台的扫码支付笔数增加了百分之十。",
+          "py": "Shàng gè yuè, wǒmen píngtái de sǎomǎ zhīfù bǐshù zēngjiā le bǎi fēn zhī shí.",
+          "en": "Last month, the number of scan-to-pay transactions on our platform rose by ten percent."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "hanzi": "小米",
+      "pinyin": "Xiǎomǐ",
+      "en": "Xiaomi (Chinese phone and electronics company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "虹膜",
+      "pinyin": "hóngmó",
+      "en": "iris (of the eye)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付宝",
+      "pinyin": "Zhīfùbǎo",
+      "en": "Alipay",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "创始人",
+      "pinyin": "chuàngshǐrén",
+      "en": "founder",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "雷军",
+      "pinyin": "Léi Jūn",
+      "en": "Lei Jun (founder of Xiaomi)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "视频",
+      "pinyin": "shìpín",
+      "en": "video",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "识别",
+      "pinyin": "shíbié",
+      "en": "recognition; to recognise",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "功能",
+      "pinyin": "gōngnéng",
+      "en": "function; feature",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "副",
+      "pinyin": "fù",
+      "en": "pair (measure word for glasses)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "菜单",
+      "pinyin": "càidān",
+      "en": "menu",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "金融级",
+      "pinyin": "jīnróng jí",
+      "en": "financial-grade (safe enough for payments)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "quèrèn",
+      "en": "to confirm",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "身份",
+      "pinyin": "shēnfèn",
+      "en": "identity",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "指纹",
+      "pinyin": "zhǐwén",
+      "en": "fingerprint",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "人脸",
+      "pinyin": "rénliǎn",
+      "en": "human face (in face recognition)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "鼻托",
+      "pinyin": "bítuō",
+      "en": "nose pad (of glasses)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "红外",
+      "pinyin": "hóngwài",
+      "en": "infrared",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "高速",
+      "pinyin": "gāosù",
+      "en": "high-speed",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "摄像头",
+      "pinyin": "shèxiàngtóu",
+      "en": "camera (small digital camera)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "跟踪",
+      "pinyin": "gēnzōng",
+      "en": "to track; to follow",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "误差",
+      "pinyin": "wùchā",
+      "en": "error (in measurement)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "转发",
+      "pinyin": "zhuǎnfā",
+      "en": "to repost; to forward",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "语音",
+      "pinyin": "yǔyīn",
+      "en": "voice; speech",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "扫码",
+      "pinyin": "sǎomǎ",
+      "en": "to scan a (QR) code",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "AI",
+      "py": "ēi-ài",
+      "en": "AI (artificial intelligence)"
+    },
+    {
+      "w": "眼镜",
+      "py": "yǎnjìng",
+      "en": "glasses"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "付钱",
+      "py": "fù qián",
+      "en": "to pay"
+    },
+    {
+      "w": "支持",
+      "py": "zhīchí",
+      "en": "to support"
+    },
+    {
+      "w": "付",
+      "py": "fù",
+      "en": "pay"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "10日",
+      "py": "shí rì",
+      "en": "the 10th (day)"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to post; to send"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "一段",
+      "py": "yí duàn",
+      "en": "a (clip of)"
+    },
+    {
+      "w": "介绍",
+      "py": "jièshào",
+      "en": "to introduce"
+    },
+    {
+      "w": "Pro",
+      "py": "Pro",
+      "en": "Pro (model name)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(structural particle)"
+    },
+    {
+      "w": "他",
+      "py": "tā",
+      "en": "he"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "帮",
+      "py": "bāng",
+      "en": "to help"
+    },
+    {
+      "w": "翻译",
+      "py": "fānyì",
+      "en": "to translate"
+    },
+    {
+      "w": "还有",
+      "py": "hái yǒu",
+      "en": "also has"
+    },
+    {
+      "w": "能力",
+      "py": "nénglì",
+      "en": "ability"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; human"
+    },
+    {
+      "w": "眼睛",
+      "py": "yǎnjing",
+      "en": "eye"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have"
+    },
+    {
+      "w": "颜色",
+      "py": "yánsè",
+      "en": "colour"
+    },
+    {
+      "w": "那",
+      "py": "nà",
+      "en": "that"
+    },
+    {
+      "w": "一部分",
+      "py": "yí bùfen",
+      "en": "a part"
+    },
+    {
+      "w": "每个人",
+      "py": "měi gè rén",
+      "en": "everyone"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "不一样",
+      "py": "bù yíyàng",
+      "en": "different"
+    },
+    {
+      "w": "所以",
+      "py": "suǒyǐ",
+      "en": "so"
+    },
+    {
+      "w": "用来",
+      "py": "yòng lái",
+      "en": "to be used for"
+    },
+    {
+      "w": "一个人",
+      "py": "yí gè rén",
+      "en": "a person"
+    },
+    {
+      "w": "就像",
+      "py": "jiù xiàng",
+      "en": "just like"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "一样",
+      "py": "yíyàng",
+      "en": "the same"
+    },
+    {
+      "w": "介绍说",
+      "py": "jièshào shuō",
+      "en": "explained that"
+    },
+    {
+      "w": "灯",
+      "py": "dēng",
+      "en": "light; lamp"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "a; one"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "小",
+      "py": "xiǎo",
+      "en": "small"
+    },
+    {
+      "w": "看",
+      "py": "kàn",
+      "en": "to look"
+    },
+    {
+      "w": "方向",
+      "py": "fāngxiàng",
+      "en": "direction"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "1米",
+      "py": "yì mǐ",
+      "en": "1 metre"
+    },
+    {
+      "w": "远",
+      "py": "yuǎn",
+      "en": "far"
+    },
+    {
+      "w": "东西",
+      "py": "dōngxi",
+      "en": "thing"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when"
+    },
+    {
+      "w": "小于",
+      "py": "xiǎoyú",
+      "en": "less than"
+    },
+    {
+      "w": "1.5度",
+      "py": "yī diǎn wǔ dù",
+      "en": "1.5 degrees"
+    },
+    {
+      "w": "同一天",
+      "py": "tóng yì tiān",
+      "en": "the same day"
+    },
+    {
+      "w": "并",
+      "py": "bìng",
+      "en": "and"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "在这以前",
+      "py": "zài zhè yǐqián",
+      "en": "before this"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "through; by means of"
+    }
+  ]
+}
