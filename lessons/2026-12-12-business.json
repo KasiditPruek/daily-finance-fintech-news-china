@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-12",
+  "category": "business",
+  "title_zh": "欧盟中国商会报告：60%的在欧中国企业去年收入增加",
+  "title_en": "EU China Chamber report: 60% of Chinese companies in Europe had higher revenue last year",
+  "paragraphs": [
+    {
+      "zh": "12月11日，欧盟中国商会和咨询公司罗兰贝格在比利时布鲁塞尔发布了一份报告，介绍中国企业在欧盟的发展情况。这是商会连续第八年发布这份报告。这次一共调查了约300家在欧洲的中国企业和机构，收到218份有效问卷。",
+      "en": "On December 11, the China Chamber of Commerce to the EU and the consulting firm Roland Berger released a report in Brussels, Belgium, describing how Chinese companies are doing in the EU. This is the eighth year in a row that the chamber has released this report. This time it surveyed about 300 Chinese companies and organisations in Europe and received 218 valid questionnaires."
+    },
+    {
+      "zh": "报告显示，2025年，60%的受访企业在欧洲的营收比前一年增加了，49%的企业利润也增长了。48%的企业打算2026年在欧洲多投资一些，这个比例比上一年少了2个百分点。",
+      "en": "The report shows that in 2025, 60% of the companies surveyed had higher revenue in Europe than the year before, and 49% also saw their profits grow. 48% of the companies intend to invest somewhat more in Europe in 2026, a share 2 percentage points lower than the year before."
+    },
+    {
+      "zh": "不过，企业给欧盟营商环境打的总分只有60分，比上一年又低了1分，已经连续七年下降。37%的企业觉得环境变差了，18%觉得变好了。另外，56%的企业说自己受到过和别人不一样的对待。",
+      "en": "However, the overall score that companies gave the EU business environment was only 60 points, 1 point lower than the year before, and it has now fallen for seven years in a row. 37% of the companies felt the environment had become worse, and 18% felt it had become better. In addition, 56% of the companies said they had been treated differently from others."
+    },
+    {
+      "zh": "报告还提到，2025年中国和欧盟之间的货物贸易额是7708亿欧元，比上一年增长3.5%；中国对欧盟的直接投资是121.7亿美元，增长了106.9%。",
+      "en": "The report also mentioned that in 2025, trade in goods between China and the EU was 770.8 billion euros, up 3.5% from the year before; China's direct investment in the EU was 12.17 billion US dollars, up 106.9%."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103478972.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "欧盟",
+      "pinyin": "Ōuméng",
+      "en": "European Union (EU)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "商会",
+      "pinyin": "shānghuì",
+      "en": "chamber of commerce",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报告",
+      "pinyin": "bàogào",
+      "en": "report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "咨询",
+      "pinyin": "zīxún",
+      "en": "consulting; to consult",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to release; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "连续",
+      "pinyin": "liánxù",
+      "en": "in a row; continuous",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "en": "about; approximately",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "organisation; institution",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "有效",
+      "pinyin": "yǒuxiào",
+      "en": "valid; effective",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "问卷",
+      "pinyin": "wènjuàn",
+      "en": "questionnaire",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "显示",
+      "pinyin": "xiǎnshì",
+      "en": "to show",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "受访",
+      "pinyin": "shòufǎng",
+      "en": "surveyed; interviewed",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "营收",
+      "pinyin": "yíngshōu",
+      "en": "revenue (business income)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "利润",
+      "pinyin": "lìrùn",
+      "en": "profit",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "增长",
+      "pinyin": "zēngzhǎng",
+      "en": "to grow; growth",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "investment; to invest",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "比例",
+      "pinyin": "bǐlì",
+      "en": "proportion; share",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "en": "percentage point",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "营商环境",
+      "pinyin": "yíngshāng huánjìng",
+      "en": "business environment",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "总分",
+      "pinyin": "zǒngfēn",
+      "en": "total score; overall score",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "en": "to fall; to decline",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "对待",
+      "pinyin": "duìdài",
+      "en": "treatment; to treat",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "货物",
+      "pinyin": "huòwù",
+      "en": "goods",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "贸易额",
+      "pinyin": "màoyì'é",
+      "en": "trade volume; value of trade",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "欧元",
+      "pinyin": "Ōuyuán",
+      "en": "euro",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "美元",
+      "pinyin": "Měiyuán",
+      "en": "US dollar",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(modifying particle)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "欧",
+      "py": "Ōu",
+      "en": "Europe (short for 欧洲)"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "收入",
+      "py": "shōurù",
+      "en": "income; revenue"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to increase"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "罗兰贝格",
+      "py": "Luólán Bèigé",
+      "en": "Roland Berger (consulting firm)"
+    },
+    {
+      "w": "比利时",
+      "py": "Bǐlìshí",
+      "en": "Belgium"
+    },
+    {
+      "w": "布鲁塞尔",
+      "py": "Bùlǔsài'ěr",
+      "en": "Brussels"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "一份",
+      "py": "yí fèn",
+      "en": "one (report)"
+    },
+    {
+      "w": "介绍",
+      "py": "jièshào",
+      "en": "to describe; to introduce"
+    },
+    {
+      "w": "发展",
+      "py": "fāzhǎn",
+      "en": "development"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "第八年",
+      "py": "dì bā nián",
+      "en": "the eighth year"
+    },
+    {
+      "w": "这份",
+      "py": "zhè fèn",
+      "en": "this (report)"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "调查",
+      "py": "diàochá",
+      "en": "to survey; to investigate"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "欧洲",
+      "py": "Ōuzhōu",
+      "en": "Europe"
+    },
+    {
+      "w": "收到",
+      "py": "shōudào",
+      "en": "to receive"
+    },
+    {
+      "w": "份",
+      "py": "fèn",
+      "en": "(measure word for questionnaires/reports)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "前一年",
+      "py": "qián yì nián",
+      "en": "the previous year"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "打算",
+      "py": "dǎsuàn",
+      "en": "to intend; to plan"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "a little; some"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "上一年",
+      "py": "shàng yì nián",
+      "en": "the year before"
+    },
+    {
+      "w": "少了",
+      "py": "shǎo le",
+      "en": "fewer by; less by"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(measure word)"
+    },
+    {
+      "w": "不过",
+      "py": "búguò",
+      "en": "however"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to give"
+    },
+    {
+      "w": "打",
+      "py": "dǎ",
+      "en": "to give (a score)"
+    },
+    {
+      "w": "只有",
+      "py": "zhǐyǒu",
+      "en": "only"
+    },
+    {
+      "w": "分",
+      "py": "fēn",
+      "en": "point (score)"
+    },
+    {
+      "w": "又",
+      "py": "yòu",
+      "en": "again; further"
+    },
+    {
+      "w": "低",
+      "py": "dī",
+      "en": "low; lower"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "七年",
+      "py": "qī nián",
+      "en": "seven years"
+    },
+    {
+      "w": "觉得",
+      "py": "juéde",
+      "en": "to feel; to think"
+    },
+    {
+      "w": "环境",
+      "py": "huánjìng",
+      "en": "environment"
+    },
+    {
+      "w": "变",
+      "py": "biàn",
+      "en": "to become; to change"
+    },
+    {
+      "w": "差",
+      "py": "chà",
+      "en": "bad; poor"
+    },
+    {
+      "w": "好",
+      "py": "hǎo",
+      "en": "good"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; themselves"
+    },
+    {
+      "w": "受到",
+      "py": "shòudào",
+      "en": "to receive; to be given"
+    },
+    {
+      "w": "过",
+      "py": "guo",
+      "en": "(experience particle)"
+    },
+    {
+      "w": "别人",
+      "py": "biérén",
+      "en": "other people"
+    },
+    {
+      "w": "不一样",
+      "py": "bù yíyàng",
+      "en": "different"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "提到",
+      "py": "tídào",
+      "en": "to mention"
+    },
+    {
+      "w": "之间",
+      "py": "zhījiān",
+      "en": "between"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "to; towards"
+    },
+    {
+      "w": "直接",
+      "py": "zhíjiē",
+      "en": "direct"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "营收",
+      "pinyin": "yíngshōu",
+      "pos": "noun",
+      "en": "revenue; operating income",
+      "note": "Short for 营业收入, the money a company earns from its business. Common: 营收增长 (revenue growth), 营收下降 (revenue falls), 全年营收 (full-year revenue), 营收和利润 (revenue and profit).",
+      "examples": [
+        {
+          "zh": "这家公司今年前三个季度的营收增长了百分之十二。",
+          "py": "Zhè jiā gōngsī jīnnián qián sān gè jìdù de yíngshōu zēngzhǎng le bǎi fēn zhī shí'èr.",
+          "en": "This company's revenue for the first three quarters of this year grew by twelve percent."
+        },
+        {
+          "zh": "我朋友的小饭馆开了一年，营收还不错。",
+          "py": "Wǒ péngyou de xiǎo fànguǎn kāi le yì nián, yíngshōu hái búcuò.",
+          "en": "My friend's small restaurant has been open for a year, and its revenue is quite good."
+        },
+        {
+          "zh": "老板让我们把每个产品的营收做成一张图。",
+          "py": "Lǎobǎn ràng wǒmen bǎ měi gè chǎnpǐn de yíngshōu zuòchéng yì zhāng tú.",
+          "en": "The boss asked us to make a chart of each product's revenue."
+        }
+      ]
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "pos": "noun",
+      "en": "percentage point",
+      "note": "Used for the difference between two percentages (e.g. from 50% to 48% = down 2 percentage points). Common: 提高…个百分点 (rise by … points), 下降…个百分点 (fall by … points).",
+      "examples": [
+        {
+          "zh": "这家银行的不良贷款率比去年下降了0.1个百分点。",
+          "py": "Zhè jiā yínháng de bùliáng dàikuǎnlǜ bǐ qùnián xiàjiàng le líng diǎn yī gè bǎifēndiǎn.",
+          "en": "This bank's bad-loan ratio fell 0.1 percentage points from last year."
+        },
+        {
+          "zh": "这次考试，我们班的及格率提高了五个百分点。",
+          "py": "Zhè cì kǎoshì, wǒmen bān de jígélǜ tígāo le wǔ gè bǎifēndiǎn.",
+          "en": "In this exam, our class's pass rate rose by five percentage points."
+        },
+        {
+          "zh": "改了页面以后，转化率从百分之三升到了百分之四，多了一个百分点。",
+          "py": "Gǎi le yèmiàn yǐhòu, zhuǎnhuàlǜ cóng bǎi fēn zhī sān shēngdào le bǎi fēn zhī sì, duō le yí gè bǎifēndiǎn.",
+          "en": "After the page was changed, the conversion rate went from three percent to four percent, one percentage point more."
+        }
+      ]
+    }
+  ]
+}

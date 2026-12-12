@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-12",
+  "category": "finance",
+  "title_zh": "上海公布金融中心新五年规划，提出2030年的目标",
+  "title_en": "Shanghai publishes a new five-year plan for its financial centre and sets goals for 2030",
+  "paragraphs": [
+    {
+      "zh": "12月11日，上海发布了一份新的金融规划，说明在“十五五”期间要怎样建设国际金融中心。“十五五”是指中国的第十五个五年规划，时间是2026年到2030年。",
+      "en": "On December 11, Shanghai released a new financial plan explaining how it will build an international financial centre during the \"15th Five-Year\" period. The \"15th Five-Year\" period refers to China's fifteenth five-year plan, which runs from 2026 to 2030."
+    },
+    {
+      "zh": "规划提出，到2030年，上海要基本成为全世界配置人民币资产和管理风险的重要中心。上海还要在浦东试行离岸金融，也就是为境外的客户和资金提供金融服务。",
+      "en": "The plan says that by 2030, Shanghai should basically become an important global centre for allocating renminbi assets and managing risk. Shanghai will also try out offshore finance in Pudong, which means providing financial services to overseas clients and funds."
+    },
+    {
+      "zh": "规划说，上海要扩大“沪港通”“债券通”和“互换通”，让外国投资者能交易更多中国的期货和期权产品。上海也要吸引更多资产管理公司，建设全球资产管理中心。",
+      "en": "The plan says Shanghai will expand Shanghai-Hong Kong Stock Connect, Bond Connect and Swap Connect, so that foreign investors can trade more Chinese futures and options products. Shanghai will also attract more asset management companies and build a global asset management centre."
+    },
+    {
+      "zh": "另外，规划也谈到了科技金融、绿色金融、养老金融和数字金融，比如扩大人民币跨境支付系统（CIPS）的网络，建设数字人民币跨境使用的基础设施。",
+      "en": "In addition, the plan also talks about technology finance, green finance, elderly-care finance and digital finance, for example expanding the network of the Cross-border Interbank Payment System (CIPS) and building infrastructure for using the digital yuan across borders."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103479005.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "金融",
+      "pinyin": "jīnróng",
+      "en": "finance; financial",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "中心",
+      "pinyin": "zhōngxīn",
+      "en": "centre",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "规划",
+      "pinyin": "guīhuà",
+      "en": "plan (long-term); to plan",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "提出",
+      "pinyin": "tíchū",
+      "en": "to put forward; to raise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "目标",
+      "pinyin": "mùbiāo",
+      "en": "goal; target",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to release; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "十五五",
+      "pinyin": "Shí-wǔ-wǔ",
+      "en": "the 15th Five-Year Plan period (2026–2030)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "期间",
+      "pinyin": "qījiān",
+      "en": "period; during",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "建设",
+      "pinyin": "jiànshè",
+      "en": "to build; to construct",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基本",
+      "pinyin": "jīběn",
+      "en": "basically",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "配置",
+      "pinyin": "pèizhì",
+      "en": "to allocate (assets)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi (RMB), China's currency",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "资产",
+      "pinyin": "zīchǎn",
+      "en": "assets",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "风险",
+      "pinyin": "fēngxiǎn",
+      "en": "risk",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "试行",
+      "pinyin": "shìxíng",
+      "en": "to try out; to pilot",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "离岸金融",
+      "pinyin": "lí'àn jīnróng",
+      "en": "offshore finance",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "境外",
+      "pinyin": "jìngwài",
+      "en": "overseas; outside the country's borders",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "client; customer",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "en": "funds; capital",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "service",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "扩大",
+      "pinyin": "kuòdà",
+      "en": "to expand",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "沪港通",
+      "pinyin": "Hù-Gǎng Tōng",
+      "en": "Shanghai–Hong Kong Stock Connect",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "债券通",
+      "pinyin": "Zhàiquàn Tōng",
+      "en": "Bond Connect",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "互换通",
+      "pinyin": "Hùhuàn Tōng",
+      "en": "Swap Connect (interest-rate swaps)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "投资者",
+      "pinyin": "tóuzīzhě",
+      "en": "investor",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "en": "to trade; transaction",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "期货",
+      "pinyin": "qīhuò",
+      "en": "futures",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "期权",
+      "pinyin": "qīquán",
+      "en": "options (financial)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "全球",
+      "pinyin": "quánqiú",
+      "en": "global; worldwide",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "科技",
+      "pinyin": "kējì",
+      "en": "science and technology",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "养老",
+      "pinyin": "yǎnglǎo",
+      "en": "elderly care; retirement",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "跨境",
+      "pinyin": "kuàjìng",
+      "en": "cross-border",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "网络",
+      "pinyin": "wǎngluò",
+      "en": "network",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基础设施",
+      "pinyin": "jīchǔ shèshī",
+      "en": "infrastructure",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "上海",
+      "py": "Shànghǎi",
+      "en": "Shanghai"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "五年",
+      "py": "wǔ nián",
+      "en": "five years"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifying particle)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "一份",
+      "py": "yí fèn",
+      "en": "one (document)"
+    },
+    {
+      "w": "说明",
+      "py": "shuōmíng",
+      "en": "to explain"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; during"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "will; to plan to"
+    },
+    {
+      "w": "怎样",
+      "py": "zěnyàng",
+      "en": "how"
+    },
+    {
+      "w": "国际",
+      "py": "guójì",
+      "en": "international"
+    },
+    {
+      "w": "是指",
+      "py": "shì zhǐ",
+      "en": "refers to"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "第十五个",
+      "py": "dì shíwǔ gè",
+      "en": "the fifteenth"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time; time period"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "成为",
+      "py": "chéngwéi",
+      "en": "to become"
+    },
+    {
+      "w": "全世界",
+      "py": "quán shìjiè",
+      "en": "the whole world"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "重要",
+      "py": "zhòngyào",
+      "en": "important"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "浦东",
+      "py": "Pǔdōng",
+      "en": "Pudong (district of Shanghai)"
+    },
+    {
+      "w": "也就是",
+      "py": "yě jiù shì",
+      "en": "that is; namely"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "提供",
+      "py": "tígōng",
+      "en": "to provide"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; so that"
+    },
+    {
+      "w": "外国",
+      "py": "wàiguó",
+      "en": "foreign"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "更多",
+      "py": "gèng duō",
+      "en": "more"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "吸引",
+      "py": "xīyǐn",
+      "en": "to attract"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "谈到",
+      "py": "tándào",
+      "en": "to talk about"
+    },
+    {
+      "w": "绿色",
+      "py": "lǜsè",
+      "en": "green"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "digital"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "规划",
+      "pinyin": "guīhuà",
+      "pos": "noun / verb",
+      "en": "plan (long-term, official); to plan",
+      "note": "A big, long-term plan, often by a government or company. Common: 五年规划 (five-year plan), 发展规划 (development plan), 职业规划 (career plan), 规划未来 (to plan the future).",
+      "examples": [
+        {
+          "zh": "政府发布了新的五年规划。",
+          "py": "Zhèngfǔ fābù le xīn de wǔ nián guīhuà.",
+          "en": "The government released a new five-year plan."
+        },
+        {
+          "zh": "毕业以前，你应该好好规划一下自己的职业。",
+          "py": "Bìyè yǐqián, nǐ yīnggāi hǎohāo guīhuà yíxià zìjǐ de zhíyè.",
+          "en": "Before you graduate, you should plan your career carefully."
+        },
+        {
+          "zh": "我们团队正在做明年的数据平台规划。",
+          "py": "Wǒmen tuánduì zhèngzài zuò míngnián de shùjù píngtái guīhuà.",
+          "en": "Our team is working on next year's plan for the data platform."
+        }
+      ]
+    },
+    {
+      "hanzi": "资产",
+      "pinyin": "zīchǎn",
+      "pos": "noun",
+      "en": "assets; property",
+      "note": "Money, investments and things of value owned by a person, company or bank. Common: 金融资产 (financial assets), 资产管理 (asset management), 总资产 (total assets), 不良资产 (bad assets).",
+      "examples": [
+        {
+          "zh": "这家银行的总资产超过了十万亿元。",
+          "py": "Zhè jiā yínháng de zǒng zīchǎn chāoguò le shí wàn yì yuán.",
+          "en": "This bank's total assets have passed ten trillion yuan."
+        },
+        {
+          "zh": "对我来说，健康是最重要的资产。",
+          "py": "Duì wǒ lái shuō, jiànkāng shì zuì zhòngyào de zīchǎn.",
+          "en": "For me, health is the most important asset."
+        },
+        {
+          "zh": "这张表按资产类型统计了客户的投资。",
+          "py": "Zhè zhāng biǎo àn zīchǎn lèixíng tǒngjì le kèhù de tóuzī.",
+          "en": "This table counts customers' investments by asset type."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-12",
+  "category": "banking",
+  "title_zh": "11月股市和债市一起下跌，14家大理财公司少了约8000亿元",
+  "title_en": "Stocks and bonds both fell in November, and 14 big wealth management companies shrank by about 800 billion yuan",
+  "paragraphs": [
+    {
+      "zh": "据21世纪经济报道统计，到11月底，14家头部理财公司管理的资产一共约27万亿元，比10月底少了大约8000亿元。主要原因是11月股票和债券市场一起下跌。",
+      "en": "According to statistics compiled by the 21st Century Business Herald, by the end of November the assets managed by 14 leading wealth management companies totalled about 27 trillion yuan, roughly 800 billion yuan less than at the end of October. The main reason was that stock and bond markets fell together in November."
+    },
+    {
+      "zh": "理财公司是银行开的子公司，专门帮客户投资，卖理财产品。中信证券估计，11月底整个银行理财市场的规模约为35.3万亿元，比10月底减少了约1万亿元。",
+      "en": "Wealth management companies are subsidiaries set up by banks. They specialise in investing for clients and selling wealth management products. CITIC Securities estimates that at the end of November the whole bank wealth management market was about 35.3 trillion yuan, down about 1 trillion yuan from the end of October."
+    },
+    {
+      "zh": "在这些公司里，招银理财减少了650多亿元，规模降到3万亿元以下，但是仍然排第一。光大理财等几家公司减少了800多亿元。建信理财减少得最少，不到200亿元；兴银理财和农银理财都在300亿元以内。",
+      "en": "Among these companies, CMB Wealth Management shrank by more than 65 billion yuan and fell below 3 trillion yuan, but it is still ranked first. China Everbright Wealth Management and several other companies shrank by more than 80 billion yuan. CCB Wealth Management shrank the least, by less than 20 billion yuan; Industrial Bank Wealth Management and ABC Wealth Management both shrank by no more than 30 billion yuan."
+    },
+    {
+      "zh": "从产品看，11月大约8万只理财产品的平均净值增长率是-0.21%。其中，“固收+”产品表现最差，是-0.22%；权益类产品却上涨了1.14%。",
+      "en": "Looking at products, the average net value growth rate of about 80,000 wealth management products in November was -0.21%. Among them, \"fixed income plus\" products performed worst, at -0.22%; equity products, however, rose 1.14%."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://www.21jingji.com/article/20261211/herald/9610334215d2e91fee9faa33ffadc68c.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "股市",
+      "pinyin": "gǔshì",
+      "en": "stock market",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "债市",
+      "pinyin": "zhàishì",
+      "en": "bond market",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "下跌",
+      "pinyin": "xiàdiē",
+      "en": "to fall; to drop (prices)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "理财",
+      "pinyin": "lǐcái",
+      "en": "wealth management; to manage money",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "en": "about; approximately",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "统计",
+      "pinyin": "tǒngjì",
+      "en": "statistics; to count",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "头部",
+      "pinyin": "tóubù",
+      "en": "leading; top (companies)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "资产",
+      "pinyin": "zīchǎn",
+      "en": "assets",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; shares",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "债券",
+      "pinyin": "zhàiquàn",
+      "en": "bond",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "子公司",
+      "pinyin": "zǐgōngsī",
+      "en": "subsidiary",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "client; customer",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "to invest; investment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "整个",
+      "pinyin": "zhěnggè",
+      "en": "whole; entire",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "规模",
+      "pinyin": "guīmó",
+      "en": "scale; size",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "降",
+      "pinyin": "jiàng",
+      "en": "to fall; to drop",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "以下",
+      "pinyin": "yǐxià",
+      "en": "below; under",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "排",
+      "pinyin": "pái",
+      "en": "to rank",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "以内",
+      "pinyin": "yǐnèi",
+      "en": "within",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "平均",
+      "pinyin": "píngjūn",
+      "en": "average",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "净值",
+      "pinyin": "jìngzhí",
+      "en": "net value; net asset value",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "增长率",
+      "pinyin": "zēngzhǎnglǜ",
+      "en": "growth rate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "固收",
+      "pinyin": "gùshōu",
+      "en": "fixed income",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "表现",
+      "pinyin": "biǎoxiàn",
+      "en": "performance; to perform",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "权益",
+      "pinyin": "quányì",
+      "en": "equity; rights",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "类",
+      "pinyin": "lèi",
+      "en": "type; category",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "上涨",
+      "pinyin": "shàngzhǎng",
+      "en": "to rise (prices)",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "少了",
+      "py": "shǎo le",
+      "en": "became less; decreased by"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "世纪经济报道",
+      "py": "Shìjì Jīngjì Bàodào",
+      "en": "(21st) Century Business Herald (a newspaper)"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "by; to"
+    },
+    {
+      "w": "月底",
+      "py": "yuèdǐ",
+      "en": "end of the month"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(modifying particle)"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "万亿",
+      "py": "wànyì",
+      "en": "trillion"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main"
+    },
+    {
+      "w": "原因",
+      "py": "yuányīn",
+      "en": "reason"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to set up; to open"
+    },
+    {
+      "w": "专门",
+      "py": "zhuānmén",
+      "en": "specially; to specialise in"
+    },
+    {
+      "w": "帮",
+      "py": "bāng",
+      "en": "to help"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "中信证券",
+      "py": "Zhōngxìn Zhèngquàn",
+      "en": "CITIC Securities"
+    },
+    {
+      "w": "估计",
+      "py": "gūjì",
+      "en": "to estimate"
+    },
+    {
+      "w": "为",
+      "py": "wéi",
+      "en": "to be"
+    },
+    {
+      "w": "减少",
+      "py": "jiǎnshǎo",
+      "en": "to decrease"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; among"
+    },
+    {
+      "w": "招银理财",
+      "py": "Zhāoyín Lǐcái",
+      "en": "CMB Wealth Management (of China Merchants Bank)"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more than"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "仍然",
+      "py": "réngrán",
+      "en": "still"
+    },
+    {
+      "w": "第一",
+      "py": "dì yī",
+      "en": "first"
+    },
+    {
+      "w": "光大理财",
+      "py": "Guāngdà Lǐcái",
+      "en": "China Everbright Wealth Management"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and others"
+    },
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "several"
+    },
+    {
+      "w": "建信理财",
+      "py": "Jiànxìn Lǐcái",
+      "en": "CCB Wealth Management (of China Construction Bank)"
+    },
+    {
+      "w": "得",
+      "py": "de",
+      "en": "(complement particle)"
+    },
+    {
+      "w": "最少",
+      "py": "zuì shǎo",
+      "en": "the least"
+    },
+    {
+      "w": "不到",
+      "py": "bú dào",
+      "en": "less than"
+    },
+    {
+      "w": "兴银理财",
+      "py": "Xīngyín Lǐcái",
+      "en": "Industrial Bank Wealth Management"
+    },
+    {
+      "w": "农银理财",
+      "py": "Nóngyín Lǐcái",
+      "en": "ABC Wealth Management (of Agricultural Bank of China)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "both; all"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "看",
+      "py": "kàn",
+      "en": "to look at"
+    },
+    {
+      "w": "只",
+      "py": "zhī",
+      "en": "(measure word for products/funds)"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "最差",
+      "py": "zuì chà",
+      "en": "the worst"
+    },
+    {
+      "w": "却",
+      "py": "què",
+      "en": "however"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "理财",
+      "pinyin": "lǐcái",
+      "pos": "verb / noun",
+      "en": "to manage money; wealth management",
+      "note": "Used for investing and managing personal money, often through banks. Common: 理财产品 (wealth management product), 理财公司 (wealth management company), 银行理财 (bank wealth management), 学会理财 (learn to manage money).",
+      "examples": [
+        {
+          "zh": "很多人把钱从存款转到了银行理财产品。",
+          "py": "Hěn duō rén bǎ qián cóng cúnkuǎn zhuǎndào le yínháng lǐcái chǎnpǐn.",
+          "en": "Many people moved their money from deposits into bank wealth management products."
+        },
+        {
+          "zh": "年轻人应该早一点学会理财。",
+          "py": "Niánqīngrén yīnggāi zǎo yìdiǎn xuéhuì lǐcái.",
+          "en": "Young people should learn to manage their money a bit earlier."
+        },
+        {
+          "zh": "我们发现，买理财产品的用户大多是三十岁以上的人。",
+          "py": "Wǒmen fāxiàn, mǎi lǐcái chǎnpǐn de yònghù dàduō shì sānshí suì yǐshàng de rén.",
+          "en": "We found that most users who buy wealth management products are over thirty."
+        }
+      ]
+    },
+    {
+      "hanzi": "净值",
+      "pinyin": "jìngzhí",
+      "pos": "noun",
+      "en": "net value; net asset value (NAV)",
+      "note": "The value of a fund or wealth product per unit after costs. Common: 单位净值 (unit NAV), 净值下跌 (NAV falls), 净值型产品 (NAV-based product), 资产净值 (net asset value).",
+      "examples": [
+        {
+          "zh": "上个月，这只基金的净值下跌了百分之二。",
+          "py": "Shàng gè yuè, zhè zhī jījīn de jìngzhí xiàdiē le bǎi fēn zhī èr.",
+          "en": "Last month, this fund's net value fell by two percent."
+        },
+        {
+          "zh": "买理财以前，可以先看看它过去一年的净值变化。",
+          "py": "Mǎi lǐcái yǐqián, kěyǐ xiān kànkan tā guòqù yì nián de jìngzhí biànhuà.",
+          "en": "Before buying a wealth product, you can first look at how its net value changed over the past year."
+        },
+        {
+          "zh": "这个报表每天自动更新所有产品的净值。",
+          "py": "Zhège bàobiǎo měi tiān zìdòng gēngxīn suǒyǒu chǎnpǐn de jìngzhí.",
+          "en": "This report automatically updates the net value of every product each day."
+        }
+      ]
+    }
+  ]
+}
