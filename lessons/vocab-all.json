@@ -909,7 +909,8 @@
     "2026-11-25-fintech",
     "2026-11-28-fintech",
     "2026-12-01-fintech",
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "于": {
@@ -1132,7 +1133,7 @@
   },
   "人民币": {
    "py": "rénmínbì",
-   "en": "Renminbi; Chinese yuan",
+   "en": "renminbi (RMB)",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-10-fintech",
@@ -1145,7 +1146,8 @@
     "2026-12-11-finance",
     "2026-12-12-finance",
     "2026-12-13-banking",
-    "2026-12-13-fintech"
+    "2026-12-13-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "人脸": {
@@ -2607,7 +2609,8 @@
    "en": "deputy chief executive; vice president",
    "hsk": "HSK 7–9",
    "seen": [
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "副职": {
@@ -3543,7 +3546,8 @@
     "2026-12-04-fintech",
     "2026-12-05-fintech",
     "2026-12-06-fintech",
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "商标权": {
@@ -5412,8 +5416,8 @@
    ]
   },
   "扫码": {
-   "py": "sǎomǎ",
-   "en": "to scan a code",
+   "py": "sǎo mǎ",
+   "en": "to scan a (QR) code",
    "hsk": "超纲",
    "seen": [
     "2026-11-11-fintech",
@@ -5425,7 +5429,8 @@
     "2026-12-01-fintech",
     "2026-12-06-fintech",
     "2026-12-11-fintech",
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "批": {
@@ -5986,7 +5991,7 @@
   },
   "支付": {
    "py": "zhīfù",
-   "en": "payment; to pay",
+   "en": "to pay; payment",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-10-fintech",
@@ -6010,7 +6015,8 @@
     "2026-12-11-fintech",
     "2026-12-12-finance",
     "2026-12-12-fintech",
-    "2026-12-13-fintech"
+    "2026-12-13-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "支付宝": {
@@ -6206,6 +6212,14 @@
     "2026-11-12-finance",
     "2026-12-01-finance",
     "2026-12-11-finance"
+   ]
+  },
+  "效率": {
+   "py": "xiàolǜ",
+   "en": "efficiency",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-13-hongkong"
    ]
   },
   "救市": {
@@ -6847,7 +6861,8 @@
     "2026-12-12-business",
     "2026-12-12-fintech",
     "2026-12-13-finance",
-    "2026-12-13-fintech"
+    "2026-12-13-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "权益": {
@@ -7124,7 +7139,8 @@
     "2026-11-08-finance",
     "2026-12-11-banking",
     "2026-12-11-finance",
-    "2026-12-13-fintech"
+    "2026-12-13-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "江阴银行": {
@@ -7502,7 +7518,8 @@
     "2026-12-01-fintech",
     "2026-12-07-business",
     "2026-12-11-banking",
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "港币": {
@@ -7882,7 +7899,8 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-11-fintech",
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "电路板": {
@@ -9968,7 +9986,8 @@
     "2026-12-10-banking",
     "2026-12-10-fintech",
     "2026-12-12-fintech",
-    "2026-12-13-finance"
+    "2026-12-13-finance",
+    "2026-12-13-hongkong"
    ]
   },
   "货币": {
@@ -10279,7 +10298,8 @@
     "2026-11-29-fintech",
     "2026-12-04-fintech",
     "2026-12-12-finance",
-    "2026-12-13-fintech"
+    "2026-12-13-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "跨境支付通": {
@@ -10332,12 +10352,13 @@
    ]
   },
   "转数快": {
-   "py": "Zhuǎnshùkuài",
-   "en": "FPS (Faster Payment System, Hong Kong)",
+   "py": "zhuǎnshùkuài",
+   "en": "FPS (Faster Payment System), Hong Kong's instant payment system",
    "hsk": "超纲",
    "seen": [
     "2026-12-01-fintech",
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "转移支付": {
@@ -10865,11 +10886,12 @@
   },
   "金管局": {
    "py": "Jīnguǎnjú",
-   "en": "HKMA (short for Hong Kong Monetary Authority)",
+   "en": "HKMA, short for 金融管理局",
    "hsk": "超纲",
    "seen": [
     "2026-12-11-banking",
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "金融": {
@@ -10934,6 +10956,14 @@
     "2026-11-27-finance"
    ]
   },
+  "金融管理局": {
+   "py": "jīnróng guǎnlǐjú",
+   "en": "Monetary Authority",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-13-hongkong"
+   ]
+  },
   "金融级": {
    "py": "jīnróng jí",
    "en": "financial-grade (safe enough for payments)",
@@ -10991,7 +11021,7 @@
   },
   "银联": {
    "py": "Yínlián",
-   "en": "UnionPay (China's bank card network)",
+   "en": "UnionPay",
    "hsk": "超纲",
    "seen": [
     "2026-11-09-fintech",
@@ -11000,7 +11030,8 @@
     "2026-11-18-fintech",
     "2026-11-24-fintech",
     "2026-12-01-fintech",
-    "2026-12-12-fintech"
+    "2026-12-12-fintech",
+    "2026-12-13-hongkong"
    ]
   },
   "银联商务": {

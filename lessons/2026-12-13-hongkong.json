@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-13",
+  "category": "hongkong",
+  "title_zh": "从12月14日起，香港人用转数快就能在40多个地区扫银联码付款",
+  "title_en": "From December 14, people in Hong Kong can use FPS to scan UnionPay codes and pay in over 40 places",
+  "paragraphs": [
+    {
+      "zh": "据香港电台报道，香港金融管理局（金管局）和银联国际将在12月14日星期一推出一项新服务。以后，香港用户可以用转数快扫银联的二维码，付款给内地、澳门、韩国、日本等40多个地区的商户，商户数量超过1亿家。",
+      "en": "According to RTHK, the Hong Kong Monetary Authority (HKMA) and UnionPay International will launch a new service on Monday, December 14. Hong Kong users will then be able to scan UnionPay QR codes with FPS to pay merchants in more than 40 places, including mainland China, Macau, South Korea and Japan. That is more than 100 million merchants."
+    },
+    {
+      "zh": "用户不需要银联卡。他们打开参加服务的银行或者电子钱包的手机应用，扫一下商户的二维码，钱就会马上从银行账户里付出去。付款以前，屏幕上会显示汇率和要付多少港元。",
+      "en": "Users don't need a UnionPay card. They open the mobile app of a participating bank or e-wallet and scan the merchant's QR code, and the money is paid straight away from their bank account. Before they pay, the screen shows the exchange rate and how many Hong Kong dollars they will pay."
+    },
+    {
+      "zh": "开始的时候有9家机构参加，包括中银香港、交银香港和建行亚洲。给内地商户付款时，有人民币账户的用户可以直接用人民币付，不用换钱。不过，大众银行香港和上海浦东发展银行暂时不支持用人民币付给内地商户。",
+      "en": "At the start, 9 institutions are taking part, including BOC Hong Kong, Bank of Communications (Hong Kong) and CCB (Asia). When paying mainland merchants, users with a renminbi account can pay in renminbi directly, without exchanging money. However, Public Bank (Hong Kong) and Shanghai Pudong Development Bank do not yet support renminbi payments to mainland merchants."
+    },
+    {
+      "zh": "金管局副总裁李达志说，这个服务给市民更多跨境付款的选择，也能提高付款的效率。他希望以后有更多机构加入。2023年，转数快已经和泰国的PromptPay连在了一起。",
+      "en": "HKMA Deputy Chief Executive Lee Tat-chi said the service gives the public more choices for cross-border payments and makes payments more efficient. He hopes more institutions will join later. In 2023, FPS was already linked with Thailand's PromptPay."
+    }
+  ],
+  "source": {
+    "name": "香港电台",
+    "name_en": "RTHK",
+    "url": "https://news.rthk.hk/rthk/ch/component/k2/1881145-20261211.htm"
+  },
+  "vocab": [
+    {
+      "hanzi": "转数快",
+      "pinyin": "zhuǎnshùkuài",
+      "en": "FPS (Faster Payment System), Hong Kong's instant payment system",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "银联",
+      "pinyin": "Yínlián",
+      "en": "UnionPay",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "扫码",
+      "pinyin": "sǎo mǎ",
+      "en": "to scan a (QR) code",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "金融管理局",
+      "pinyin": "jīnróng guǎnlǐjú",
+      "en": "Monetary Authority",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "金管局",
+      "pinyin": "Jīnguǎnjú",
+      "en": "HKMA, short for 金融管理局",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "二维码",
+      "pinyin": "èrwéimǎ",
+      "en": "QR code",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "to pay; payment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商户",
+      "pinyin": "shānghù",
+      "en": "merchant",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "电子钱包",
+      "pinyin": "diànzǐ qiánbāo",
+      "en": "e-wallet",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "en": "account",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "汇率",
+      "pinyin": "huìlǜ",
+      "en": "exchange rate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "港元",
+      "pinyin": "Gǎngyuán",
+      "en": "Hong Kong dollar",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "institution",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi (RMB)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "副总裁",
+      "pinyin": "fù zǒngcái",
+      "en": "deputy chief executive; vice president",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "跨境",
+      "pinyin": "kuàjìng",
+      "en": "cross-border",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "效率",
+      "pinyin": "xiàolǜ",
+      "en": "efficiency",
+      "hsk": "HSK 5"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "跨境",
+      "pinyin": "kuàjìng",
+      "pos": "adjective",
+      "en": "cross-border",
+      "note": "Used before a noun: 跨境支付 (cross-border payment), 跨境电商 (cross-border e-commerce), 跨境理财通 (Wealth Management Connect).",
+      "examples": [
+        {
+          "zh": "越来越多的人用手机做跨境支付。",
+          "py": "Yuè lái yuè duō de rén yòng shǒujī zuò kuàjìng zhīfù.",
+          "en": "More and more people make cross-border payments with their phones."
+        },
+        {
+          "zh": "这家银行今年的跨境业务增长很快。",
+          "py": "Zhè jiā yínháng jīnnián de kuàjìng yèwù zēngzhǎng hěn kuài.",
+          "en": "This bank's cross-border business grew quickly this year."
+        }
+      ]
+    },
+    {
+      "hanzi": "商户",
+      "pinyin": "shānghù",
+      "pos": "noun",
+      "en": "merchant; shop (as a payment receiver)",
+      "note": "Common in payments: 商户二维码 (merchant QR code), 小商户 (small merchants). A 商户 receives the money; the 用户 pays.",
+      "examples": [
+        {
+          "zh": "很多小商户只收手机付款。",
+          "py": "Hěn duō xiǎo shānghù zhǐ shōu shǒujī fùkuǎn.",
+          "en": "Many small merchants only accept mobile payments."
+        },
+        {
+          "zh": "请扫一下商户的二维码再付款。",
+          "py": "Qǐng sǎo yíxià shānghù de èrwéimǎ zài fùkuǎn.",
+          "en": "Please scan the merchant's QR code and then pay."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "14日",
+      "py": "shísì rì",
+      "en": "the 14th (day)"
+    },
+    {
+      "w": "起",
+      "py": "qǐ",
+      "en": "(从…起 / …起) starting from"
+    },
+    {
+      "w": "香港人",
+      "py": "Xiānggǎng rén",
+      "en": "Hong Kong people"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then; just"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "地区",
+      "py": "dìqū",
+      "en": "region; place"
+    },
+    {
+      "w": "扫",
+      "py": "sǎo",
+      "en": "to scan; to sweep"
+    },
+    {
+      "w": "码",
+      "py": "mǎ",
+      "en": "code (here, a QR code)"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "据",
+      "py": "jù",
+      "en": "according to"
+    },
+    {
+      "w": "香港电台",
+      "py": "Xiānggǎng Diàntái",
+      "en": "RTHK (Radio Television Hong Kong)"
+    },
+    {
+      "w": "报道",
+      "py": "bàodào",
+      "en": "to report; news report"
+    },
+    {
+      "w": "香港",
+      "py": "Xiānggǎng",
+      "en": "Hong Kong"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "银联国际",
+      "py": "Yínlián Guójì",
+      "en": "UnionPay International"
+    },
+    {
+      "w": "将",
+      "py": "jiāng",
+      "en": "will"
+    },
+    {
+      "w": "星期一",
+      "py": "xīngqīyī",
+      "en": "Monday"
+    },
+    {
+      "w": "推出",
+      "py": "tuīchū",
+      "en": "to launch; to roll out"
+    },
+    {
+      "w": "一项",
+      "py": "yí xiàng",
+      "en": "one (item / service)"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "服务",
+      "py": "fúwù",
+      "en": "service; to serve"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later; in the future"
+    },
+    {
+      "w": "用户",
+      "py": "yònghù",
+      "en": "user"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/structural particle)"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to give; for"
+    },
+    {
+      "w": "内地",
+      "py": "nèidì",
+      "en": "mainland China"
+    },
+    {
+      "w": "澳门",
+      "py": "Àomén",
+      "en": "Macao"
+    },
+    {
+      "w": "韩国",
+      "py": "Hánguó",
+      "en": "South Korea"
+    },
+    {
+      "w": "日本",
+      "py": "Rìběn",
+      "en": "Japan"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; etc."
+    },
+    {
+      "w": "数量",
+      "py": "shùliàng",
+      "en": "number; amount"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to exceed; to go above"
+    },
+    {
+      "w": "亿",
+      "py": "yì",
+      "en": "hundred million"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "不需要",
+      "py": "bù xūyào",
+      "en": "don't need"
+    },
+    {
+      "w": "卡",
+      "py": "kǎ",
+      "en": "card"
+    },
+    {
+      "w": "他们",
+      "py": "tāmen",
+      "en": "they"
+    },
+    {
+      "w": "打开",
+      "py": "dǎkāi",
+      "en": "to open"
+    },
+    {
+      "w": "参加",
+      "py": "cānjiā",
+      "en": "to take part in"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "应用",
+      "py": "yìngyòng",
+      "en": "app; application"
+    },
+    {
+      "w": "一下",
+      "py": "yíxià",
+      "en": "(after a verb) briefly, once"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "马上",
+      "py": "mǎshàng",
+      "en": "right away"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "付出去",
+      "py": "fù chūqù",
+      "en": "to pay out"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "屏幕",
+      "py": "píngmù",
+      "en": "screen"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "on; above"
+    },
+    {
+      "w": "显示",
+      "py": "xiǎnshì",
+      "en": "to show; to display"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to need to; will"
+    },
+    {
+      "w": "付",
+      "py": "fù",
+      "en": "pay"
+    },
+    {
+      "w": "多少",
+      "py": "duōshao",
+      "en": "how much; how many"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; moment"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "包括",
+      "py": "bāokuò",
+      "en": "including"
+    },
+    {
+      "w": "中银香港",
+      "py": "Zhōngyín Xiānggǎng",
+      "en": "BOC Hong Kong (Bank of China (Hong Kong))"
+    },
+    {
+      "w": "交银香港",
+      "py": "Jiāoyín Xiānggǎng",
+      "en": "Bank of Communications (Hong Kong)"
+    },
+    {
+      "w": "建行亚洲",
+      "py": "Jiànháng Yàzhōu",
+      "en": "China Construction Bank (Asia)"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when"
+    },
+    {
+      "w": "直接",
+      "py": "zhíjiē",
+      "en": "directly"
+    },
+    {
+      "w": "不用",
+      "py": "búyòng",
+      "en": "don't need to"
+    },
+    {
+      "w": "换钱",
+      "py": "huàn qián",
+      "en": "to exchange money"
+    },
+    {
+      "w": "不过",
+      "py": "búguò",
+      "en": "however"
+    },
+    {
+      "w": "大众银行香港",
+      "py": "Dàzhòng Yínháng Xiānggǎng",
+      "en": "Public Bank (Hong Kong)"
+    },
+    {
+      "w": "上海浦东发展银行",
+      "py": "Shànghǎi Pǔdōng Fāzhǎn Yínháng",
+      "en": "Shanghai Pudong Development Bank"
+    },
+    {
+      "w": "暂时",
+      "py": "zànshí",
+      "en": "temporarily; for now"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "支持",
+      "py": "zhīchí",
+      "en": "to support"
+    },
+    {
+      "w": "李达志",
+      "py": "Lǐ Dázhì",
+      "en": "Darryl Chan (HKMA deputy chief executive)"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "市民",
+      "py": "shìmín",
+      "en": "citizens; the public"
+    },
+    {
+      "w": "更多",
+      "py": "gèng duō",
+      "en": "more"
+    },
+    {
+      "w": "选择",
+      "py": "xuǎnzé",
+      "en": "to choose"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise"
+    },
+    {
+      "w": "他",
+      "py": "tā",
+      "en": "he"
+    },
+    {
+      "w": "希望",
+      "py": "xīwàng",
+      "en": "to hope"
+    },
+    {
+      "w": "加入",
+      "py": "jiārù",
+      "en": "to join"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "泰国",
+      "py": "Tàiguó",
+      "en": "Thailand"
+    },
+    {
+      "w": "连",
+      "py": "lián",
+      "en": "to link; to connect"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    }
+  ]
+}
