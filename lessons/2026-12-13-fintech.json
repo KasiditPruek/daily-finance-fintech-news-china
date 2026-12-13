@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-13",
+  "category": "fintech",
+  "title_zh": "内地和澳门的“跨境支付通”12月14日开通",
+  "title_en": "The Mainland–Macau \"Cross-boundary Payment Link\" opens on December 14",
+  "paragraphs": [
+    {
+      "zh": "12月11日，中国人民银行和澳门金融管理局宣布，内地和澳门之间的“跨境支付通”将在12月14日上线。以后，两地居民可以实时给对方转账。",
+      "en": "On December 11, the People's Bank of China and the Monetary Authority of Macao announced that the \"Cross-boundary Payment Link\" between the Mainland and Macau will go live on December 14. From then on, residents of the two places can send money to each other in real time."
+    },
+    {
+      "zh": "这个服务连接了澳门的快速支付系统和内地网上支付跨行清算系统。第一批有10家内地机构参加，比如工商银行、中国银行和招商银行；澳门方面也有约12家机构，比如中国银行澳门分行和中国工商银行（澳门）。以后还会有更多机构加入。",
+      "en": "The service links Macau's Fast Payment System with the Mainland's online interbank payment clearing system. The first batch has 10 Mainland institutions taking part, such as ICBC, Bank of China and China Merchants Bank; on the Macau side there are also about 12 institutions, such as Bank of China Macau Branch and ICBC (Macau). More institutions will join later."
+    },
+    {
+      "zh": "刚开始，用户可以用人民币或澳门元汇款，以后还计划加上港币。人们可以用它交学费、付医疗费，或者给家人寄生活费。用澳门元转账时，系统会比较几个汇率报价，自动推荐最便宜的一个。",
+      "en": "At the start, users can send money in renminbi or Macau patacas, and there are plans to add Hong Kong dollars later. People can use it to pay tuition, pay medical bills, or send living costs to family. When transferring in patacas, the system compares several exchange-rate quotes and automatically recommends the cheapest one."
+    },
+    {
+      "zh": "内地和香港之间的“跨境支付通”在2025年6月22日已经上线。澳门的快速支付系统是2021年开始使用的。",
+      "en": "The Mainland–Hong Kong \"Cross-boundary Payment Link\" already went live on June 22, 2025. Macau's Fast Payment System started being used in 2021."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/11191958.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "内地",
+      "pinyin": "nèidì",
+      "en": "mainland (China)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "澳门",
+      "pinyin": "Àomén",
+      "en": "Macau",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "跨境",
+      "pinyin": "kuàjìng",
+      "en": "cross-border",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "开通",
+      "pinyin": "kāitōng",
+      "en": "to open (a service); to launch",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "澳门金融管理局",
+      "pinyin": "Àomén Jīnróng Guǎnlǐjú",
+      "en": "Monetary Authority of Macao",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "宣布",
+      "pinyin": "xuānbù",
+      "en": "to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "之间",
+      "pinyin": "zhījiān",
+      "en": "between",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "将",
+      "pinyin": "jiāng",
+      "en": "will; shall",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "上线",
+      "pinyin": "shàngxiàn",
+      "en": "to go live; to go online",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "居民",
+      "pinyin": "jūmín",
+      "en": "resident",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "实时",
+      "pinyin": "shíshí",
+      "en": "real-time",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "对方",
+      "pinyin": "duìfāng",
+      "en": "the other party; each other",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "en": "to transfer money",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "service",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "连接",
+      "pinyin": "liánjiē",
+      "en": "to connect; to link",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "快速",
+      "pinyin": "kuàisù",
+      "en": "fast; quick",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "网上",
+      "pinyin": "wǎngshàng",
+      "en": "online",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "跨行",
+      "pinyin": "kuàháng",
+      "en": "interbank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "清算",
+      "pinyin": "qīngsuàn",
+      "en": "clearing (of payments); to settle accounts",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "批",
+      "pinyin": "pī",
+      "en": "batch; group",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "institution",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "工商银行",
+      "pinyin": "Gōngshāng Yínháng",
+      "en": "ICBC (Industrial and Commercial Bank of China)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "招商银行",
+      "pinyin": "Zhāoshāng Yínháng",
+      "en": "China Merchants Bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分行",
+      "pinyin": "fēnháng",
+      "en": "(bank) branch",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "加入",
+      "pinyin": "jiārù",
+      "en": "to join",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "Renminbi; Chinese yuan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "澳门元",
+      "pinyin": "Àoményuán",
+      "en": "Macau pataca",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "汇款",
+      "pinyin": "huìkuǎn",
+      "en": "to send money; remittance",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "港币",
+      "pinyin": "Gǎngbì",
+      "en": "Hong Kong dollar",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "学费",
+      "pinyin": "xuéfèi",
+      "en": "tuition fee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "医疗费",
+      "pinyin": "yīliáofèi",
+      "en": "medical expenses",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "生活费",
+      "pinyin": "shēnghuófèi",
+      "en": "living expenses",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "汇率",
+      "pinyin": "huìlǜ",
+      "en": "exchange rate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "报价",
+      "pinyin": "bàojià",
+      "en": "price quote; quotation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "自动",
+      "pinyin": "zìdòng",
+      "en": "automatically",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "推荐",
+      "pinyin": "tuījiàn",
+      "en": "to recommend",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "香港",
+      "pinyin": "Xiānggǎng",
+      "en": "Hong Kong",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / descriptive particle)"
+    },
+    {
+      "w": "通",
+      "py": "tōng",
+      "en": "link; to connect"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "on; at"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "from now on; later"
+    },
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "地",
+      "py": "dì",
+      "en": "place"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to; for"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action)"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there are"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for banks/companies)"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "中国银行",
+      "py": "Zhōngguó Yínháng",
+      "en": "Bank of China"
+    },
+    {
+      "w": "方面",
+      "py": "fāngmiàn",
+      "en": "side; aspect"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "约",
+      "py": "yuē",
+      "en": "about"
+    },
+    {
+      "w": "中国工商银行",
+      "py": "Zhōngguó Gōngshāng Yínháng",
+      "en": "ICBC (Industrial and Commercial Bank of China)"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "更多",
+      "py": "gèng duō",
+      "en": "more"
+    },
+    {
+      "w": "刚开始",
+      "py": "gāng kāishǐ",
+      "en": "at the beginning"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "或",
+      "py": "huò",
+      "en": "or"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "to plan"
+    },
+    {
+      "w": "加上",
+      "py": "jiāshang",
+      "en": "to add"
+    },
+    {
+      "w": "人们",
+      "py": "rénmen",
+      "en": "people"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to pay (fees)"
+    },
+    {
+      "w": "付",
+      "py": "fù",
+      "en": "to pay"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "家人",
+      "py": "jiārén",
+      "en": "family members"
+    },
+    {
+      "w": "寄",
+      "py": "jì",
+      "en": "to send"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when"
+    },
+    {
+      "w": "参加",
+      "py": "cānjiā",
+      "en": "to take part in"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "to compare"
+    },
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "several"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "最",
+      "py": "zuì",
+      "en": "most"
+    },
+    {
+      "w": "便宜",
+      "py": "piányi",
+      "en": "cheap"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "(used in 是…的 to stress time)"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "跨境",
+      "pinyin": "kuàjìng",
+      "pos": "adjective",
+      "en": "cross-border",
+      "note": "Used before nouns: 跨境支付 (cross-border payment), 跨境电商 (cross-border e-commerce), 跨境汇款 (cross-border remittance), 跨境理财通 (Wealth Management Connect).",
+      "examples": [
+        {
+          "zh": "这家支付公司正在东南亚发展跨境支付业务。",
+          "py": "Zhè jiā zhīfù gōngsī zhèngzài Dōngnányà fāzhǎn kuàjìng zhīfù yèwù.",
+          "en": "This payment company is developing cross-border payment business in Southeast Asia."
+        },
+        {
+          "zh": "我常常在跨境电商网站上买日本的零食。",
+          "py": "Wǒ chángcháng zài kuàjìng diànshāng wǎngzhàn shàng mǎi Rìběn de língshí.",
+          "en": "I often buy Japanese snacks on cross-border e-commerce sites."
+        },
+        {
+          "zh": "我们每周看一次跨境交易的数量和金额。",
+          "py": "Wǒmen měi zhōu kàn yí cì kuàjìng jiāoyì de shùliàng hé jīn'é.",
+          "en": "We check the number and value of cross-border transactions once a week."
+        }
+      ]
+    },
+    {
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "pos": "verb / noun",
+      "en": "to transfer money (between accounts); a transfer",
+      "note": "Common: 给某人转账 (transfer money to someone), 手机转账 (mobile transfer), 转账记录 (transfer record), 实时转账 (real-time transfer).",
+      "examples": [
+        {
+          "zh": "用户可以用手机号码给香港的朋友实时转账。",
+          "py": "Yònghù kěyǐ yòng shǒujī hàomǎ gěi Xiānggǎng de péngyou shíshí zhuǎnzhàng.",
+          "en": "Users can transfer money in real time to friends in Hong Kong using a phone number."
+        },
+        {
+          "zh": "吃完饭，我用微信给他转账了五十块。",
+          "py": "Chīwán fàn, wǒ yòng Wēixìn gěi tā zhuǎnzhàng le wǔshí kuài.",
+          "en": "After dinner, I transferred him 50 yuan on WeChat."
+        },
+        {
+          "zh": "这个月App里的转账笔数比上个月多了百分之八。",
+          "py": "Zhège yuè App lǐ de zhuǎnzhàng bǐshù bǐ shàng ge yuè duō le bǎi fēn zhī bā.",
+          "en": "The number of transfers in the app this month was 8% higher than last month."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-13",
+  "category": "business",
+  "title_zh": "徐直军说，华为2026年营收预计超过1万亿元",
+  "title_en": "Xu Zhijun says Huawei's 2026 revenue is expected to exceed 1 trillion yuan",
+  "paragraphs": [
+    {
+      "zh": "华为轮值董事长徐直军最近在2026年全球核心供应伙伴大会上讲话，华为内部的“心声社区”发表了他的讲话。澎湃新闻12月12日报道了这件事。",
+      "en": "Huawei's rotating chairman Xu Zhijun recently gave a speech at the 2026 Global Core Supply Partners Conference, and Huawei's internal \"Xinsheng Community\" platform published his speech. The Paper reported on it on December 12."
+    },
+    {
+      "zh": "徐直军表示，华为今年的营收预计会超过1万亿元，是华为历史上最高的，也比原来想的好。华为的昇腾AI芯片今年发货量已经超过100万，比年初预测的多。他说，现在最大的问题是供应不够。",
+      "en": "Xu Zhijun said Huawei's revenue this year is expected to exceed 1 trillion yuan, the highest in Huawei's history and better than originally thought. This year, shipments of Huawei's Ascend AI chips have already passed 1 million, more than forecast at the start of the year. He said the biggest problem now is that supply is not enough."
+    },
+    {
+      "zh": "使用鸿蒙系统的设备已经超过1亿台。不过他也提到，因为内存价格上涨，全球消费需求也不强，2027年和2028年华为的终端业务会遇到暂时的困难。",
+      "en": "Devices using HarmonyOS have already passed 100 million. However, he also mentioned that because memory prices are rising and global consumer demand is weak, Huawei's device business will face temporary difficulties in 2027 and 2028."
+    },
+    {
+      "zh": "徐直军说，华为面对三个挑战：关键材料和设备的供应、技术竞争力，还有产品质量。他希望供应商把质量放在第一位，并且对腐败“零容忍”。",
+      "en": "Xu Zhijun said Huawei faces three challenges: the supply of key materials and equipment, technological competitiveness, and product quality. He hopes suppliers will put quality first and have \"zero tolerance\" for corruption."
+    }
+  ],
+  "source": {
+    "name": "澎湃新闻",
+    "name_en": "The Paper",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34677888"
+  },
+  "vocab": [
+    {
+      "hanzi": "徐直军",
+      "pinyin": "Xú Zhíjūn",
+      "en": "Xu Zhijun (Huawei rotating chairman)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "华为",
+      "pinyin": "Huáwéi",
+      "en": "Huawei",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "营收",
+      "pinyin": "yíngshōu",
+      "en": "revenue; operating income",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "预计",
+      "pinyin": "yùjì",
+      "en": "to be expected; to estimate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "轮值",
+      "pinyin": "lúnzhí",
+      "en": "rotating (taking turns in a post)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "董事长",
+      "pinyin": "dǒngshìzhǎng",
+      "en": "chairman (of a company board)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "全球",
+      "pinyin": "quánqiú",
+      "en": "global",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "核心",
+      "pinyin": "héxīn",
+      "en": "core",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "供应",
+      "pinyin": "gōngyìng",
+      "en": "supply; to supply",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "伙伴",
+      "pinyin": "huǒbàn",
+      "en": "partner",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "大会",
+      "pinyin": "dàhuì",
+      "en": "conference; congress",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "讲话",
+      "pinyin": "jiǎnghuà",
+      "en": "speech; to give a speech",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "内部",
+      "pinyin": "nèibù",
+      "en": "internal",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "心声社区",
+      "pinyin": "Xīnshēng Shèqū",
+      "en": "Xinsheng Community (Huawei's internal forum)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发表",
+      "pinyin": "fābiǎo",
+      "en": "to publish; to issue",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "澎湃新闻",
+      "pinyin": "Péngpài Xīnwén",
+      "en": "The Paper (news outlet)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "昇腾",
+      "pinyin": "Shēngténg",
+      "en": "Ascend (Huawei's AI chip brand)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "芯片",
+      "pinyin": "xīnpiàn",
+      "en": "chip (microchip)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "发货量",
+      "pinyin": "fāhuòliàng",
+      "en": "shipment volume",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "年初",
+      "pinyin": "niánchū",
+      "en": "start of the year",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "预测",
+      "pinyin": "yùcè",
+      "en": "to forecast; to predict",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "鸿蒙",
+      "pinyin": "Hóngméng",
+      "en": "HarmonyOS (Huawei's operating system)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "设备",
+      "pinyin": "shèbèi",
+      "en": "device; equipment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "提到",
+      "pinyin": "tídào",
+      "en": "to mention",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "内存",
+      "pinyin": "nèicún",
+      "en": "memory (computer RAM)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上涨",
+      "pinyin": "shàngzhǎng",
+      "en": "to rise (in price)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "消费",
+      "pinyin": "xiāofèi",
+      "en": "consumption; consumer",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "需求",
+      "pinyin": "xūqiú",
+      "en": "demand",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "终端",
+      "pinyin": "zhōngduān",
+      "en": "terminal; (consumer) devices",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "面对",
+      "pinyin": "miànduì",
+      "en": "to face",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "挑战",
+      "pinyin": "tiǎozhàn",
+      "en": "challenge",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "竞争力",
+      "pinyin": "jìngzhēnglì",
+      "en": "competitiveness",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "供应商",
+      "pinyin": "gōngyìngshāng",
+      "en": "supplier",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "腐败",
+      "pinyin": "fǔbài",
+      "en": "corruption; corrupt",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "零容忍",
+      "pinyin": "líng róngrěn",
+      "en": "zero tolerance",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "历史",
+      "py": "lìshǐ",
+      "en": "history"
+    },
+    {
+      "w": "遇到",
+      "py": "yùdào",
+      "en": "to run into; to face"
+    },
+    {
+      "w": "希望",
+      "py": "xīwàng",
+      "en": "to hope"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to exceed"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (unit of money)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "on; at"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / descriptive particle)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action)"
+    },
+    {
+      "w": "他",
+      "py": "tā",
+      "en": "he; him"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "件",
+      "py": "jiàn",
+      "en": "(measure word for matters)"
+    },
+    {
+      "w": "事",
+      "py": "shì",
+      "en": "matter; thing"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "最高",
+      "py": "zuì gāo",
+      "en": "highest"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than"
+    },
+    {
+      "w": "原来",
+      "py": "yuánlái",
+      "en": "originally"
+    },
+    {
+      "w": "想",
+      "py": "xiǎng",
+      "en": "to think"
+    },
+    {
+      "w": "好",
+      "py": "hǎo",
+      "en": "good"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "最大",
+      "py": "zuì dà",
+      "en": "biggest"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "不够",
+      "py": "bú gòu",
+      "en": "not enough"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    },
+    {
+      "w": "台",
+      "py": "tái",
+      "en": "(measure word for machines/devices)"
+    },
+    {
+      "w": "不过",
+      "py": "búguò",
+      "en": "however"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "不强",
+      "py": "bù qiáng",
+      "en": "not strong; weak"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "暂时",
+      "py": "zànshí",
+      "en": "temporary"
+    },
+    {
+      "w": "困难",
+      "py": "kùnnan",
+      "en": "difficulty"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "关键",
+      "py": "guānjiàn",
+      "en": "key"
+    },
+    {
+      "w": "材料",
+      "py": "cáiliào",
+      "en": "material"
+    },
+    {
+      "w": "技术",
+      "py": "jìshù",
+      "en": "technology"
+    },
+    {
+      "w": "还有",
+      "py": "hái yǒu",
+      "en": "and also"
+    },
+    {
+      "w": "质量",
+      "py": "zhìliàng",
+      "en": "quality"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(marks the object)"
+    },
+    {
+      "w": "放在",
+      "py": "fàng zài",
+      "en": "to put at"
+    },
+    {
+      "w": "第一位",
+      "py": "dì-yī wèi",
+      "en": "first place"
+    },
+    {
+      "w": "并且",
+      "py": "bìngqiě",
+      "en": "and; also"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "towards"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "营收",
+      "pinyin": "yíngshōu",
+      "pos": "noun",
+      "en": "revenue; operating income (short for 营业收入)",
+      "note": "Common: 营收增长 (revenue growth), 营收超过…亿元 (revenue exceeds … hundred million yuan), 营收和净利润 (revenue and net profit).",
+      "examples": [
+        {
+          "zh": "这家电动车公司第三季度营收比去年增长了30%。",
+          "py": "Zhè jiā diàndòngchē gōngsī dì-sān jìdù yíngshōu bǐ qùnián zēngzhǎng le bǎi fēn zhī sānshí.",
+          "en": "This EV company's third-quarter revenue grew 30% from last year."
+        },
+        {
+          "zh": "我朋友的咖啡店开了一年，营收越来越好。",
+          "py": "Wǒ péngyou de kāfēidiàn kāi le yì nián, yíngshōu yuèláiyuè hǎo.",
+          "en": "My friend's coffee shop has been open for a year, and its revenue keeps getting better."
+        },
+        {
+          "zh": "老板让我做一个按地区分的营收报表。",
+          "py": "Lǎobǎn ràng wǒ zuò yí ge àn dìqū fēn de yíngshōu bàobiǎo.",
+          "en": "My boss asked me to make a revenue report broken down by region."
+        }
+      ]
+    },
+    {
+      "hanzi": "供应商",
+      "pinyin": "gōngyìngshāng",
+      "pos": "noun",
+      "en": "supplier; vendor",
+      "note": "Common: 供应商大会 (supplier conference), 选择供应商 (choose a supplier), 主要供应商 (main supplier); related: 供应链 (supply chain).",
+      "examples": [
+        {
+          "zh": "这家手机公司和两百多家供应商签了合同。",
+          "py": "Zhè jiā shǒujī gōngsī hé liǎng bǎi duō jiā gōngyìngshāng qiān le hétong.",
+          "en": "This phone company signed contracts with more than 200 suppliers."
+        },
+        {
+          "zh": "这家饭店的蔬菜都来自同一个供应商。",
+          "py": "Zhè jiā fàndiàn de shūcài dōu láizì tóng yí ge gōngyìngshāng.",
+          "en": "All of this restaurant's vegetables come from the same supplier."
+        },
+        {
+          "zh": "我们的数据平台是一家外部供应商做的。",
+          "py": "Wǒmen de shùjù píngtái shì yì jiā wàibù gōngyìngshāng zuò de.",
+          "en": "Our data platform was built by an outside vendor."
+        }
+      ]
+    }
+  ]
+}
