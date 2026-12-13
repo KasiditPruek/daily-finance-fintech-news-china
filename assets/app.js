@@ -6,7 +6,9 @@
     finance: { zh: "金融", en: "Finance" },
     banking: { zh: "银行", en: "Banking" },
     fintech: { zh: "金融科技", en: "Fintech" },
-    business: { zh: "商业", en: "Business" }
+    business: { zh: "商业", en: "Business" },
+    hongkong: { zh: "香港", en: "Hong Kong" },
+    singapore: { zh: "新加坡", en: "Singapore" }
   };
   var CAT_ORDER = Object.keys(CATS);
   var WINDOW_DAYS = 9; // probe a little beyond 7 days so a late run never hides a lesson

@@ -18,6 +18,10 @@
   --gold-soft: #fbeed3;
   --blue: #1f5fa8;          /* banking */
   --blue-soft: #e3edf9;
+  --pink: #a3185f;          /* Hong Kong */
+  --pink-soft: #fbe3ef;
+  --violet: #5b3fa8;        /* Singapore */
+  --violet-soft: #ebe5f8;
   --hl: #ffec80;            /* new-word highlighter */
   --on-flag: #ffffff;
   --zh: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -27,13 +31,13 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     --flag: #c2200b; --bg: #0f1318; --card: #181e26; --ink: #e9edf2; --ink-2: #b3bcc9; --ink-3: #7f8a9a;
-    --line: #2b3440; --red: #ff7a66; --red-soft: #3a1b16; --jade: #5fcdb9; --jade-soft: #14332e; --gold: #f0b85a; --gold-soft: #3a2a10; --blue: #7fb2ee; --blue-soft: #16273d; --hl: #6b5a00;
+    --line: #2b3440; --red: #ff7a66; --red-soft: #3a1b16; --jade: #5fcdb9; --jade-soft: #14332e; --gold: #f0b85a; --gold-soft: #3a2a10; --blue: #7fb2ee; --blue-soft: #16273d; --pink: #f08cbd; --pink-soft: #3a1628; --violet: #b7a2f0; --violet-soft: #251c3d; --hl: #6b5a00;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --flag: #c2200b; --bg: #0f1318; --card: #181e26; --ink: #e9edf2; --ink-2: #b3bcc9; --ink-3: #7f8a9a;
-  --line: #2b3440; --red: #ff7a66; --red-soft: #3a1b16; --jade: #5fcdb9; --jade-soft: #14332e; --gold: #f0b85a; --gold-soft: #3a2a10; --blue: #7fb2ee; --blue-soft: #16273d; --hl: #6b5a00;
+  --line: #2b3440; --red: #ff7a66; --red-soft: #3a1b16; --jade: #5fcdb9; --jade-soft: #14332e; --gold: #f0b85a; --gold-soft: #3a2a10; --blue: #7fb2ee; --blue-soft: #16273d; --pink: #f08cbd; --pink-soft: #3a1628; --violet: #b7a2f0; --violet-soft: #251c3d; --hl: #6b5a00;
   color-scheme: dark;
 }
 :root[data-theme="eye"] {   /* 护眼: soft green paper */
@@ -109,6 +113,8 @@ main.wrap { padding-top: 28px; padding-bottom: 64px; min-height: 60vh; }
 .chip.fintech { background: var(--jade-soft); color: var(--jade); }
 .chip.banking { background: var(--blue-soft); color: var(--blue); }
 .chip.business { background: var(--gold-soft); color: var(--gold); }
+.chip.hongkong { background: var(--pink-soft); color: var(--pink); }
+.chip.singapore { background: var(--violet-soft); color: var(--violet); }
 .chip.hsk { background: var(--ink); color: var(--card); font-family: var(--ui); }
 
 /* ---------- home ---------- */
