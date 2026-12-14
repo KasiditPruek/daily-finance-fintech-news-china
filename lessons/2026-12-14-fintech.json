@@ -1,0 +1,700 @@
+{
+  "date": "2026-12-14",
+  "category": "fintech",
+  "title_zh": "央行注销安心支付的牌照，今年已有13家支付机构退出",
+  "title_en": "Central bank cancels Anxin Payment's licence; 13 payment firms have exited this year",
+  "paragraphs": [
+    {
+      "zh": "中国人民银行最近更新了支付牌照名单。北京安心支付有限公司的《支付业务许可证》已经被注销，注销日期是2026年12月9日。",
+      "en": "The People's Bank of China recently updated its list of payment licences. The Payment Business Licence of Beijing Anxin Payment Co., Ltd. has been cancelled, with a cancellation date of December 9, 2026."
+    },
+    {
+      "zh": "12月11日，安心支付发公告说，公司自己申请停止全部支付业务，并交回牌照，监管部门已经同意。从12月21日起，公司不再接受新的收单申请。正在处理的交易，会在15个工作日内完成清算。公司还表示，会把用户的钱退回去，并保护好用户的信息。",
+      "en": "On December 11, Anxin Payment announced that it had itself applied to stop all payment business and hand back its licence, and the regulator had agreed. From December 21, the company will no longer accept new merchant-acquiring applications. Transactions still being processed will be cleared within 15 working days. The company also said it will return users' money and protect users' information."
+    },
+    {
+      "zh": "安心支付成立于2012年，注册资本是1.11亿元。它的牌照最早是2011年拿到的，原来的有效期到2026年12月21日。根据天眼查的信息，它背后的实际控制人和中国民生银行的工会委员会有关。",
+      "en": "Anxin Payment was set up in 2012 with registered capital of 111 million yuan. It first got its licence in 2011, and the licence was originally valid until December 21, 2026. According to Tianyancha, the company's actual controller is linked to the trade union committee of China Minsheng Bank."
+    },
+    {
+      "zh": "第一财经统计，今年已经有13家支付机构交回或被注销牌照，其中8家是提前退出的。从2011年到现在，央行一共发了271张支付牌照，已经注销121张，现在还剩150家持牌的第三方支付机构。",
+      "en": "According to Yicai's count, 13 payment firms have handed back or lost their licences this year, and 8 of them left early. Since 2011, the central bank has issued 271 payment licences in total; 121 have been cancelled, and 150 licensed third-party payment firms remain."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103479961.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "央行",
+      "pinyin": "yāngháng",
+      "en": "central bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "注销",
+      "pinyin": "zhùxiāo",
+      "en": "to cancel (a licence or registration)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "安心支付",
+      "pinyin": "Ānxīn Zhīfù",
+      "en": "Anxin Payment (a payment company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "牌照",
+      "pinyin": "páizhào",
+      "en": "licence",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "institution; firm",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "退出",
+      "pinyin": "tuìchū",
+      "en": "to exit; to withdraw",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "更新",
+      "pinyin": "gēngxīn",
+      "en": "to update",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "有限公司",
+      "pinyin": "yǒuxiàn gōngsī",
+      "en": "limited company (Co., Ltd.)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; operations",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "许可证",
+      "pinyin": "xǔkězhèng",
+      "en": "licence; permit",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "en": "announcement",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "en": "to regulate; regulation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department; authority",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "收单",
+      "pinyin": "shōudān",
+      "en": "merchant acquiring (processing card/QR payments for shops)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔlǐ",
+      "en": "to handle; to process",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "en": "transaction; deal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "清算",
+      "pinyin": "qīngsuàn",
+      "en": "clearing; settlement",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to set up; to found",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "于",
+      "pinyin": "yú",
+      "en": "in; at (formal)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "注册",
+      "pinyin": "zhùcè",
+      "en": "to register",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "资本",
+      "pinyin": "zīběn",
+      "en": "capital",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "有效期",
+      "pinyin": "yǒuxiàoqī",
+      "en": "period of validity",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "实际控制人",
+      "pinyin": "shíjì kòngzhìrén",
+      "en": "actual controller (of a company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "工会",
+      "pinyin": "gōnghuì",
+      "en": "trade union",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "委员会",
+      "pinyin": "wěiyuánhuì",
+      "en": "committee",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "第一财经",
+      "pinyin": "Dì-yī Cáijīng",
+      "en": "Yicai (China Business Network)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "统计",
+      "pinyin": "tǒngjì",
+      "en": "statistics; to count",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "持牌",
+      "pinyin": "chí pái",
+      "en": "licensed; holding a licence",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to issue; to send out"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "11日",
+      "py": "shíyī rì",
+      "en": "11th (day of month)"
+    },
+    {
+      "w": "9日",
+      "py": "jiǔ rì",
+      "en": "9th (day of month)"
+    },
+    {
+      "w": "21日",
+      "py": "èrshíyī rì",
+      "en": "21st (day of month)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifying particle)"
+    },
+    {
+      "w": "工作",
+      "py": "gōngzuò",
+      "en": "work"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is; to be"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "并",
+      "py": "bìng",
+      "en": "and; also"
+    },
+    {
+      "w": "提前",
+      "py": "tíqián",
+      "en": "in advance"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "全部",
+      "py": "quánbù",
+      "en": "all; entirely"
+    },
+    {
+      "w": "完",
+      "py": "wán",
+      "en": "to finish"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "不再",
+      "py": "bú zài",
+      "en": "no longer"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(object marker)"
+    },
+    {
+      "w": "已有",
+      "py": "yǐ yǒu",
+      "en": "already have"
+    },
+    {
+      "w": "13家",
+      "py": "shísān jiā",
+      "en": "13 (companies)"
+    },
+    {
+      "w": "8家",
+      "py": "bā jiā",
+      "en": "8 (companies)"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "名单",
+      "py": "míngdān",
+      "en": "list (of names)"
+    },
+    {
+      "w": "北京",
+      "py": "Běijīng",
+      "en": "Beijing"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(passive marker)"
+    },
+    {
+      "w": "日期",
+      "py": "rìqī",
+      "en": "date"
+    },
+    {
+      "w": "发公告",
+      "py": "fā gōnggào",
+      "en": "to issue an announcement"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; itself"
+    },
+    {
+      "w": "停止",
+      "py": "tíngzhǐ",
+      "en": "to stop"
+    },
+    {
+      "w": "交回",
+      "py": "jiāohuí",
+      "en": "to hand back"
+    },
+    {
+      "w": "同意",
+      "py": "tóngyì",
+      "en": "to agree; to approve"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "起",
+      "py": "qǐ",
+      "en": "starting (from)"
+    },
+    {
+      "w": "接受",
+      "py": "jiēshòu",
+      "en": "to accept"
+    },
+    {
+      "w": "新的",
+      "py": "xīn de",
+      "en": "new"
+    },
+    {
+      "w": "正在",
+      "py": "zhèngzài",
+      "en": "in the process of"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "内",
+      "py": "nèi",
+      "en": "within"
+    },
+    {
+      "w": "完成",
+      "py": "wánchéng",
+      "en": "to complete"
+    },
+    {
+      "w": "退回去",
+      "py": "tuì huíqù",
+      "en": "to return; to give back"
+    },
+    {
+      "w": "保护好",
+      "py": "bǎohù hǎo",
+      "en": "to protect well"
+    },
+    {
+      "w": "信息",
+      "py": "xìnxī",
+      "en": "information"
+    },
+    {
+      "w": "最早",
+      "py": "zuì zǎo",
+      "en": "earliest; first"
+    },
+    {
+      "w": "拿到",
+      "py": "ná dào",
+      "en": "to get; to obtain"
+    },
+    {
+      "w": "原来",
+      "py": "yuánlái",
+      "en": "originally"
+    },
+    {
+      "w": "根据",
+      "py": "gēnjù",
+      "en": "according to"
+    },
+    {
+      "w": "天眼查",
+      "py": "Tiānyǎnchá",
+      "en": "Tianyancha (a company-information website)"
+    },
+    {
+      "w": "背后",
+      "py": "bèihòu",
+      "en": "behind"
+    },
+    {
+      "w": "有关",
+      "py": "yǒuguān",
+      "en": "to be related to"
+    },
+    {
+      "w": "中国民生银行",
+      "py": "Zhōngguó Mínshēng Yínháng",
+      "en": "China Minsheng Bank"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "张",
+      "py": "zhāng",
+      "en": "(measure word for licences, tickets)"
+    },
+    {
+      "w": "剩",
+      "py": "shèng",
+      "en": "to be left; to remain"
+    },
+    {
+      "w": "还剩",
+      "py": "hái shèng",
+      "en": "there are still ... left"
+    },
+    {
+      "w": "第三方",
+      "py": "dì-sān fāng",
+      "en": "third-party"
+    },
+    {
+      "w": "从2011年到现在",
+      "py": "cóng 2011 nián dào xiànzài",
+      "en": "from 2011 until now"
+    },
+    {
+      "w": "发了",
+      "py": "fā le",
+      "en": "issued"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to state; to say"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "申请",
+      "py": "shēnqǐng",
+      "en": "to apply; application"
+    },
+    {
+      "w": "工作日",
+      "py": "gōngzuòrì",
+      "en": "working day"
+    },
+    {
+      "w": "或",
+      "py": "huò",
+      "en": "or"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "第三",
+      "py": "dì-sān",
+      "en": "third"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "牌照",
+      "pinyin": "páizhào",
+      "pos": "noun",
+      "en": "licence (to run a regulated business)",
+      "note": "Common: 支付牌照 (payment licence), 申请牌照 (apply for a licence), 拿到牌照 (obtain a licence), 注销牌照 (cancel a licence), 持牌机构 (licensed firm).",
+      "examples": [
+        {
+          "zh": "这家公司拿到了泰国的电子钱包牌照。",
+          "py": "Zhè jiā gōngsī ná dào le Tàiguó de diànzǐ qiánbāo páizhào.",
+          "en": "This company obtained an e-wallet licence in Thailand."
+        },
+        {
+          "zh": "开出租车需要先有牌照。",
+          "py": "Kāi chūzūchē xūyào xiān yǒu páizhào.",
+          "en": "You need a licence before you can drive a taxi."
+        },
+        {
+          "zh": "我们把合作伙伴按照牌照类型分成了三组。",
+          "py": "Wǒmen bǎ hézuò huǒbàn ànzhào páizhào lèixíng fēn chéng le sān zǔ.",
+          "en": "We split our partners into three groups by licence type."
+        }
+      ]
+    },
+    {
+      "hanzi": "收单",
+      "pinyin": "shōudān",
+      "pos": "noun / verb",
+      "en": "merchant acquiring; to process payments for merchants",
+      "note": "The business of accepting card or QR-code payments for shops and settling the money to them. Common: 收单业务, 收单机构 (acquirer), 收单手续费 (acquiring fee).",
+      "examples": [
+        {
+          "zh": "这家支付公司主要做线下商户的收单业务。",
+          "py": "Zhè jiā zhīfù gōngsī zhǔyào zuò xiànxià shānghù de shōudān yèwù.",
+          "en": "This payment company mainly does acquiring for offline merchants."
+        },
+        {
+          "zh": "小店老板说，换了收单机构以后，手续费便宜了一点。",
+          "py": "Xiǎo diàn lǎobǎn shuō, huàn le shōudān jīgòu yǐhòu, shǒuxùfèi piányi le yìdiǎn.",
+          "en": "The small shop owner said fees got a little cheaper after changing acquirer."
+        },
+        {
+          "zh": "这张表记录了每天的收单交易笔数。",
+          "py": "Zhè zhāng biǎo jìlù le měi tiān de shōudān jiāoyì bǐshù.",
+          "en": "This sheet records the number of acquiring transactions each day."
+        }
+      ]
+    }
+  ]
+}

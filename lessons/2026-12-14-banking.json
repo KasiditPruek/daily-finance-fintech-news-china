@@ -1,0 +1,774 @@
+{
+  "date": "2026-12-14",
+  "category": "banking",
+  "title_zh": "银行已经在准备明年的“开门红”，做法有了新变化",
+  "title_en": "Banks are already preparing next year's \"strong start\", with some new approaches",
+  "paragraphs": [
+    {
+      "zh": "在中国，很多银行每年一月到三月都会做“开门红”活动，希望新年一开始就拉到更多存款和客户。12月13日，证券时报网报道，不少银行已经在为2027年的“开门红”做准备。",
+      "en": "In China, many banks run a \"strong start\" campaign from January to March every year, hoping to bring in more deposits and customers right at the start of the new year. On December 13, Securities Times Online reported that quite a few banks are already preparing for the 2027 \"strong start\"."
+    },
+    {
+      "zh": "报道说，深圳一家国有大行的分行表示，总行在三季度业绩发布以后，就开始挑选和准备2027年的贷款项目。这些贷款会在全年慢慢放出，不再只集中在第一季度。华南一家股份制银行的分行说，明年贷款的重点是人工智能、算力和制造业升级等方向。",
+      "en": "According to the report, the Shenzhen branch of a large state-owned bank said its head office started choosing and preparing 2027 loan projects right after publishing its third-quarter results. These loans will be given out gradually over the whole year, no longer concentrated only in the first quarter. A branch of a joint-stock bank in South China said next year's lending will focus on areas such as artificial intelligence, computing power and manufacturing upgrades."
+    },
+    {
+      "zh": "在个人业务方面，银行除了存款，还在卖保险、理财和基金，目标是让客户放在银行的全部资产变多。有的银行还给贵金属定了每季度的销售目标。",
+      "en": "In personal banking, besides deposits, banks are also selling insurance, wealth management products and funds, with the goal of increasing all the assets customers keep at the bank. Some banks have even set quarterly sales targets for precious metals."
+    },
+    {
+      "zh": "银行考核员工的方法也在变化。从2025年开始，一些银行不再那么看重某一天的存款余额，而是更看重日均存款、客户留存和客户的整体贡献。深圳一家上市银行的分行还把信用卡团队并入了个人贷款部门。",
+      "en": "The way banks assess staff is also changing. Since 2025, some banks no longer care so much about the deposit balance on one particular day, and instead focus more on average daily deposits, customer retention and each customer's overall contribution. The Shenzhen branch of a listed bank has also merged its credit card team into its personal loans department."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道（转载自证券时报网）",
+    "name_en": "21st Century Business Herald (republished from Securities Times Online)",
+    "url": "https://21jingji.com/article/20261213/herald/0e6c52bb13c9766ae287c71918e4fd6b.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "开门红",
+      "pinyin": "kāiménhóng",
+      "en": "\"strong start\" (a bank's New Year sales campaign); good start",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "做法",
+      "pinyin": "zuòfǎ",
+      "en": "way of doing things; approach",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "en": "deposit; savings",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "证券时报网",
+      "pinyin": "Zhèngquàn Shíbào Wǎng",
+      "en": "Securities Times Online",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "国有大行",
+      "pinyin": "guóyǒu dàháng",
+      "en": "large state-owned bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分行",
+      "pinyin": "fēnháng",
+      "en": "branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "总行",
+      "pinyin": "zǒngháng",
+      "en": "head office (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "en": "quarter (of a year)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "业绩",
+      "pinyin": "yèjì",
+      "en": "results; performance",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to publish; to release",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "挑选",
+      "pinyin": "tiāoxuǎn",
+      "en": "to choose; to select",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "en": "loan; to lend",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "en": "project",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "集中",
+      "pinyin": "jízhōng",
+      "en": "to concentrate",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "华南",
+      "pinyin": "Huánán",
+      "en": "South China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股份制银行",
+      "pinyin": "gǔfènzhì yínháng",
+      "en": "joint-stock bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "人工智能",
+      "pinyin": "réngōng zhìnéng",
+      "en": "artificial intelligence",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "算力",
+      "pinyin": "suànlì",
+      "en": "computing power",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "制造业",
+      "pinyin": "zhìzàoyè",
+      "en": "manufacturing industry",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "升级",
+      "pinyin": "shēngjí",
+      "en": "to upgrade",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; operations",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "保险",
+      "pinyin": "bǎoxiǎn",
+      "en": "insurance",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "理财",
+      "pinyin": "lǐcái",
+      "en": "wealth management; to manage money",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "基金",
+      "pinyin": "jījīn",
+      "en": "fund",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "目标",
+      "pinyin": "mùbiāo",
+      "en": "goal; target",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "资产",
+      "pinyin": "zīchǎn",
+      "en": "assets",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "贵金属",
+      "pinyin": "guìjīnshǔ",
+      "en": "precious metals",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "销售",
+      "pinyin": "xiāoshòu",
+      "en": "sales; to sell",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "考核",
+      "pinyin": "kǎohé",
+      "en": "to assess; performance review",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "staff; employee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "余额",
+      "pinyin": "yú'é",
+      "en": "balance (of an account)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "日均",
+      "pinyin": "rìjūn",
+      "en": "daily average",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "留存",
+      "pinyin": "liúcún",
+      "en": "retention; to keep",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "整体",
+      "pinyin": "zhěngtǐ",
+      "en": "overall; whole",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "贡献",
+      "pinyin": "gòngxiàn",
+      "en": "contribution",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "en": "to be listed (on a stock exchange)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "团队",
+      "pinyin": "tuánduì",
+      "en": "team",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "并入",
+      "pinyin": "bìngrù",
+      "en": "to merge into",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "明年",
+      "py": "míngnián",
+      "en": "next year"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to issue; to send out"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "13日",
+      "py": "shísān rì",
+      "en": "13th (day of month)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifying particle)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is; to be"
+    },
+    {
+      "w": "方面",
+      "py": "fāngmiàn",
+      "en": "aspect; area"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big; large"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do; to make"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to give; for"
+    },
+    {
+      "w": "并",
+      "py": "bìng",
+      "en": "and; also"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to make; to let"
+    },
+    {
+      "w": "准备",
+      "py": "zhǔnbèi",
+      "en": "to prepare"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "全部",
+      "py": "quánbù",
+      "en": "all; entirely"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many; a lot of"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "变化",
+      "py": "biànhuà",
+      "en": "change"
+    },
+    {
+      "w": "一月",
+      "py": "yīyuè",
+      "en": "January"
+    },
+    {
+      "w": "三月",
+      "py": "sānyuè",
+      "en": "March"
+    },
+    {
+      "w": "每年",
+      "py": "měi nián",
+      "en": "every year"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "希望",
+      "py": "xīwàng",
+      "en": "to hope"
+    },
+    {
+      "w": "一开始",
+      "py": "yì kāishǐ",
+      "en": "right at the start"
+    },
+    {
+      "w": "拉到",
+      "py": "lā dào",
+      "en": "to bring in; to win (customers)"
+    },
+    {
+      "w": "更多",
+      "py": "gèng duō",
+      "en": "more"
+    },
+    {
+      "w": "不少",
+      "py": "bù shǎo",
+      "en": "quite a few"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "one (company/bank)"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "(right) then; already"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "全年",
+      "py": "quánnián",
+      "en": "the whole year"
+    },
+    {
+      "w": "慢慢",
+      "py": "mànmàn",
+      "en": "slowly; gradually"
+    },
+    {
+      "w": "放出",
+      "py": "fàng chū",
+      "en": "to release; to lend out"
+    },
+    {
+      "w": "不再",
+      "py": "bú zài",
+      "en": "no longer"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "方向",
+      "py": "fāngxiàng",
+      "en": "direction"
+    },
+    {
+      "w": "个人",
+      "py": "gèrén",
+      "en": "personal; individual"
+    },
+    {
+      "w": "除了",
+      "py": "chúle",
+      "en": "besides; apart from"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "放在",
+      "py": "fàng zài",
+      "en": "to put in"
+    },
+    {
+      "w": "变多",
+      "py": "biàn duō",
+      "en": "to increase"
+    },
+    {
+      "w": "有的",
+      "py": "yǒude",
+      "en": "some"
+    },
+    {
+      "w": "定",
+      "py": "dìng",
+      "en": "to set"
+    },
+    {
+      "w": "每",
+      "py": "měi",
+      "en": "every; each"
+    },
+    {
+      "w": "每季度",
+      "py": "měi jìdù",
+      "en": "every quarter"
+    },
+    {
+      "w": "方法",
+      "py": "fāngfǎ",
+      "en": "method"
+    },
+    {
+      "w": "也在",
+      "py": "yě zài",
+      "en": "also (in the process of)"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "那么",
+      "py": "nàme",
+      "en": "so; that (much)"
+    },
+    {
+      "w": "看重",
+      "py": "kànzhòng",
+      "en": "to value; to regard as important"
+    },
+    {
+      "w": "某一天",
+      "py": "mǒu yì tiān",
+      "en": "a certain day"
+    },
+    {
+      "w": "而是",
+      "py": "ér shì",
+      "en": "but rather"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "还把",
+      "py": "hái bǎ",
+      "en": "also (moved) ... (把 construction)"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(object marker)"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "股",
+      "py": "gǔ",
+      "en": "share (unit of stock)"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to state; to say"
+    },
+    {
+      "w": "重点",
+      "py": "zhòngdiǎn",
+      "en": "key; priority"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "深圳",
+      "py": "Shēnzhèn",
+      "en": "Shenzhen"
+    },
+    {
+      "w": "信用卡",
+      "py": "xìnyòngkǎ",
+      "en": "credit card"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "to; toward"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "time; when"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; etc."
+    },
+    {
+      "w": "活动",
+      "py": "huódòng",
+      "en": "campaign; activity"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "pos": "noun / verb",
+      "en": "loan; to lend or borrow money",
+      "note": "Common: 发放贷款 (give out loans), 申请贷款 (apply for a loan), 房贷 / 住房贷款 (mortgage), 贷款利率 (loan rate), 不良贷款 (bad loans).",
+      "examples": [
+        {
+          "zh": "今年这家银行给小企业发放的贷款增加了不少。",
+          "py": "Jīnnián zhè jiā yínháng gěi xiǎo qǐyè fāfàng de dàikuǎn zēngjiā le bù shǎo.",
+          "en": "This year the bank's loans to small businesses increased quite a lot."
+        },
+        {
+          "zh": "我哥哥买房子的时候向银行贷款了一百万。",
+          "py": "Wǒ gēge mǎi fángzi de shíhou xiàng yínháng dàikuǎn le yì bǎi wàn.",
+          "en": "When my older brother bought a flat, he borrowed one million from the bank."
+        },
+        {
+          "zh": "我们的平台可以看到每个月贷款申请的转化率。",
+          "py": "Wǒmen de píngtái kěyǐ kàndào měi gè yuè dàikuǎn shēnqǐng de zhuǎnhuàlǜ.",
+          "en": "On our platform we can see the conversion rate of loan applications each month."
+        }
+      ]
+    },
+    {
+      "hanzi": "余额",
+      "pinyin": "yú'é",
+      "pos": "noun",
+      "en": "balance (of an account)",
+      "note": "Common: 账户余额 (account balance), 存款余额 / 贷款余额 (deposit / loan balance), 余额不足 (insufficient balance), 查余额 (check the balance).",
+      "examples": [
+        {
+          "zh": "到十一月底，这家银行的存款余额超过了一万亿元。",
+          "py": "Dào shíyī yuè dǐ, zhè jiā yínháng de cúnkuǎn yú'é chāoguò le yí wàn yì yuán.",
+          "en": "By the end of November, the bank's deposit balance was over one trillion yuan."
+        },
+        {
+          "zh": "付款失败了，手机上说我的余额不足。",
+          "py": "Fùkuǎn shībài le, shǒujī shang shuō wǒ de yú'é bùzú.",
+          "en": "The payment failed; my phone says my balance is not enough."
+        },
+        {
+          "zh": "这份报表比较了月末余额和日均余额。",
+          "py": "Zhè fèn bàobiǎo bǐjiào le yuèmò yú'é hé rìjūn yú'é.",
+          "en": "This report compares the month-end balance with the average daily balance."
+        }
+      ]
+    }
+  ]
+}
