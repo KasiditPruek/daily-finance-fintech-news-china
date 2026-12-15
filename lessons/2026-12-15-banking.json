@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-15",
+  "category": "banking",
+  "title_zh": "11月五年期存款利率又下降，大额存单的利率反而上升",
+  "title_en": "In November, 5-year deposit rates fell again, while rates on large-denomination CDs rose instead",
+  "paragraphs": [
+    {
+      "zh": "根据融360数字科技研究院的一份报告，今年11月，银行5年期定期存款的平均利率是1.548%，比10月低了0.4个基点。",
+      "en": "According to a report by the Rong360 Digital Technology Research Institute, in November this year the average interest rate on banks' 5-year fixed deposits was 1.548%, 0.4 basis points lower than in October."
+    },
+    {
+      "zh": "同一个月，5年期大额存单的平均利率是1.640%，比上个月高了0.56个基点。大额存单是银行给个人和企业的一种存款产品，起存金额比普通存款高很多。",
+      "en": "In the same month, the average rate on 5-year large-denomination certificates of deposit (CDs) was 1.640%, 0.56 basis points higher than the month before. A large-denomination CD is a deposit product that banks offer to individuals and companies; its minimum deposit amount is much higher than for ordinary deposits."
+    },
+    {
+      "zh": "报告还说，今年年底银行利率高的存款活动很少。11月，结构性存款的平均期限是101天，比上个月短4天，平均最高预期收益率是1.85%。",
+      "en": "The report also said that at the end of this year there are very few high-interest deposit promotions from banks. In November, the average term of structured deposits was 101 days, 4 days shorter than the month before, and the average expected maximum yield was 1.85%."
+    },
+    {
+      "zh": "另外，从2027年3月21日开始，个人购买大额存单的最低金额会从20万元降到10万元。",
+      "en": "In addition, starting from March 21, 2027, the minimum amount individuals need to buy a large-denomination CD will fall from 200,000 yuan to 100,000 yuan."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103480896.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "年期",
+      "pinyin": "niánqī",
+      "en": "(N-)year term",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "en": "deposit; savings",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "en": "to fall; to decline",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "大额存单",
+      "pinyin": "dà'é cúndān",
+      "en": "large-denomination certificate of deposit (CD)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "反而",
+      "pinyin": "fǎn'ér",
+      "en": "instead; on the contrary",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "上升",
+      "pinyin": "shàngshēng",
+      "en": "to rise; to go up",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "融360数字科技研究院",
+      "pinyin": "Róng sān liù líng Shùzì Kējì Yánjiūyuàn",
+      "en": "Rong360 Digital Technology Research Institute",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报告",
+      "pinyin": "bàogào",
+      "en": "report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "定期",
+      "pinyin": "dìngqī",
+      "en": "fixed-term; regular",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "平均",
+      "pinyin": "píngjūn",
+      "en": "average",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基点",
+      "pinyin": "jīdiǎn",
+      "en": "basis point (0.01%)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "起存金额",
+      "pinyin": "qǐcún jīn'é",
+      "en": "minimum deposit amount",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "年底",
+      "pinyin": "niándǐ",
+      "en": "end of the year",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "结构性存款",
+      "pinyin": "jiégòuxìng cúnkuǎn",
+      "en": "structured deposit",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "期限",
+      "pinyin": "qīxiàn",
+      "en": "term; time limit",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "预期",
+      "pinyin": "yùqī",
+      "en": "expected; to expect",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "收益率",
+      "pinyin": "shōuyìlǜ",
+      "en": "rate of return; yield",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "购买",
+      "pinyin": "gòumǎi",
+      "en": "to buy; to purchase",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "金额",
+      "pinyin": "jīn'é",
+      "en": "amount of money",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "降",
+      "pinyin": "jiàng",
+      "en": "to fall; to drop",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifying particle)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action / change particle)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is; to be"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than (comparison)"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can; be able to"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when; at the time of"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "did not; there is not"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "亿",
+      "py": "yì",
+      "en": "hundred million"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (unit of money)"
+    },
+    {
+      "w": "又",
+      "py": "yòu",
+      "en": "again"
+    },
+    {
+      "w": "五",
+      "py": "wǔ",
+      "en": "five"
+    },
+    {
+      "w": "根据",
+      "py": "gēnjù",
+      "en": "according to"
+    },
+    {
+      "w": "份",
+      "py": "fèn",
+      "en": "(measure word for reports)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "低",
+      "py": "dī",
+      "en": "low"
+    },
+    {
+      "w": "同",
+      "py": "tóng",
+      "en": "same"
+    },
+    {
+      "w": "上个月",
+      "py": "shàng ge yuè",
+      "en": "last month"
+    },
+    {
+      "w": "高",
+      "py": "gāo",
+      "en": "high"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to give; for"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "普通",
+      "py": "pǔtōng",
+      "en": "ordinary"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "much; a lot"
+    },
+    {
+      "w": "活动",
+      "py": "huódòng",
+      "en": "promotion; activity"
+    },
+    {
+      "w": "很少",
+      "py": "hěn shǎo",
+      "en": "very few"
+    },
+    {
+      "w": "期",
+      "py": "qī",
+      "en": "period"
+    },
+    {
+      "w": "天",
+      "py": "tiān",
+      "en": "day"
+    },
+    {
+      "w": "短",
+      "py": "duǎn",
+      "en": "short"
+    },
+    {
+      "w": "最高",
+      "py": "zuì gāo",
+      "en": "highest; maximum"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "最低",
+      "py": "zuì dī",
+      "en": "lowest; minimum"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "pos": "noun",
+      "en": "interest rate",
+      "note": "Common collocations: 存款利率 (deposit rate), 贷款利率 (loan rate), 下调利率 / 上调利率 (cut / raise rates), 利率下降.",
+      "examples": [
+        {
+          "zh": "很多银行今年又下调了存款利率。",
+          "py": "Hěn duō yínháng jīnnián yòu xiàtiáo le cúnkuǎn lìlǜ.",
+          "en": "Many banks cut their deposit rates again this year."
+        },
+        {
+          "zh": "现在利率太低，我不知道把钱存在哪儿好。",
+          "py": "Xiànzài lìlǜ tài dī, wǒ bù zhīdào bǎ qián cún zài nǎr hǎo.",
+          "en": "Rates are so low now that I don't know where to put my money."
+        },
+        {
+          "zh": "我们用这个模型看利率变化对用户存款的影响。",
+          "py": "Wǒmen yòng zhège móxíng kàn lìlǜ biànhuà duì yònghù cúnkuǎn de yǐngxiǎng.",
+          "en": "We use this model to see how rate changes affect users' deposits."
+        }
+      ]
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "pos": "noun / verb",
+      "en": "deposit; savings; to deposit money",
+      "note": "Common: 定期存款 (fixed deposit), 活期存款 (demand deposit), 存款利率, 吸收存款 (to take in deposits).",
+      "examples": [
+        {
+          "zh": "这家银行的定期存款最近增加了不少。",
+          "py": "Zhè jiā yínháng de dìngqī cúnkuǎn zuìjìn zēngjiā le bù shǎo.",
+          "en": "This bank's fixed deposits have grown quite a lot recently."
+        },
+        {
+          "zh": "他工作五年，存款已经有二十万元了。",
+          "py": "Tā gōngzuò wǔ nián, cúnkuǎn yǐjīng yǒu èrshí wàn yuán le.",
+          "en": "After five years of work, he already has 200,000 yuan in savings."
+        },
+        {
+          "zh": "请把每个分行的存款数据整理成一张表。",
+          "py": "Qǐng bǎ měi ge fēnháng de cúnkuǎn shùjù zhěnglǐ chéng yì zhāng biǎo.",
+          "en": "Please put each branch's deposit data into one table."
+        }
+      ]
+    }
+  ]
+}
