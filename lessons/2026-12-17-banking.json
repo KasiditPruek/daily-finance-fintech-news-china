@@ -1,0 +1,631 @@
+{
+  "date": "2026-12-17",
+  "category": "banking",
+  "title_zh": "年终奖还没发，银行已经推出“年终奖理财”服务",
+  "title_en": "Year-end bonuses haven't been paid yet, but banks have already launched \"year-end bonus wealth management\" services",
+  "paragraphs": [
+    {
+      "zh": "很多人会在年底拿到年终奖。据21世纪经济报道12月16日报道，在年终奖发下来以前，不少银行已经在手机银行App里开了“年终奖专区”，希望把这笔钱留在自己的银行里。",
+      "en": "Many people get a year-end bonus at the end of the year. According to a 21st Century Business Herald report on December 16, before the bonuses are paid out, quite a few banks have already opened a \"year-end bonus zone\" in their mobile banking apps, hoping to keep this money in their own bank."
+    },
+    {
+      "zh": "现在银行的做法和以前不一样。它们不再只推荐一个收益高的产品，而是按照钱多久不用来分类。比如招商银行把产品分成“马上要用”、“短期不用”和“长期不用”三类。",
+      "en": "Banks are now doing this differently from before. Instead of recommending just one high-return product, they sort products by how long the money will not be used. For example, China Merchants Bank divides its products into three groups: \"need it soon\", \"won't use it in the short term\" and \"won't use it for a long time\"."
+    },
+    {
+      "zh": "中信银行福州的一家支行把年终奖分成三份，产品的年化收益率在1.35%到3.24%之间，两年定期存款的利率是1.4%。邮储银行推出了“快赎+”功能，每个产品每天最多可以快速取出1万元。",
+      "en": "A China CITIC Bank sub-branch in Fuzhou splits the year-end bonus into three parts, with products' annualised yields between 1.35% and 3.24%; the interest rate on a two-year time deposit is 1.4%. Postal Savings Bank of China launched a \"快赎+\" (fast redemption) feature, which lets customers quickly take out up to 10,000 yuan per product each day."
+    },
+    {
+      "zh": "这些产品大多是风险比较低的R1和R2级产品。一个9月的调查发现，56%的人这个季度更愿意存钱，比上个季度多了12个百分点。",
+      "en": "Most of these products are lower-risk R1 and R2 level products. A survey in September found that 56% of people preferred to save money this quarter, 12 percentage points more than the previous quarter."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://m.21jingji.com/article/20261216/herald/22429e7eff5a33679d40012bbacd3593.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "年终奖",
+      "pinyin": "niánzhōngjiǎng",
+      "en": "year-end bonus",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "推出",
+      "pinyin": "tuīchū",
+      "en": "to launch; to introduce (a product)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "理财",
+      "pinyin": "lǐcái",
+      "en": "wealth management; to manage money",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "service; to serve",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "年底",
+      "pinyin": "niándǐ",
+      "en": "end of the year",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "手机银行",
+      "pinyin": "shǒujī yínháng",
+      "en": "mobile banking",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "专区",
+      "pinyin": "zhuānqū",
+      "en": "special zone; dedicated section",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "做法",
+      "pinyin": "zuòfǎ",
+      "en": "way of doing things; approach",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "推荐",
+      "pinyin": "tuījiàn",
+      "en": "to recommend",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "收益",
+      "pinyin": "shōuyì",
+      "en": "return; earnings",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "分类",
+      "pinyin": "fēnlèi",
+      "en": "to classify; to sort",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "招商银行",
+      "pinyin": "Zhāoshāng Yínháng",
+      "en": "China Merchants Bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "短期",
+      "pinyin": "duǎnqī",
+      "en": "short-term",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "长期",
+      "pinyin": "chángqī",
+      "en": "long-term",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中信银行",
+      "pinyin": "Zhōngxìn Yínháng",
+      "en": "China CITIC Bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支行",
+      "pinyin": "zhīháng",
+      "en": "sub-branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "年化收益率",
+      "pinyin": "niánhuà shōuyìlǜ",
+      "en": "annualised yield",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "定期存款",
+      "pinyin": "dìngqī cúnkuǎn",
+      "en": "time deposit; fixed deposit",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "邮储银行",
+      "pinyin": "Yóuchǔ Yínháng",
+      "en": "Postal Savings Bank of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "功能",
+      "pinyin": "gōngnéng",
+      "en": "function; feature",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "快速",
+      "pinyin": "kuàisù",
+      "en": "quickly; fast",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "风险",
+      "pinyin": "fēngxiǎn",
+      "en": "risk",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "en": "quarter (of a year)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "en": "percentage point",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "still; yet"
+    },
+    {
+      "w": "没",
+      "py": "méi",
+      "en": "not (yet)"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to pay out; to give out"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; people"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; usually"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "拿到",
+      "py": "nádào",
+      "en": "to get; to receive"
+    },
+    {
+      "w": "21世纪经济报道",
+      "py": "Èrshíyī Shìjì Jīngjì Bàodào",
+      "en": "21st Century Business Herald"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "发下来",
+      "py": "fā xiàlái",
+      "en": "to be paid out"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "不少",
+      "py": "bù shǎo",
+      "en": "quite a few"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to open"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle for completed action/change)"
+    },
+    {
+      "w": "希望",
+      "py": "xīwàng",
+      "en": "to hope"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(particle that puts the object before the verb)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "笔",
+      "py": "bǐ",
+      "en": "(measure word for sums of money)"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "留",
+      "py": "liú",
+      "en": "to keep"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; own"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "不一样",
+      "py": "bù yíyàng",
+      "en": "different"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they (for things/organisations)"
+    },
+    {
+      "w": "不再",
+      "py": "bú zài",
+      "en": "no longer"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "one; a"
+    },
+    {
+      "w": "高",
+      "py": "gāo",
+      "en": "high"
+    },
+    {
+      "w": "而是",
+      "py": "ér shì",
+      "en": "but rather"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "多久",
+      "py": "duō jiǔ",
+      "en": "how long"
+    },
+    {
+      "w": "不用",
+      "py": "bú yòng",
+      "en": "not use"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "(links method and purpose)"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "分成",
+      "py": "fēnchéng",
+      "en": "to divide into"
+    },
+    {
+      "w": "马上",
+      "py": "mǎshàng",
+      "en": "right away; soon"
+    },
+    {
+      "w": "要用",
+      "py": "yào yòng",
+      "en": "need to use"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "类",
+      "py": "lèi",
+      "en": "kind; group"
+    },
+    {
+      "w": "福州",
+      "py": "Fúzhōu",
+      "en": "Fuzhou"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "one (company, branch)"
+    },
+    {
+      "w": "份",
+      "py": "fèn",
+      "en": "part; portion"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to"
+    },
+    {
+      "w": "之间",
+      "py": "zhījiān",
+      "en": "between"
+    },
+    {
+      "w": "两年",
+      "py": "liǎng nián",
+      "en": "two years"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "快赎",
+      "py": "kuài shú",
+      "en": "fast redemption (product feature name)"
+    },
+    {
+      "w": "每个",
+      "py": "měi gè",
+      "en": "each"
+    },
+    {
+      "w": "每天",
+      "py": "měi tiān",
+      "en": "every day"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "at most"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can"
+    },
+    {
+      "w": "取出",
+      "py": "qǔchū",
+      "en": "to take out; to withdraw"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "大多",
+      "py": "dàduō",
+      "en": "mostly"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "relatively; fairly"
+    },
+    {
+      "w": "低",
+      "py": "dī",
+      "en": "low"
+    },
+    {
+      "w": "级",
+      "py": "jí",
+      "en": "level; grade"
+    },
+    {
+      "w": "9月",
+      "py": "jiǔ yuè",
+      "en": "September"
+    },
+    {
+      "w": "调查",
+      "py": "diàochá",
+      "en": "survey"
+    },
+    {
+      "w": "发现",
+      "py": "fāxiàn",
+      "en": "to find"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "愿意",
+      "py": "yuànyì",
+      "en": "to be willing; to prefer to"
+    },
+    {
+      "w": "存钱",
+      "py": "cún qián",
+      "en": "to save money"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "上个",
+      "py": "shàng gè",
+      "en": "previous; last"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "定期存款",
+      "pinyin": "dìngqī cúnkuǎn",
+      "pos": "noun",
+      "en": "time deposit; fixed-term deposit",
+      "note": "存定期存款 / 一年期定期存款 / 定期存款利率; opposite: 活期存款 (demand deposit); often shortened to 定期",
+      "examples": [
+        {
+          "zh": "这家银行下调了三年期定期存款的利率。",
+          "py": "Zhè jiā yínháng xiàtiáo le sān nián qī dìngqī cúnkuǎn de lìlǜ.",
+          "en": "This bank cut the interest rate on three-year time deposits."
+        },
+        {
+          "zh": "我把一部分工资存成了一年的定期存款。",
+          "py": "Wǒ bǎ yí bùfen gōngzī cúnchéng le yì nián de dìngqī cúnkuǎn.",
+          "en": "I put part of my salary into a one-year time deposit."
+        },
+        {
+          "zh": "报表显示，上个月定期存款的客户数量增加了。",
+          "py": "Bàobiǎo xiǎnshì, shàng gè yuè dìngqī cúnkuǎn de kèhù shùliàng zēngjiā le.",
+          "en": "The report shows that the number of time-deposit customers rose last month."
+        }
+      ]
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "pos": "noun",
+      "en": "interest rate",
+      "note": "存款利率 / 贷款利率 / 上调利率 / 下调利率 / 利率下降",
+      "examples": [
+        {
+          "zh": "今年很多银行都下调了存款利率。",
+          "py": "Jīnnián hěn duō yínháng dōu xiàtiáo le cúnkuǎn lìlǜ.",
+          "en": "This year many banks lowered their deposit interest rates."
+        },
+        {
+          "zh": "买房以前，他比较了几家银行的贷款利率。",
+          "py": "Mǎi fáng yǐqián, tā bǐjiào le jǐ jiā yínháng de dàikuǎn lìlǜ.",
+          "en": "Before buying a home, he compared loan interest rates at several banks."
+        },
+        {
+          "zh": "我们发现利率变化以后，用户的存款行为也变了。",
+          "py": "Wǒmen fāxiàn lìlǜ biànhuà yǐhòu, yònghù de cúnkuǎn xíngwéi yě biàn le.",
+          "en": "We found that after interest rates changed, users' saving behaviour changed too."
+        }
+      ]
+    }
+  ]
+}
