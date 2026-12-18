@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-18",
+  "category": "banking",
+  "title_zh": "11月，20家银行因为没做好“了解客户”被罚了26次",
+  "title_en": "In November, 20 banks were penalised 26 times for not doing a good job of \"knowing their customers\"",
+  "paragraphs": [
+    {
+      "zh": "银行在给客户开账户、办业务的时候，需要先了解客户是谁、钱从哪里来，这叫“客户尽职调查”。这是防止洗钱的一项重要规定。",
+      "en": "When a bank opens an account or handles business for a customer, it first needs to understand who the customer is and where the money comes from. This is called \"customer due diligence\". It is an important rule for preventing money laundering."
+    },
+    {
+      "zh": "据移动支付网12月17日报道的统计，今年11月，监管部门因为这类问题给20家银行开出了26张罚单，比10月的17张多了9张。",
+      "en": "According to statistics reported by Mpaypass on December 17, this November regulators issued 26 penalty notices to 20 banks over this kind of problem, 9 more than the 17 in October."
+    },
+    {
+      "zh": "在这26张罚单里，国有大银行有9张。其中邮储银行最多，有5张；中国银行有3张，建设银行有1张。另外，股份制银行和城市商业银行各有3张，农村商业银行有8张，农村信用社有3张。",
+      "en": "Of these 26 penalty notices, large state-owned banks received 9. Among them, Postal Savings Bank of China had the most, with 5; Bank of China had 3 and China Construction Bank had 1. In addition, joint-stock banks and city commercial banks each had 3, rural commercial banks had 8, and rural credit cooperatives had 3."
+    },
+    {
+      "zh": "还有3家银行受到了“双罚”，也就是银行和员工都被罚款。宁波银行深圳分行被罚约1745万元，贵阳银行被罚约228万元，广发银行贵阳分行被罚约188万元。这3张罚单都是在11月27日公布的。",
+      "en": "Three banks also received a \"double penalty\", meaning both the bank and its staff were fined. Bank of Ningbo's Shenzhen branch was fined about 17.45 million yuan, Bank of Guiyang about 2.28 million yuan, and China Guangfa Bank's Guiyang branch about 1.88 million yuan. All three penalty notices were published on November 27."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/17142311.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "罚",
+      "pinyin": "fá",
+      "en": "to fine; to punish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "en": "account",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; banking services",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "尽职调查",
+      "pinyin": "jìnzhí diàochá",
+      "en": "due diligence",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "防止",
+      "pinyin": "fángzhǐ",
+      "en": "to prevent",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "洗钱",
+      "pinyin": "xǐqián",
+      "en": "money laundering; to launder money",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "项",
+      "pinyin": "xiàng",
+      "en": "(measure word for rules, items)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "移动支付网",
+      "pinyin": "Yídòng Zhīfù Wǎng",
+      "en": "Mpaypass (China Mobile Payment Network)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "统计",
+      "pinyin": "tǒngjì",
+      "en": "statistics; to count",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "监管部门",
+      "pinyin": "jiānguǎn bùmén",
+      "en": "regulators; regulatory authorities",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "类",
+      "pinyin": "lèi",
+      "en": "kind; type",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "罚单",
+      "pinyin": "fádān",
+      "en": "penalty notice; fine",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "国有",
+      "pinyin": "guóyǒu",
+      "en": "state-owned",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "邮储银行",
+      "pinyin": "Yóuchǔ Yínháng",
+      "en": "Postal Savings Bank of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国银行",
+      "pinyin": "Zhōngguó Yínháng",
+      "en": "Bank of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "建设银行",
+      "pinyin": "Jiànshè Yínháng",
+      "en": "China Construction Bank (CCB)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股份制银行",
+      "pinyin": "gǔfènzhì yínháng",
+      "en": "joint-stock bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "城市商业银行",
+      "pinyin": "chéngshì shāngyè yínháng",
+      "en": "city commercial bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "农村商业银行",
+      "pinyin": "nóngcūn shāngyè yínháng",
+      "en": "rural commercial bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "农村信用社",
+      "pinyin": "nóngcūn xìnyòngshè",
+      "en": "rural credit cooperative",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "双罚",
+      "pinyin": "shuāngfá",
+      "en": "\"double penalty\" (both the bank and responsible staff are punished)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "也就是",
+      "pinyin": "yě jiù shì",
+      "en": "that is; namely",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "staff; employee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "罚款",
+      "pinyin": "fákuǎn",
+      "en": "to fine; a fine",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "宁波银行",
+      "pinyin": "Níngbō Yínháng",
+      "en": "Bank of Ningbo",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分行",
+      "pinyin": "fēnháng",
+      "en": "branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "en": "about; approximately",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "贵阳银行",
+      "pinyin": "Guìyáng Yínháng",
+      "en": "Bank of Guiyang",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "广发银行",
+      "pinyin": "Guǎngfā Yínháng",
+      "en": "China Guangfa Bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for banks, companies)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because of"
+    },
+    {
+      "w": "没",
+      "py": "méi",
+      "en": "not"
+    },
+    {
+      "w": "做好",
+      "py": "zuòhǎo",
+      "en": "to do well"
+    },
+    {
+      "w": "了解",
+      "py": "liǎojiě",
+      "en": "to know; to understand"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(passive marker)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle for a completed action)"
+    },
+    {
+      "w": "次",
+      "py": "cì",
+      "en": "times"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "when; at; in"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "for; to"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to open"
+    },
+    {
+      "w": "办",
+      "py": "bàn",
+      "en": "to handle"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(modifying particle)"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "需要",
+      "py": "xūyào",
+      "en": "to need"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "谁",
+      "py": "shéi",
+      "en": "who"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "哪里",
+      "py": "nǎlǐ",
+      "en": "where"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "to come"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to be called"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "重要",
+      "py": "zhòngyào",
+      "en": "important"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "开出",
+      "py": "kāichū",
+      "en": "to issue (a ticket or notice)"
+    },
+    {
+      "w": "张",
+      "py": "zhāng",
+      "en": "(measure word for tickets, notices)"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; among"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "the most"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "各",
+      "py": "gè",
+      "en": "each"
+    },
+    {
+      "w": "还有",
+      "py": "hái yǒu",
+      "en": "also; there were also"
+    },
+    {
+      "w": "受到",
+      "py": "shòudào",
+      "en": "to receive"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "both; all"
+    },
+    {
+      "w": "深圳",
+      "py": "Shēnzhèn",
+      "en": "Shenzhen"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "贵阳",
+      "py": "Guìyáng",
+      "en": "Guiyang"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "罚单",
+      "pinyin": "fádān",
+      "pos": "noun",
+      "en": "penalty notice; fine; ticket",
+      "note": "Common collocations: 开出罚单 (issue a penalty), 收到罚单 (receive a fine), 监管罚单 (regulatory penalty), 停车罚单 (parking ticket). Measure word: 张.",
+      "examples": [
+        {
+          "zh": "监管部门这个月给三家银行开出了罚单。",
+          "py": "Jiānguǎn bùmén zhège yuè gěi sān jiā yínháng kāichūle fádān.",
+          "en": "Regulators issued penalty notices to three banks this month."
+        },
+        {
+          "zh": "他把车停错了地方，收到了一张罚单。",
+          "py": "Tā bǎ chē tíngcuòle dìfang, shōudàole yì zhāng fádān.",
+          "en": "He parked his car in the wrong place and got a ticket."
+        },
+        {
+          "zh": "我们把每个月的罚单数量做成了一张图表。",
+          "py": "Wǒmen bǎ měi gè yuè de fádān shùliàng zuòchéngle yì zhāng túbiǎo.",
+          "en": "We turned the number of penalty notices each month into a chart."
+        }
+      ]
+    },
+    {
+      "hanzi": "尽职调查",
+      "pinyin": "jìnzhí diàochá",
+      "pos": "noun / verb",
+      "en": "due diligence",
+      "note": "Used in banking (客户尽职调查, know-your-customer checks) and in investment (做尽职调查 before a deal); often shortened to 尽调.",
+      "examples": [
+        {
+          "zh": "银行开户以前，要对客户做尽职调查。",
+          "py": "Yínháng kāihù yǐqián, yào duì kèhù zuò jìnzhí diàochá.",
+          "en": "Before opening an account, a bank must do due diligence on the customer."
+        },
+        {
+          "zh": "买二手房以前，最好也做一点“尽职调查”。",
+          "py": "Mǎi èrshǒufáng yǐqián, zuìhǎo yě zuò yìdiǎn \"jìnzhí diàochá\".",
+          "en": "Before buying a second-hand flat, it's best to do a little \"due diligence\" too."
+        },
+        {
+          "zh": "公司投资以前，团队花了两个月做尽职调查。",
+          "py": "Gōngsī tóuzī yǐqián, tuánduì huāle liǎng gè yuè zuò jìnzhí diàochá.",
+          "en": "Before the company invested, the team spent two months on due diligence."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "date": "2026-12-18",
+  "category": "fintech",
+  "title_zh": "国际航协说：2027年，中国机票结算系统预计可以用数字人民币",
+  "title_en": "IATA says China's air ticket settlement system is expected to accept the digital yuan in 2027",
+  "paragraphs": [
+    {
+      "zh": "BSP是国际航空运输协会（国际航协）的一个结算系统。航空公司和卖机票的代理人通过它算清楚彼此要付多少钱。数字人民币是中国人民银行发行的数字形式的人民币。",
+      "en": "BSP is a settlement system of the International Air Transport Association (IATA). Airlines and the agents who sell air tickets use it to work out how much they need to pay each other. The digital yuan is a digital form of the renminbi issued by the People's Bank of China."
+    },
+    {
+      "zh": "据移动支付网12月17日报道，国际航协负责北亚区的副总裁解兴权在接受采访时表示，数字人民币预计在2027年正式进入中国BSP。他还说，现在有8家中国航空公司在测试一种新的卖票方式，叫“报价与订单”。",
+      "en": "According to a Mpaypass report on December 17, Xie Xingquan, IATA's vice president for North Asia, said in an interview that the digital yuan is expected to officially join China's BSP in 2027. He also said that 8 Chinese airlines are now testing a new way of selling tickets called \"Offers and Orders\"."
+    },
+    {
+      "zh": "这件事以前已经有过一些准备。国际航协在2024年10月说，要在它的结算系统里使用数字货币，第一种就是数字人民币。到了那年12月，中国BSP用数字人民币的试运行就完成了。这样，在国际航协的所有市场中，中国是第一个可以用央行数字货币来结算的。2025年5月，南方航空也完成了用数字人民币结算的试运行。",
+      "en": "There has already been some preparation for this. In October 2024, IATA said it would use digital currency in its settlement system, and the first one would be the digital yuan. By December that year, China's BSP had finished a trial run using the digital yuan. This made China the first of all IATA's markets able to settle with a central bank digital currency. In May 2025, China Southern Airlines also finished a trial run of settling with the digital yuan."
+    },
+    {
+      "zh": "移动支付网也提到，“2027年”这个时间目前来自媒体采访，还没有官方的正式消息。",
+      "en": "Mpaypass also noted that the \"2027\" date currently comes from a media interview, and there is no formal official announcement yet."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/17175232.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "国际航协",
+      "pinyin": "Guójì Hángxié",
+      "en": "IATA (International Air Transport Association, short name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "结算",
+      "pinyin": "jiésuàn",
+      "en": "settlement; to settle (accounts)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "预计",
+      "pinyin": "yùjì",
+      "en": "to be expected; to estimate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "数字人民币",
+      "pinyin": "shùzì rénmínbì",
+      "en": "digital yuan (e-CNY)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "国际航空运输协会",
+      "pinyin": "Guójì Hángkōng Yùnshū Xiéhuì",
+      "en": "International Air Transport Association (IATA)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "航空公司",
+      "pinyin": "hángkōng gōngsī",
+      "en": "airline",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "代理人",
+      "pinyin": "dàilǐrén",
+      "en": "agent",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "彼此",
+      "pinyin": "bǐcǐ",
+      "en": "each other",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发行",
+      "pinyin": "fāxíng",
+      "en": "to issue (currency)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "形式",
+      "pinyin": "xíngshì",
+      "en": "form",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "移动支付网",
+      "pinyin": "Yídòng Zhīfù Wǎng",
+      "en": "Mpaypass (China Mobile Payment Network)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "北亚区",
+      "pinyin": "Běi Yà qū",
+      "en": "North Asia region",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "副总裁",
+      "pinyin": "fù zǒngcái",
+      "en": "vice president (of a company or organisation)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "解兴权",
+      "pinyin": "Xiè Xīngquán",
+      "en": "Xie Xingquan (a person's name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "采访",
+      "pinyin": "cǎifǎng",
+      "en": "interview; to interview",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "测试",
+      "pinyin": "cèshì",
+      "en": "to test; test",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāngshì",
+      "en": "way; method",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报价",
+      "pinyin": "bàojià",
+      "en": "price offer; quotation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "订单",
+      "pinyin": "dìngdān",
+      "en": "order (for goods or services)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "数字货币",
+      "pinyin": "shùzì huòbì",
+      "en": "digital currency",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "试运行",
+      "pinyin": "shìyùnxíng",
+      "en": "trial run",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "央行",
+      "pinyin": "yāngháng",
+      "en": "central bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "南方航空",
+      "pinyin": "Nánfāng Hángkōng",
+      "en": "China Southern Airlines",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "提到",
+      "pinyin": "tídào",
+      "en": "to mention",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "目前",
+      "pinyin": "mùqián",
+      "en": "at present; currently",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "媒体",
+      "pinyin": "méitǐ",
+      "en": "media",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "官方",
+      "pinyin": "guānfāng",
+      "en": "official",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "机票",
+      "py": "jīpiào",
+      "en": "air ticket"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; to be able to"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(modifying particle)"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "a; one"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "through; by means of"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "算",
+      "py": "suàn",
+      "en": "to calculate; to work out"
+    },
+    {
+      "w": "清楚",
+      "py": "qīngchu",
+      "en": "clear; clearly"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to need to; will"
+    },
+    {
+      "w": "付",
+      "py": "fù",
+      "en": "to pay"
+    },
+    {
+      "w": "多少",
+      "py": "duōshao",
+      "en": "how much"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "digital; number"
+    },
+    {
+      "w": "人民币",
+      "py": "rénmínbì",
+      "en": "renminbi (Chinese yuan)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "负责",
+      "py": "fùzé",
+      "en": "to be in charge of"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in; (in the middle of doing)"
+    },
+    {
+      "w": "接受",
+      "py": "jiēshòu",
+      "en": "to accept; to take (an interview)"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "正式",
+      "py": "zhèngshì",
+      "en": "officially; formal"
+    },
+    {
+      "w": "进入",
+      "py": "jìnrù",
+      "en": "to enter; to join"
+    },
+    {
+      "w": "他",
+      "py": "tā",
+      "en": "he"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "there are; to have"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "一种",
+      "py": "yì zhǒng",
+      "en": "a kind of"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "票",
+      "py": "piào",
+      "en": "ticket"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to be called"
+    },
+    {
+      "w": "与",
+      "py": "yǔ",
+      "en": "and"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "件",
+      "py": "jiàn",
+      "en": "(measure word for matters)"
+    },
+    {
+      "w": "事",
+      "py": "shì",
+      "en": "matter; thing"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "过",
+      "py": "guo",
+      "en": "(particle for past experience)"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "准备",
+      "py": "zhǔnbèi",
+      "en": "preparation; to prepare"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "就是",
+      "py": "jiù shì",
+      "en": "is exactly; is"
+    },
+    {
+      "w": "完成",
+      "py": "wánchéng",
+      "en": "to complete; to finish"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle for a completed action)"
+    },
+    {
+      "w": "这样",
+      "py": "zhèyàng",
+      "en": "in this way; so"
+    },
+    {
+      "w": "所有",
+      "py": "suǒyǒu",
+      "en": "all"
+    },
+    {
+      "w": "中",
+      "py": "zhōng",
+      "en": "among; in"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "to (do something)"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time; date"
+    },
+    {
+      "w": "来自",
+      "py": "láizì",
+      "en": "to come from"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "there is not"
+    },
+    {
+      "w": "消息",
+      "py": "xiāoxi",
+      "en": "news; announcement"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to reach; by (a time)"
+    },
+    {
+      "w": "那",
+      "py": "nà",
+      "en": "that"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "already; then"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "数字人民币",
+      "pinyin": "shùzì rénmínbì",
+      "pos": "noun",
+      "en": "digital yuan (e-CNY)",
+      "note": "China's central bank digital currency. Common collocations: 数字人民币钱包 (e-CNY wallet), 用数字人民币支付 (pay with e-CNY), 数字人民币试点 (e-CNY pilot).",
+      "examples": [
+        {
+          "zh": "越来越多的商店可以用数字人民币付款。",
+          "py": "Yuè lái yuè duō de shāngdiàn kěyǐ yòng shùzì rénmínbì fùkuǎn.",
+          "en": "More and more shops accept payment in digital yuan."
+        },
+        {
+          "zh": "我在手机上开了一个数字人民币钱包。",
+          "py": "Wǒ zài shǒujī shang kāile yí gè shùzì rénmínbì qiánbāo.",
+          "en": "I opened a digital yuan wallet on my phone."
+        },
+        {
+          "zh": "我们每周分析一次数字人民币的交易数据。",
+          "py": "Wǒmen měi zhōu fēnxī yí cì shùzì rénmínbì de jiāoyì shùjù.",
+          "en": "We analyse digital yuan transaction data once a week."
+        }
+      ]
+    },
+    {
+      "hanzi": "结算",
+      "pinyin": "jiésuàn",
+      "pos": "verb / noun",
+      "en": "to settle (accounts); settlement",
+      "note": "Common collocations: 结算系统 (settlement system), 跨境结算 (cross-border settlement), 用人民币结算 (settle in renminbi), 月底结算 (settle at month-end).",
+      "examples": [
+        {
+          "zh": "越来越多的企业用人民币做跨境结算。",
+          "py": "Yuè lái yuè duō de qǐyè yòng rénmínbì zuò kuàjìng jiésuàn.",
+          "en": "More and more companies use renminbi for cross-border settlement."
+        },
+        {
+          "zh": "饭店每天晚上十点结算当天的收入。",
+          "py": "Fàndiàn měitiān wǎnshang shí diǎn jiésuàn dàngtiān de shōurù.",
+          "en": "The restaurant settles the day's income at ten every night."
+        },
+        {
+          "zh": "新的结算系统上线以后，钱到账的时间短了很多。",
+          "py": "Xīn de jiésuàn xìtǒng shàngxiàn yǐhòu, qián dàozhàng de shíjiān duǎnle hěn duō.",
+          "en": "After the new settlement system went live, money arrives much faster."
+        }
+      ]
+    }
+  ]
+}
