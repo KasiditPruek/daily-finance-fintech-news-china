@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-19",
+  "category": "finance",
+  "title_zh": "证监会准备对天普股份等罚款3.9亿元",
+  "title_en": "CSRC plans to fine Tianpu and others 390 million yuan",
+  "paragraphs": [
+    {
+      "zh": "12月18日，中国证监会公布，准备对天普股份和有关的公司、个人一共罚款3.9亿元，这里面也包括要没收的钱。天普股份是一家在上海证券交易所上市的公司，股票代码是605255。",
+      "en": "On December 18, the China Securities Regulatory Commission (CSRC) announced that it plans to fine Tianpu Co. and related companies and individuals a total of 390 million yuan, which also includes money to be confiscated. Tianpu is a company listed on the Shanghai Stock Exchange, with the stock code 605255."
+    },
+    {
+      "zh": "证监会说，这件事主要有三个问题。第一，芯片公司中昊芯英买下了天普股份的控制权，但它把自己的收入和利润说得比实际多很多，所以它在收购时交的报告有严重的假内容。第二，天普股份等没有按规定说清楚，换了控制人以后，公司原来的资产、业务和员工要怎么安排。第三，有人提前知道内部消息，买卖股票赚了很多钱，这就是“内幕交易”。",
+      "en": "The CSRC said there were three main problems in this case. First, the chip company Zhonghao Xinying bought control of Tianpu, but it reported its own revenue and profit as much higher than they really were, so the report it handed in for the acquisition contained seriously false content. Second, Tianpu and others did not clearly explain, as the rules require, how the company's original assets, business and staff would be arranged after the change of controller. Third, some people learned inside information in advance and made a lot of money buying and selling the stock; this is \"insider trading\"."
+    },
+    {
+      "zh": "证监会要求改正这次收购。在改正以前，中昊芯英和跟它一致行动的人不能行使投票权。可能涉及犯罪的问题，已经交给公安机关处理。",
+      "en": "The CSRC ordered the acquisition to be corrected. Until it is corrected, Zhonghao Xinying and the people acting in concert with it cannot use their voting rights. Problems that may involve crimes have already been handed to the police to deal with."
+    },
+    {
+      "zh": "12月11日，证监会已经对天普股份董事长杨龚轶凡、中昊芯英和原实际控制人尤建义立案调查。证监会还表示，会有专门的机构帮助受到损失的投资者要求赔偿。",
+      "en": "On December 11, the CSRC had already opened an investigation into Tianpu's chairman Yang Gongyifan, Zhonghao Xinying and former actual controller Qiu Jianyi. The CSRC also said that a special organisation will help investors who suffered losses to ask for compensation."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103497520.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "证监会",
+      "pinyin": "Zhèngjiānhuì",
+      "en": "China Securities Regulatory Commission (CSRC)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "天普股份",
+      "pinyin": "Tiānpǔ Gǔfèn",
+      "en": "Tianpu Co. (a listed Chinese company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "罚款",
+      "pinyin": "fákuǎn",
+      "en": "to fine; a fine",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亿元",
+      "pinyin": "yì yuán",
+      "en": "hundred million yuan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "en": "related; relevant",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "包括",
+      "pinyin": "bāokuò",
+      "en": "to include",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "没收",
+      "pinyin": "mòshōu",
+      "en": "to confiscate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "上海证券交易所",
+      "pinyin": "Shànghǎi Zhèngquàn Jiāoyìsuǒ",
+      "en": "Shanghai Stock Exchange",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "en": "to be listed (on a stock exchange)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; share",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "代码",
+      "pinyin": "dàimǎ",
+      "en": "code",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "芯片",
+      "pinyin": "xīnpiàn",
+      "en": "(computer) chip",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中昊芯英",
+      "pinyin": "Zhōnghào Xīnyīng",
+      "en": "Zhonghao Xinying (a Chinese chip company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "控制权",
+      "pinyin": "kòngzhìquán",
+      "en": "control (of a company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "利润",
+      "pinyin": "lìrùn",
+      "en": "profit",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "收购",
+      "pinyin": "shōugòu",
+      "en": "to acquire; acquisition",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "报告",
+      "pinyin": "bàogào",
+      "en": "report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "控制人",
+      "pinyin": "kòngzhìrén",
+      "en": "controller (of a company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "资产",
+      "pinyin": "zīchǎn",
+      "en": "assets",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; operations",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "staff; employee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "内部",
+      "pinyin": "nèibù",
+      "en": "internal; inside",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "买卖",
+      "pinyin": "mǎimài",
+      "en": "to buy and sell; trade",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "内幕交易",
+      "pinyin": "nèimù jiāoyì",
+      "en": "insider trading",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "改正",
+      "pinyin": "gǎizhèng",
+      "en": "to correct",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "一致行动",
+      "pinyin": "yízhì xíngdòng",
+      "en": "acting in concert",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "行使",
+      "pinyin": "xíngshǐ",
+      "en": "to exercise (a right)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "投票权",
+      "pinyin": "tóupiàoquán",
+      "en": "voting rights",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "涉及",
+      "pinyin": "shèjí",
+      "en": "to involve",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "犯罪",
+      "pinyin": "fànzuì",
+      "en": "crime; to commit a crime",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "公安机关",
+      "pinyin": "gōng'ān jīguān",
+      "en": "public security organs; the police",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔlǐ",
+      "en": "to handle; to deal with",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "董事长",
+      "pinyin": "dǒngshìzhǎng",
+      "en": "chairman (of the board)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "杨龚轶凡",
+      "pinyin": "Yáng Gōng Yìfán",
+      "en": "Yang Gongyifan (a person's name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "实际控制人",
+      "pinyin": "shíjì kòngzhìrén",
+      "en": "actual controller",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "尤建义",
+      "pinyin": "Yóu Jiànyì",
+      "en": "Qiu Jianyi (a person's name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "立案调查",
+      "pinyin": "lì'àn diàochá",
+      "en": "to open a case and investigate",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "en": "organisation; institution",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "损失",
+      "pinyin": "sǔnshī",
+      "en": "loss; to lose",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投资者",
+      "pinyin": "tóuzīzhě",
+      "en": "investor",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "赔偿",
+      "pinyin": "péicháng",
+      "en": "compensation; to compensate",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "准备",
+      "py": "zhǔnbèi",
+      "en": "to plan to; to prepare"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "to; towards"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and others; etc."
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "这里面",
+      "py": "zhè lǐmiàn",
+      "en": "in this; among this"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to be going to; must"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "a (company)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "这件事",
+      "py": "zhè jiàn shì",
+      "en": "this matter"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main; mainly"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "三个",
+      "py": "sān gè",
+      "en": "three"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "买下",
+      "py": "mǎixià",
+      "en": "to buy (up)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action particle)"
+    },
+    {
+      "w": "但",
+      "py": "dàn",
+      "en": "but"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(object marker)"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; its own"
+    },
+    {
+      "w": "收入",
+      "py": "shōurù",
+      "en": "revenue; income"
+    },
+    {
+      "w": "说得",
+      "py": "shuō de",
+      "en": "to describe as; to say (that it is)"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than"
+    },
+    {
+      "w": "实际",
+      "py": "shíjì",
+      "en": "reality; actual"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "a lot; many"
+    },
+    {
+      "w": "所以",
+      "py": "suǒyǐ",
+      "en": "so; therefore"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when; at the time of"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to hand in"
+    },
+    {
+      "w": "严重",
+      "py": "yánzhòng",
+      "en": "serious"
+    },
+    {
+      "w": "假",
+      "py": "jiǎ",
+      "en": "false; fake"
+    },
+    {
+      "w": "内容",
+      "py": "nèiróng",
+      "en": "content"
+    },
+    {
+      "w": "第二",
+      "py": "dì-èr",
+      "en": "second"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "did not"
+    },
+    {
+      "w": "按",
+      "py": "àn",
+      "en": "according to"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "说清楚",
+      "py": "shuō qīngchu",
+      "en": "to explain clearly"
+    },
+    {
+      "w": "换",
+      "py": "huàn",
+      "en": "to change"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after"
+    },
+    {
+      "w": "原来",
+      "py": "yuánlái",
+      "en": "original"
+    },
+    {
+      "w": "怎么",
+      "py": "zěnme",
+      "en": "how"
+    },
+    {
+      "w": "安排",
+      "py": "ānpái",
+      "en": "to arrange"
+    },
+    {
+      "w": "第三",
+      "py": "dì-sān",
+      "en": "third"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; people"
+    },
+    {
+      "w": "提前",
+      "py": "tíqián",
+      "en": "in advance"
+    },
+    {
+      "w": "知道",
+      "py": "zhīdào",
+      "en": "to know"
+    },
+    {
+      "w": "消息",
+      "py": "xiāoxi",
+      "en": "information; news"
+    },
+    {
+      "w": "赚",
+      "py": "zhuàn",
+      "en": "to earn"
+    },
+    {
+      "w": "这就是",
+      "py": "zhè jiù shì",
+      "en": "this is exactly"
+    },
+    {
+      "w": "要求",
+      "py": "yāoqiú",
+      "en": "to require; to ask for"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this (time)"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "跟",
+      "py": "gēn",
+      "en": "with"
+    },
+    {
+      "w": "不能",
+      "py": "bù néng",
+      "en": "cannot"
+    },
+    {
+      "w": "可能",
+      "py": "kěnéng",
+      "en": "may; possibly"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "交给",
+      "py": "jiāo gěi",
+      "en": "to hand over to"
+    },
+    {
+      "w": "原",
+      "py": "yuán",
+      "en": "former"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; in addition"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "专门",
+      "py": "zhuānmén",
+      "en": "special; specialised"
+    },
+    {
+      "w": "帮助",
+      "py": "bāngzhù",
+      "en": "to help"
+    },
+    {
+      "w": "受到",
+      "py": "shòudào",
+      "en": "to suffer; to receive"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "罚款",
+      "pinyin": "fákuǎn",
+      "pos": "verb / noun",
+      "en": "to fine; a fine",
+      "note": "Common collocations: 罚款100万元 (fine of 1 million yuan), 被罚款 (be fined), 交罚款 (pay a fine), 罚款金额 (amount of the fine).",
+      "examples": [
+        {
+          "zh": "这家公司因为数据造假被罚款2000万元。",
+          "py": "Zhè jiā gōngsī yīnwèi shùjù zàojiǎ bèi fákuǎn liǎngqiān wàn yuán.",
+          "en": "This company was fined 20 million yuan for faking data."
+        },
+        {
+          "zh": "他在路边乱停车，被罚款了200块。",
+          "py": "Tā zài lùbiān luàn tíngchē, bèi fákuǎn le èrbǎi kuài.",
+          "en": "He parked carelessly by the road and was fined 200 yuan."
+        },
+        {
+          "zh": "我们把今年所有的罚款金额做成了一张表。",
+          "py": "Wǒmen bǎ jīnnián suǒyǒu de fákuǎn jīn'é zuòchéng le yì zhāng biǎo.",
+          "en": "We put the amounts of all this year's fines into one table."
+        }
+      ]
+    },
+    {
+      "hanzi": "内幕交易",
+      "pinyin": "nèimù jiāoyì",
+      "pos": "noun",
+      "en": "insider trading",
+      "note": "Used for buying or selling stock with secret inside information. Collocations: 涉嫌内幕交易 (suspected of insider trading), 打击内幕交易 (crack down on insider trading).",
+      "examples": [
+        {
+          "zh": "证监会正在调查一起内幕交易案。",
+          "py": "Zhèngjiānhuì zhèngzài diàochá yì qǐ nèimù jiāoyì àn.",
+          "en": "The CSRC is investigating an insider trading case."
+        },
+        {
+          "zh": "公司规定员工不能参与内幕交易。",
+          "py": "Gōngsī guīdìng yuángōng bù néng cānyù nèimù jiāoyì.",
+          "en": "The company rules say staff must not take part in insider trading."
+        },
+        {
+          "zh": "我朋友说，知道内部消息再去买股票就是内幕交易，是违法的。",
+          "py": "Wǒ péngyou shuō, zhīdào nèibù xiāoxi zài qù mǎi gǔpiào jiù shì nèimù jiāoyì, shì wéifǎ de.",
+          "en": "My friend says buying stock after learning inside information is insider trading, and it's illegal."
+        }
+      ]
+    }
+  ]
+}

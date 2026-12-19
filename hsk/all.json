@@ -420,6 +420,426 @@
      "en": "This thing is really fun."
     }
    ]
+  },
+  {
+   "n": 21,
+   "hanzi": "后",
+   "pinyin": "hòu",
+   "en": "after; later; behind",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "下课后我们去喝茶吧。",
+     "py": "Xiàkè hòu wǒmen qù hē chá ba.",
+     "en": "Let's go and drink tea after class."
+    },
+    {
+     "zh": "房子后有很多树。",
+     "py": "Fángzi hòu yǒu hěn duō shù.",
+     "en": "There are many trees behind the house."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "en": "train",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "我坐火车去上海。",
+     "py": "Wǒ zuò huǒchē qù Shànghǎi.",
+     "en": "I'm going to Shanghai by train."
+    },
+    {
+     "zh": "火车几点开？",
+     "py": "Huǒchē jǐ diǎn kāi?",
+     "en": "What time does the train leave?"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "hanzi": "家人",
+   "pinyin": "jiārén",
+   "en": "family member",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "我的家人都在北京。",
+     "py": "Wǒ de jiārén dōu zài Běijīng.",
+     "en": "My family are all in Beijing."
+    },
+    {
+     "zh": "他很爱他的家人。",
+     "py": "Tā hěn ài tā de jiārén.",
+     "en": "He loves his family very much."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "en": "to meet; to see; to appear (to be sth)",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "我们明天见。",
+     "py": "Wǒmen míngtiān jiàn.",
+     "en": "See you tomorrow."
+    },
+    {
+     "zh": "我昨天见了一个老朋友。",
+     "py": "Wǒ zuótiān jiàn le yí gè lǎo péngyou.",
+     "en": "Yesterday I met an old friend."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "hanzi": "今年",
+   "pinyin": "jīnnián",
+   "en": "this year",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "今年我想去中国学习。",
+     "py": "Jīnnián wǒ xiǎng qù Zhōngguó xuéxí.",
+     "en": "This year I want to go to China to study."
+    },
+    {
+     "zh": "我女儿今年六岁。",
+     "py": "Wǒ nǚ'ér jīnnián liù suì.",
+     "en": "My daughter is six this year."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "hanzi": "开车",
+   "pinyin": "kāichē",
+   "en": "to drive (a car)",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "我爸爸每天开车上班。",
+     "py": "Wǒ bàba měitiān kāichē shàngbān.",
+     "en": "My dad drives to work every day."
+    },
+    {
+     "zh": "你会开车吗？",
+     "py": "Nǐ huì kāichē ma?",
+     "en": "Can you drive?"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "hanzi": "看病",
+   "pinyin": "kànbìng",
+   "en": "to visit a doctor; to see a patient",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "我明天去医院看病。",
+     "py": "Wǒ míngtiān qù yīyuàn kànbìng.",
+     "en": "Tomorrow I'm going to the hospital to see a doctor."
+    },
+    {
+     "zh": "医生正在给他看病。",
+     "py": "Yīshēng zhèngzài gěi tā kànbìng.",
+     "en": "The doctor is examining him right now."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "hanzi": "没事",
+   "pinyin": "méishì",
+   "en": "to be all right (out of danger or trouble); it's nothing; never mind",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "我没事，谢谢你。",
+     "py": "Wǒ méishì, xièxie nǐ.",
+     "en": "I'm fine, thank you."
+    },
+    {
+     "zh": "你今天下午没事吧？",
+     "py": "Nǐ jīntiān xiàwǔ méishì ba?",
+     "en": "You're free this afternoon, aren't you?"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "hanzi": "们",
+   "pinyin": "men",
+   "en": "(after pronouns or people words) plural",
+   "pos": "suffix",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "同学们，请坐。",
+     "py": "Tóngxuémen, qǐng zuò.",
+     "en": "Students, please sit down."
+    },
+    {
+     "zh": "老师们都很喜欢她。",
+     "py": "Lǎoshīmen dōu hěn xǐhuan tā.",
+     "en": "The teachers all like her very much."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "hanzi": "明年",
+   "pinyin": "míngnián",
+   "en": "next year",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "我明年去中国。",
+     "py": "Wǒ míngnián qù Zhōngguó.",
+     "en": "I'm going to China next year."
+    },
+    {
+     "zh": "明年我儿子就上学了。",
+     "py": "Míngnián wǒ érzi jiù shàngxué le.",
+     "en": "Next year my son will start school."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "hanzi": "哪个",
+   "pinyin": "nǎge",
+   "en": "which (one)",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "你喜欢哪个杯子？",
+     "py": "Nǐ xǐhuan nǎge bēizi?",
+     "en": "Which cup do you like?"
+    },
+    {
+     "zh": "哪个是你的书？",
+     "py": "Nǎge shì nǐ de shū?",
+     "en": "Which one is your book?"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "hanzi": "哪里",
+   "pinyin": "nǎlǐ",
+   "en": "where?; somewhere; anywhere",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "你家在哪里？",
+     "py": "Nǐ jiā zài nǎlǐ?",
+     "en": "Where is your home?"
+    },
+    {
+     "zh": "你想去哪里？",
+     "py": "Nǐ xiǎng qù nǎlǐ?",
+     "en": "Where do you want to go?"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "hanzi": "哪些",
+   "pinyin": "nǎxiē",
+   "en": "which ones?; who?; what?",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "你去过哪些地方？",
+     "py": "Nǐ qùguo nǎxiē dìfang?",
+     "en": "Which places have you been to?"
+    },
+    {
+     "zh": "哪些书是你的？",
+     "py": "Nǎxiē shū shì nǐ de?",
+     "en": "Which books are yours?"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "hanzi": "那边",
+   "pinyin": "nàbiān",
+   "en": "over there; yonder",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "商店在那边。",
+     "py": "Shāngdiàn zài nàbiān.",
+     "en": "The shop is over there."
+    },
+    {
+     "zh": "那边的人很多。",
+     "py": "Nàbiān de rén hěn duō.",
+     "en": "There are a lot of people over there."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "hanzi": "那个",
+   "pinyin": "nàge",
+   "en": "that; that one",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "那个人是我的老师。",
+     "py": "Nàge rén shì wǒ de lǎoshī.",
+     "en": "That person is my teacher."
+    },
+    {
+     "zh": "我想买那个。",
+     "py": "Wǒ xiǎng mǎi nàge.",
+     "en": "I want to buy that one."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "hanzi": "那里",
+   "pinyin": "nàlǐ",
+   "en": "there; that place",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "我没去过那里。",
+     "py": "Wǒ méi qùguo nàlǐ.",
+     "en": "I have never been there."
+    },
+    {
+     "zh": "那里的天气很好。",
+     "py": "Nàlǐ de tiānqì hěn hǎo.",
+     "en": "The weather there is very good."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "hanzi": "那些",
+   "pinyin": "nàxiē",
+   "en": "those",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "那些学生都很高兴。",
+     "py": "Nàxiē xuésheng dōu hěn gāoxìng.",
+     "en": "Those students are all very happy."
+    },
+    {
+     "zh": "那些苹果是谁的？",
+     "py": "Nàxiē píngguǒ shì shéi de?",
+     "en": "Whose apples are those?"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "hanzi": "男朋友",
+   "pinyin": "nánpéngyou",
+   "en": "boyfriend",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "她的男朋友是医生。",
+     "py": "Tā de nánpéngyou shì yīshēng.",
+     "en": "Her boyfriend is a doctor."
+    },
+    {
+     "zh": "我没有男朋友。",
+     "py": "Wǒ méiyǒu nánpéngyou.",
+     "en": "I don't have a boyfriend."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "hanzi": "你好",
+   "pinyin": "nǐ hǎo",
+   "en": "hello; hi",
+   "pos": "phrase",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "你好，我叫王明。",
+     "py": "Nǐ hǎo, wǒ jiào Wáng Míng.",
+     "en": "Hello, my name is Wang Ming."
+    },
+    {
+     "zh": "你好，请问你找谁？",
+     "py": "Nǐ hǎo, qǐngwèn nǐ zhǎo shéi?",
+     "en": "Hello, may I ask who you are looking for?"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "hanzi": "你们",
+   "pinyin": "nǐmen",
+   "en": "you (plural)",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-19",
+   "examples": [
+    {
+     "zh": "你们是哪国人？",
+     "py": "Nǐmen shì nǎ guó rén?",
+     "en": "Which country are you from?"
+    },
+    {
+     "zh": "我认识你们的老师。",
+     "py": "Wǒ rènshi nǐmen de lǎoshī.",
+     "en": "I know your teacher."
+    }
+   ]
   }
  ]
 }
