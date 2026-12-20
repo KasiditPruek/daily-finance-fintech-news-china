@@ -1,0 +1,775 @@
+{
+  "date": "2026-12-20",
+  "category": "finance",
+  "title_zh": "国务院开会，要求继续推进零基预算改革",
+  "title_en": "State Council meeting calls for zero-based budgeting reform to keep moving forward",
+  "paragraphs": [
+    {
+      "zh": "12月18日，李强总理主持了一次国务院常务会议。会上讨论了三件事，其中一件是怎样改革国家的预算管理制度。当天晚上，新华社公布了会议的内容。",
+      "en": "On December 18, Premier Li Qiang chaired an executive meeting of the State Council. Three matters were discussed at the meeting, and one of them was how to reform the country's budget management system. That evening, Xinhua published what the meeting covered."
+    },
+    {
+      "zh": "预算就是政府提前做好的收入和支出计划，说明一年里的钱从哪里来、花到哪里去。会议说，完善预算制度是财税改革里很重要的一部分。",
+      "en": "A budget is the government's plan for income and spending, made in advance. It shows where a year's money comes from and where it goes. The meeting said that improving the budget system is a very important part of fiscal and tax reform."
+    },
+    {
+      "zh": "会议提出，财政的钱要更好地统一安排，预算要编得更规范，执行时要更严格，也要更公开，接受大家的监督。会议还要求管好政府债务，先保证国家重要任务和老百姓基本生活需要的钱，也要让基层政府能按时发工资、保障居民基本生活、正常运转。",
+      "en": "The meeting said that fiscal money should be planned together in a better way, budgets should be drawn up in a more standard way, carried out more strictly, and made more open so that everyone can oversee them. The meeting also asked for good management of government debt, putting first the money needed for the country's important tasks and for ordinary people's basic living needs, and making sure local governments can pay salaries on time, protect residents' basic living and keep running normally."
+    },
+    {
+      "zh": "“零基预算”的意思是：每年做预算的时候，不按照去年的数字来定，而是根据实际需要重新计算。会议要求继续推进这项改革。据第一财经报道，在编2026年预算时，试点的中央部门已经有48家，大约占中央一级预算单位的三成。",
+      "en": "\"Zero-based budgeting\" means that each year, when a budget is made, it is not set according to last year's figures but worked out again based on real needs. The meeting asked for this reform to keep moving forward. According to Yicai, when the 2026 budget was drawn up, 48 central government departments were already in the pilot, about 30% of the first-level central budget units."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103497926.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "国务院",
+      "pinyin": "Guówùyuàn",
+      "en": "State Council (China's cabinet)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "推进",
+      "pinyin": "tuījìn",
+      "en": "to push forward; to advance",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "零基预算",
+      "pinyin": "língjī yùsuàn",
+      "en": "zero-based budgeting",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "改革",
+      "pinyin": "gǎigé",
+      "en": "reform; to reform",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "总理",
+      "pinyin": "zǒnglǐ",
+      "en": "premier; prime minister",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "主持",
+      "pinyin": "zhǔchí",
+      "en": "to chair (a meeting); to host",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "常务会议",
+      "pinyin": "chángwù huìyì",
+      "en": "executive meeting",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "预算",
+      "pinyin": "yùsuàn",
+      "en": "budget",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "制度",
+      "pinyin": "zhìdù",
+      "en": "system; institution",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "新华社",
+      "pinyin": "Xīnhuáshè",
+      "en": "Xinhua News Agency",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "en": "government",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支出",
+      "pinyin": "zhīchū",
+      "en": "spending; expenditure",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "完善",
+      "pinyin": "wánshàn",
+      "en": "to improve; to perfect; complete",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "财税",
+      "pinyin": "cáishuì",
+      "en": "finance and taxation",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "财政",
+      "pinyin": "cáizhèng",
+      "en": "public finance; fiscal",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "统一",
+      "pinyin": "tǒngyī",
+      "en": "to unify; unified; together",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "编",
+      "pinyin": "biān",
+      "en": "to draw up; to compile; to edit",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "规范",
+      "pinyin": "guīfàn",
+      "en": "standard; according to the rules",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "执行",
+      "pinyin": "zhíxíng",
+      "en": "to carry out; to implement",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "公开",
+      "pinyin": "gōngkāi",
+      "en": "open; public; to make public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "监督",
+      "pinyin": "jiāndū",
+      "en": "to supervise; oversight",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "债务",
+      "pinyin": "zhàiwù",
+      "en": "debt",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "老百姓",
+      "pinyin": "lǎobǎixìng",
+      "en": "ordinary people",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基本",
+      "pinyin": "jīběn",
+      "en": "basic",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基层",
+      "pinyin": "jīcéng",
+      "en": "grassroots; local level",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "保障",
+      "pinyin": "bǎozhàng",
+      "en": "to protect; to guarantee; security",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "居民",
+      "pinyin": "jūmín",
+      "en": "resident",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "运转",
+      "pinyin": "yùnzhuǎn",
+      "en": "to run; to operate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "计算",
+      "pinyin": "jìsuàn",
+      "en": "to calculate; to work out",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "试点",
+      "pinyin": "shìdiǎn",
+      "en": "pilot (project); trial",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中央",
+      "pinyin": "zhōngyāng",
+      "en": "central (government)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "占",
+      "pinyin": "zhàn",
+      "en": "to make up; to account for",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "单位",
+      "pinyin": "dānwèi",
+      "en": "unit; organisation",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "开会",
+      "py": "kāihuì",
+      "en": "to hold a meeting"
+    },
+    {
+      "w": "要求",
+      "py": "yāoqiú",
+      "en": "to require; to ask for"
+    },
+    {
+      "w": "继续",
+      "py": "jìxù",
+      "en": "to continue"
+    },
+    {
+      "w": "12",
+      "py": "shí'èr",
+      "en": "twelve"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "18",
+      "py": "shíbā",
+      "en": "eighteen"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "李强",
+      "py": "Lǐ Qiáng",
+      "en": "Li Qiang (Premier of China)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action)"
+    },
+    {
+      "w": "一次",
+      "py": "yí cì",
+      "en": "one time; once"
+    },
+    {
+      "w": "会上",
+      "py": "huì shang",
+      "en": "at the meeting"
+    },
+    {
+      "w": "讨论",
+      "py": "tǎolùn",
+      "en": "to discuss"
+    },
+    {
+      "w": "三件事",
+      "py": "sān jiàn shì",
+      "en": "three matters"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "一件",
+      "py": "yí jiàn",
+      "en": "one (matter)"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "怎样",
+      "py": "zěnyàng",
+      "en": "how"
+    },
+    {
+      "w": "国家",
+      "py": "guójiā",
+      "en": "country; state"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifier particle)"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "management"
+    },
+    {
+      "w": "当天",
+      "py": "dàngtiān",
+      "en": "that same day"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "会议",
+      "py": "huìyì",
+      "en": "meeting"
+    },
+    {
+      "w": "内容",
+      "py": "nèiróng",
+      "en": "content"
+    },
+    {
+      "w": "就是",
+      "py": "jiùshì",
+      "en": "is exactly; simply is"
+    },
+    {
+      "w": "提前",
+      "py": "tíqián",
+      "en": "in advance"
+    },
+    {
+      "w": "做好",
+      "py": "zuòhǎo",
+      "en": "to finish making; to do well"
+    },
+    {
+      "w": "收入",
+      "py": "shōurù",
+      "en": "income"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan"
+    },
+    {
+      "w": "说明",
+      "py": "shuōmíng",
+      "en": "to show; to explain"
+    },
+    {
+      "w": "一年",
+      "py": "yì nián",
+      "en": "one year"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "哪里",
+      "py": "nǎlǐ",
+      "en": "where"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "to come"
+    },
+    {
+      "w": "花",
+      "py": "huā",
+      "en": "to spend"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to"
+    },
+    {
+      "w": "去",
+      "py": "qù",
+      "en": "to go"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "重要",
+      "py": "zhòngyào",
+      "en": "important"
+    },
+    {
+      "w": "一部分",
+      "py": "yí bùfen",
+      "en": "a part"
+    },
+    {
+      "w": "提出",
+      "py": "tíchū",
+      "en": "to put forward"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "should; need to"
+    },
+    {
+      "w": "更好",
+      "py": "gèng hǎo",
+      "en": "better"
+    },
+    {
+      "w": "地",
+      "py": "de",
+      "en": "(adverb particle)"
+    },
+    {
+      "w": "安排",
+      "py": "ānpái",
+      "en": "to arrange; to plan"
+    },
+    {
+      "w": "得",
+      "py": "de",
+      "en": "(complement particle)"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when"
+    },
+    {
+      "w": "严格",
+      "py": "yángé",
+      "en": "strict"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "接受",
+      "py": "jiēshòu",
+      "en": "to accept; to receive"
+    },
+    {
+      "w": "大家",
+      "py": "dàjiā",
+      "en": "everyone"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "管好",
+      "py": "guǎnhǎo",
+      "en": "to manage well"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "保证",
+      "py": "bǎozhèng",
+      "en": "to guarantee; to make sure"
+    },
+    {
+      "w": "任务",
+      "py": "rènwu",
+      "en": "task"
+    },
+    {
+      "w": "生活",
+      "py": "shēnghuó",
+      "en": "life; living"
+    },
+    {
+      "w": "需要",
+      "py": "xūyào",
+      "en": "need; to need"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; to make"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "按时",
+      "py": "ànshí",
+      "en": "on time"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to pay out; to issue"
+    },
+    {
+      "w": "工资",
+      "py": "gōngzī",
+      "en": "salary; wages"
+    },
+    {
+      "w": "正常",
+      "py": "zhèngcháng",
+      "en": "normal; normally"
+    },
+    {
+      "w": "意思",
+      "py": "yìsi",
+      "en": "meaning"
+    },
+    {
+      "w": "每年",
+      "py": "měi nián",
+      "en": "every year"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to make; to do"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "figure; number"
+    },
+    {
+      "w": "定",
+      "py": "dìng",
+      "en": "to set; to decide"
+    },
+    {
+      "w": "而是",
+      "py": "ér shì",
+      "en": "but rather"
+    },
+    {
+      "w": "根据",
+      "py": "gēnjù",
+      "en": "based on"
+    },
+    {
+      "w": "实际",
+      "py": "shíjì",
+      "en": "actual; real"
+    },
+    {
+      "w": "重新",
+      "py": "chóngxīn",
+      "en": "again; anew"
+    },
+    {
+      "w": "这项",
+      "py": "zhè xiàng",
+      "en": "this (item)"
+    },
+    {
+      "w": "第一财经",
+      "py": "Dìyī Cáijīng",
+      "en": "Yicai (China Business Network)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in; when"
+    },
+    {
+      "w": "2026",
+      "py": "èr líng èr liù",
+      "en": "2026"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there are"
+    },
+    {
+      "w": "48",
+      "py": "sìshíbā",
+      "en": "forty-eight"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for organisations)"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about; approximately"
+    },
+    {
+      "w": "一级",
+      "py": "yì jí",
+      "en": "first-level"
+    },
+    {
+      "w": "三成",
+      "py": "sān chéng",
+      "en": "thirty percent"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "预算",
+      "pinyin": "yùsuàn",
+      "pos": "noun / verb",
+      "en": "budget; to budget",
+      "note": "Common collocations: 编预算 / 做预算 (draw up a budget), 预算管理 (budget management), 超出预算 (go over budget), 零基预算 (zero-based budgeting).",
+      "examples": [
+        {
+          "zh": "财政部每年都要编国家预算。",
+          "py": "Cáizhèngbù měi nián dōu yào biān guójiā yùsuàn.",
+          "en": "The Ministry of Finance draws up the national budget every year."
+        },
+        {
+          "zh": "这次旅行花的钱超出了我们的预算。",
+          "py": "Zhè cì lǚxíng huā de qián chāochū le wǒmen de yùsuàn.",
+          "en": "The money spent on this trip went over our budget."
+        },
+        {
+          "zh": "明年的数据平台项目预算已经批下来了。",
+          "py": "Míngnián de shùjù píngtái xiàngmù yùsuàn yǐjīng pī xiàlái le.",
+          "en": "Next year's budget for the data platform project has already been approved."
+        }
+      ]
+    },
+    {
+      "hanzi": "债务",
+      "pinyin": "zhàiwù",
+      "pos": "noun",
+      "en": "debt",
+      "note": "Used for governments, companies and people: 政府债务 (government debt), 地方债务 (local debt), 债务风险 (debt risk), 还清债务 (pay off a debt).",
+      "examples": [
+        {
+          "zh": "一些地方政府的债务压力比较大。",
+          "py": "Yìxiē dìfāng zhèngfǔ de zhàiwù yālì bǐjiào dà.",
+          "en": "Some local governments are under quite heavy debt pressure."
+        },
+        {
+          "zh": "他用了五年时间才还清所有债务。",
+          "py": "Tā yòng le wǔ nián shíjiān cái huánqīng suǒyǒu zhàiwù.",
+          "en": "It took him five years to pay off all his debts."
+        },
+        {
+          "zh": "我们在报表里加了一列，用来看客户的债务情况。",
+          "py": "Wǒmen zài bàobiǎo lǐ jiā le yí liè, yònglái kàn kèhù de zhàiwù qíngkuàng.",
+          "en": "We added a column to the report to look at customers' debt situation."
+        }
+      ]
+    }
+  ]
+}

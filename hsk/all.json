@@ -840,6 +840,426 @@
      "en": "I know your teacher."
     }
    ]
+  },
+  {
+   "n": 41,
+   "hanzi": "女朋友",
+   "pinyin": "nǚpéngyou",
+   "en": "girlfriend",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "他的女朋友很漂亮。",
+     "py": "Tā de nǚpéngyou hěn piàoliang.",
+     "en": "His girlfriend is very pretty."
+    },
+    {
+     "zh": "这是我女朋友做的菜。",
+     "py": "Zhè shì wǒ nǚpéngyou zuò de cài.",
+     "en": "This is a dish my girlfriend made."
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "hanzi": "女士",
+   "pinyin": "nǚshì",
+   "en": "madam; lady; Ms",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "这位女士是我们的老师。",
+     "py": "Zhè wèi nǚshì shì wǒmen de lǎoshī.",
+     "en": "This lady is our teacher."
+    },
+    {
+     "zh": "王女士，请坐。",
+     "py": "Wáng nǚshì, qǐng zuò.",
+     "en": "Ms Wang, please have a seat."
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "hanzi": "前",
+   "pinyin": "qián",
+   "en": "front; before; ago",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "请往前走。",
+     "py": "Qǐng wǎng qián zǒu.",
+     "en": "Please walk forward."
+    },
+    {
+     "zh": "三天前他回家了。",
+     "py": "Sān tiān qián tā huí jiā le.",
+     "en": "He went home three days ago."
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "hanzi": "请问",
+   "pinyin": "qǐngwèn",
+   "en": "Excuse me, may I ask...?",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "请问，医院怎么走？",
+     "py": "Qǐngwèn, yīyuàn zěnme zǒu?",
+     "en": "Excuse me, how do I get to the hospital?"
+    },
+    {
+     "zh": "请问，您叫什么名字？",
+     "py": "Qǐngwèn, nín jiào shénme míngzi?",
+     "en": "May I ask what your name is?"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "hanzi": "上课",
+   "pinyin": "shàngkè",
+   "en": "to go to class; to attend class; to go to teach a class",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "我们八点上课。",
+     "py": "Wǒmen bā diǎn shàngkè.",
+     "en": "Our class starts at eight o'clock."
+    },
+    {
+     "zh": "上课的时候不能打电话。",
+     "py": "Shàngkè de shíhou bù néng dǎ diànhuà.",
+     "en": "You can't make phone calls during class."
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "hanzi": "上学",
+   "pinyin": "shàngxué",
+   "en": "to go to school; to attend school",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "我妹妹今年上学了。",
+     "py": "Wǒ mèimei jīnnián shàngxué le.",
+     "en": "My younger sister started school this year."
+    },
+    {
+     "zh": "他每天坐车上学。",
+     "py": "Tā měi tiān zuò chē shàngxué.",
+     "en": "He goes to school by bus every day."
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "hanzi": "事",
+   "pinyin": "shì",
+   "en": "thing; matter; item",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "你有什么事？",
+     "py": "Nǐ yǒu shénme shì?",
+     "en": "What can I do for you? (What's the matter?)"
+    },
+    {
+     "zh": "这件事我不知道。",
+     "py": "Zhè jiàn shì wǒ bù zhīdào.",
+     "en": "I don't know about this matter."
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "hanzi": "书店",
+   "pinyin": "shūdiàn",
+   "en": "bookstore",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "我在书店买了三本书。",
+     "py": "Wǒ zài shūdiàn mǎi le sān běn shū.",
+     "en": "I bought three books at the bookstore."
+    },
+    {
+     "zh": "学校里有一个书店。",
+     "py": "Xuéxiào lǐ yǒu yí ge shūdiàn.",
+     "en": "There is a bookstore in the school."
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "hanzi": "睡",
+   "pinyin": "shuì",
+   "en": "to sleep; to lie down",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "昨天晚上我睡得很好。",
+     "py": "Zuótiān wǎnshang wǒ shuì de hěn hǎo.",
+     "en": "I slept very well last night."
+    },
+    {
+     "zh": "孩子已经睡了。",
+     "py": "Háizi yǐjīng shuì le.",
+     "en": "The child is already asleep."
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "hanzi": "他们",
+   "pinyin": "tāmen",
+   "en": "they; them",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "他们都是我的同学。",
+     "py": "Tāmen dōu shì wǒ de tóngxué.",
+     "en": "They are all my classmates."
+    },
+    {
+     "zh": "我不认识他们。",
+     "py": "Wǒ bú rènshi tāmen.",
+     "en": "I don't know them."
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "hanzi": "它们",
+   "pinyin": "tāmen",
+   "en": "they; them",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "这些小狗很可爱，我喜欢它们。",
+     "py": "Zhèxiē xiǎo gǒu hěn kě'ài, wǒ xǐhuan tāmen.",
+     "en": "These puppies are very cute; I like them."
+    },
+    {
+     "zh": "它们都是我的东西。",
+     "py": "Tāmen dōu shì wǒ de dōngxi.",
+     "en": "They are all my things."
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "hanzi": "她们",
+   "pinyin": "tāmen",
+   "en": "they; them (females)",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "她们是我的朋友。",
+     "py": "Tāmen shì wǒ de péngyou.",
+     "en": "They are my friends."
+    },
+    {
+     "zh": "她们都会说汉语。",
+     "py": "Tāmen dōu huì shuō Hànyǔ.",
+     "en": "They can all speak Chinese."
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "hanzi": "天",
+   "pinyin": "tiān",
+   "en": "day; sky",
+   "pos": "noun, measure",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "今天天很热。",
+     "py": "Jīntiān tiān hěn rè.",
+     "en": "The weather is very hot today."
+    },
+    {
+     "zh": "我在北京住了三天。",
+     "py": "Wǒ zài Běijīng zhù le sān tiān.",
+     "en": "I stayed in Beijing for three days."
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "hanzi": "听见",
+   "pinyin": "tīngjiàn",
+   "en": "to hear",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "我听见有人叫我。",
+     "py": "Wǒ tīngjiàn yǒu rén jiào wǒ.",
+     "en": "I heard someone calling me."
+    },
+    {
+     "zh": "你说什么？我没听见。",
+     "py": "Nǐ shuō shénme? Wǒ méi tīngjiàn.",
+     "en": "What did you say? I didn't hear."
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "hanzi": "外边",
+   "pinyin": "wàibian",
+   "en": "outside; outer surface; abroad",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "外边下雨了。",
+     "py": "Wàibian xià yǔ le.",
+     "en": "It's raining outside."
+    },
+    {
+     "zh": "他在外边等你。",
+     "py": "Tā zài wàibian děng nǐ.",
+     "en": "He is waiting for you outside."
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "en": "late",
+   "pos": "adj",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "对不起，我来晚了。",
+     "py": "Duìbuqǐ, wǒ lái wǎn le.",
+     "en": "Sorry, I'm late."
+    },
+    {
+     "zh": "太晚了，我要回家了。",
+     "py": "Tài wǎn le, wǒ yào huí jiā le.",
+     "en": "It's too late; I'm going home."
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "hanzi": "晚饭",
+   "pinyin": "wǎnfàn",
+   "en": "evening meal; dinner; supper",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "我们六点吃晚饭。",
+     "py": "Wǒmen liù diǎn chī wǎnfàn.",
+     "en": "We have dinner at six o'clock."
+    },
+    {
+     "zh": "今天的晚饭是妈妈做的。",
+     "py": "Jīntiān de wǎnfàn shì māma zuò de.",
+     "en": "Mom made today's dinner."
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "hanzi": "午饭",
+   "pinyin": "wǔfàn",
+   "en": "lunch",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "你吃午饭了吗？",
+     "py": "Nǐ chī wǔfàn le ma?",
+     "en": "Have you had lunch?"
+    },
+    {
+     "zh": "我在学校吃午饭。",
+     "py": "Wǒ zài xuéxiào chī wǔfàn.",
+     "en": "I eat lunch at school."
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "hanzi": "下班",
+   "pinyin": "xiàbān",
+   "en": "to finish work; to get off work; next service (train, bus etc)",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "我爸爸六点下班。",
+     "py": "Wǒ bàba liù diǎn xiàbān.",
+     "en": "My dad gets off work at six."
+    },
+    {
+     "zh": "下班后我们去看电影吧。",
+     "py": "Xiàbān hòu wǒmen qù kàn diànyǐng ba.",
+     "en": "Let's go see a movie after work."
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "hanzi": "下课",
+   "pinyin": "xiàkè",
+   "en": "to finish class",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-20",
+   "examples": [
+    {
+     "zh": "我们十二点下课。",
+     "py": "Wǒmen shí'èr diǎn xiàkè.",
+     "en": "Our class ends at twelve."
+    },
+    {
+     "zh": "下课了，同学们再见。",
+     "py": "Xiàkè le, tóngxuémen zàijiàn.",
+     "en": "Class is over. Goodbye, everyone."
+    }
+   ]
   }
  ]
 }

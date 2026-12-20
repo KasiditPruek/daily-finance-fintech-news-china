@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-20",
+  "category": "business",
+  "title_zh": "尊界汽车刹车踏板有设计问题，江淮召回2.5万多辆车",
+  "title_en": "Zunjie cars have a brake pedal design problem; JAC recalls more than 25,000 vehicles",
+  "paragraphs": [
+    {
+      "zh": "12月19日，江淮汽车向国家市场监督管理总局交了召回计划，开始召回尊界汽车，一共25321辆。尊界是江淮和华为一起做的高端汽车品牌。",
+      "en": "On December 19, JAC Motors submitted a recall plan to the State Administration for Market Regulation and began recalling Zunjie (Maextro) cars, 25,321 vehicles in total. Zunjie is a high-end car brand made by JAC together with Huawei."
+    },
+    {
+      "zh": "这次召回的车有三款：尊界S800有21161辆，V800有3667辆，V680有493辆。江淮说，这些车的刹车踏板总成在设计上有缺陷，在极端情况下刹车踏板可能失去作用。",
+      "en": "Three models are being recalled: 21,161 Zunjie S800s, 3,667 V800s and 493 V680s. JAC said the brake pedal assembly in these cars has a design defect, and in extreme situations the brake pedal could stop working."
+    },
+    {
+      "zh": "今年10月，有一个平台发布了视频：三辆尊界V800在从每小时100公里紧急刹车到停下的测试中，刹车踏板的支架断了。之后，工信部、中央网信办和市场监管总局一起成立了调查组。",
+      "en": "In October this year, a platform posted a video: in a test where three Zunjie V800s braked hard from 100 kilometres per hour to a stop, the brake pedal brackets broke. After that, the Ministry of Industry and Information Technology, the Cyberspace Administration of China and the State Administration for Market Regulation set up a joint investigation team."
+    },
+    {
+      "zh": "12月19日，调查组公布了结果：支架断是因为结构强度的设计有缺陷，不是生产、环境或者老化的原因。江淮表示接受调查结果，并向用户道歉。车主可以免费换上新设计的刹车踏板总成，还能得到2万App积分作为补偿，刹车系统也能终身保修。",
+      "en": "On December 19, the investigation team announced its findings: the brackets broke because of a defect in the design of their structural strength, not because of production, the environment or ageing. JAC said it accepts the findings and apologised to users. Owners can get the newly designed brake pedal assembly fitted for free, will also receive 20,000 app points as compensation, and will get a lifetime warranty on the braking system."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103497902.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "尊界",
+      "pinyin": "Zūnjiè",
+      "en": "Zunjie (Maextro), a high-end car brand",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "刹车",
+      "pinyin": "shāchē",
+      "en": "brake; to brake",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "踏板",
+      "pinyin": "tàbǎn",
+      "en": "pedal",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "设计",
+      "pinyin": "shèjì",
+      "en": "design; to design",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "江淮",
+      "pinyin": "Jiānghuái",
+      "en": "JAC (Jianghuai Automobile)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "召回",
+      "pinyin": "zhàohuí",
+      "en": "to recall (products)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "国家市场监督管理总局",
+      "pinyin": "Guójiā Shìchǎng Jiāndū Guǎnlǐ Zǒngjú",
+      "en": "State Administration for Market Regulation (SAMR)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "华为",
+      "pinyin": "Huáwéi",
+      "en": "Huawei",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "高端",
+      "pinyin": "gāoduān",
+      "en": "high-end",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "品牌",
+      "pinyin": "pǐnpái",
+      "en": "brand",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "款",
+      "pinyin": "kuǎn",
+      "en": "model; style (measure word)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "总成",
+      "pinyin": "zǒngchéng",
+      "en": "assembly (of parts)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "缺陷",
+      "pinyin": "quēxiàn",
+      "en": "defect; flaw",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "极端",
+      "pinyin": "jíduān",
+      "en": "extreme",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "失去",
+      "pinyin": "shīqù",
+      "en": "to lose",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "平台",
+      "pinyin": "píngtái",
+      "en": "platform",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to post; to release",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "视频",
+      "pinyin": "shìpín",
+      "en": "video",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "紧急",
+      "pinyin": "jǐnjí",
+      "en": "urgent; emergency",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "测试",
+      "pinyin": "cèshì",
+      "en": "test",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支架",
+      "pinyin": "zhījià",
+      "en": "bracket; support",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "断",
+      "pinyin": "duàn",
+      "en": "to break; to snap",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "工信部",
+      "pinyin": "Gōngxìnbù",
+      "en": "Ministry of Industry and Information Technology (MIIT)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中央网信办",
+      "pinyin": "Zhōngyāng Wǎngxìnbàn",
+      "en": "Cyberspace Administration of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "市场监管总局",
+      "pinyin": "Shìchǎng Jiānguǎn Zǒngjú",
+      "en": "State Administration for Market Regulation (short name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to set up",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "调查组",
+      "pinyin": "diàocházǔ",
+      "en": "investigation team",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "结构",
+      "pinyin": "jiégòu",
+      "en": "structure",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "强度",
+      "pinyin": "qiángdù",
+      "en": "strength; intensity",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "生产",
+      "pinyin": "shēngchǎn",
+      "en": "production; to produce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "老化",
+      "pinyin": "lǎohuà",
+      "en": "ageing (of materials)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "车主",
+      "pinyin": "chēzhǔ",
+      "en": "car owner",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "积分",
+      "pinyin": "jīfēn",
+      "en": "(reward) points",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "作为",
+      "pinyin": "zuòwéi",
+      "en": "as",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "补偿",
+      "pinyin": "bǔcháng",
+      "en": "compensation; to compensate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "终身",
+      "pinyin": "zhōngshēn",
+      "en": "lifetime; lifelong",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "保修",
+      "pinyin": "bǎoxiū",
+      "en": "warranty; to guarantee repairs",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "汽车",
+      "py": "qìchē",
+      "en": "car; automobile"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there are"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "2.5",
+      "py": "liǎng diǎn wǔ",
+      "en": "2.5"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more than"
+    },
+    {
+      "w": "辆",
+      "py": "liàng",
+      "en": "(measure word for vehicles)"
+    },
+    {
+      "w": "车",
+      "py": "chē",
+      "en": "car"
+    },
+    {
+      "w": "12",
+      "py": "shí'èr",
+      "en": "twelve"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "19",
+      "py": "shíjiǔ",
+      "en": "nineteen"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "to; towards"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to hand in; to submit"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(completed action)"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "25321",
+      "py": "liǎngwàn wǔqiān sānbǎi èrshíyī",
+      "en": "25,321"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "is"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to make"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive / modifier particle)"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "21161",
+      "py": "liǎngwàn yìqiān yìbǎi liùshíyī",
+      "en": "21,161"
+    },
+    {
+      "w": "3667",
+      "py": "sānqiān liùbǎi liùshíqī",
+      "en": "3,667"
+    },
+    {
+      "w": "493",
+      "py": "sìbǎi jiǔshísān",
+      "en": "493"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "in terms of; on"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "下",
+      "py": "xià",
+      "en": "under"
+    },
+    {
+      "w": "可能",
+      "py": "kěnéng",
+      "en": "may; possibly"
+    },
+    {
+      "w": "作用",
+      "py": "zuòyòng",
+      "en": "function; effect"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "10",
+      "py": "shí",
+      "en": "ten"
+    },
+    {
+      "w": "一个",
+      "py": "yí ge",
+      "en": "a; one"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "每小时",
+      "py": "měi xiǎoshí",
+      "en": "per hour"
+    },
+    {
+      "w": "100",
+      "py": "yìbǎi",
+      "en": "one hundred"
+    },
+    {
+      "w": "公里",
+      "py": "gōnglǐ",
+      "en": "kilometre"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; until"
+    },
+    {
+      "w": "停下",
+      "py": "tíngxià",
+      "en": "to stop"
+    },
+    {
+      "w": "中",
+      "py": "zhōng",
+      "en": "in; during"
+    },
+    {
+      "w": "之后",
+      "py": "zhīhòu",
+      "en": "after that"
+    },
+    {
+      "w": "结果",
+      "py": "jiéguǒ",
+      "en": "result; findings"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "不是",
+      "py": "bú shì",
+      "en": "is not"
+    },
+    {
+      "w": "环境",
+      "py": "huánjìng",
+      "en": "environment"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "原因",
+      "py": "yuányīn",
+      "en": "reason; cause"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to state; to say"
+    },
+    {
+      "w": "接受",
+      "py": "jiēshòu",
+      "en": "to accept"
+    },
+    {
+      "w": "调查",
+      "py": "diàochá",
+      "en": "investigation"
+    },
+    {
+      "w": "并",
+      "py": "bìng",
+      "en": "and also"
+    },
+    {
+      "w": "道歉",
+      "py": "dàoqiàn",
+      "en": "to apologise"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can"
+    },
+    {
+      "w": "免费",
+      "py": "miǎnfèi",
+      "en": "free of charge"
+    },
+    {
+      "w": "换上",
+      "py": "huàn shang",
+      "en": "to change to; to fit"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "得到",
+      "py": "dédào",
+      "en": "to get; to receive"
+    },
+    {
+      "w": "2",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "召回",
+      "pinyin": "zhàohuí",
+      "pos": "verb / noun",
+      "en": "to recall (products); recall",
+      "note": "Common: 召回汽车 / 召回产品 (recall cars / products), 召回计划 (recall plan), 主动召回 (voluntary recall), 召回范围 (scope of a recall).",
+      "examples": [
+        {
+          "zh": "这家车企宣布召回一万多辆电动车。",
+          "py": "Zhè jiā chēqǐ xuānbù zhàohuí yíwàn duō liàng diàndòngchē.",
+          "en": "This carmaker announced the recall of more than 10,000 electric cars."
+        },
+        {
+          "zh": "超市发现这批牛奶有问题，马上召回了。",
+          "py": "Chāoshì fāxiàn zhè pī niúnǎi yǒu wèntí, mǎshàng zhàohuí le.",
+          "en": "The supermarket found a problem with this batch of milk and recalled it right away."
+        },
+        {
+          "zh": "我们用数据看看召回消息对用户评价有没有影响。",
+          "py": "Wǒmen yòng shùjù kànkan zhàohuí xiāoxi duì yònghù píngjià yǒu méiyǒu yǐngxiǎng.",
+          "en": "Let's use data to see whether the recall news affected user ratings."
+        }
+      ]
+    },
+    {
+      "hanzi": "品牌",
+      "pinyin": "pǐnpái",
+      "pos": "noun",
+      "en": "brand",
+      "note": "Common: 汽车品牌 (car brand), 高端品牌 (high-end brand), 国产品牌 (domestic brand), 品牌价值 (brand value), 打造品牌 (build a brand).",
+      "examples": [
+        {
+          "zh": "很多中国汽车品牌正在进入东南亚市场。",
+          "py": "Hěn duō Zhōngguó qìchē pǐnpái zhèngzài jìnrù Dōngnányà shìchǎng.",
+          "en": "Many Chinese car brands are entering the Southeast Asian market."
+        },
+        {
+          "zh": "买衣服的时候，我不太看品牌，只看质量。",
+          "py": "Mǎi yīfu de shíhou, wǒ bú tài kàn pǐnpái, zhǐ kàn zhìliàng.",
+          "en": "When I buy clothes, I don't care much about the brand, only the quality."
+        },
+        {
+          "zh": "这份报告比较了不同品牌手机用户的活跃度。",
+          "py": "Zhè fèn bàogào bǐjiào le bùtóng pǐnpái shǒujī yònghù de huóyuèdù.",
+          "en": "This report compares how active users of different phone brands are."
+        }
+      ]
+    }
+  ]
+}
