@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-21",
+  "category": "fintech",
+  "title_zh": "花呗上线“AI算力集市”，用户可以用花呗买AI服务",
+  "title_en": "Huabei launches an \"AI computing power market\" where users can buy AI services with Huabei",
+  "paragraphs": [
+    {
+      "zh": "花呗是蚂蚁集团旗下的消费信贷产品，由蚂蚁消费金融公司提供。用户买东西时可以先用花呗付款，以后再还钱。",
+      "en": "Huabei is a consumer credit product under Ant Group, provided by Ant Consumer Finance. When users buy things, they can pay with Huabei first and pay the money back later."
+    },
+    {
+      "zh": "12月17日，花呗宣布和几家大的算力公司合作，推出了“AI算力集市”。现在，用户可以在这里买到阿里云、智谱和蚂蚁数科的产品。这些产品大多是给个人开发者用的AI大模型订阅服务。",
+      "en": "On December 17, Huabei announced that it is working with several big computing power companies to launch an \"AI computing power market\". Users can now buy products from Alibaba Cloud, Zhipu and Ant Digital Technologies there. Most of these products are AI large-model subscription services for individual developers."
+    },
+    {
+      "zh": "价格方面，有的产品可以免费试用。比如，蚂蚁数科给新用户准备了三种选择：免费版、价格24元的探索版，还有价格59元的优选版。用花呗下单的用户，还有机会拿回实际付款金额3%到10%的“花呗金”。",
+      "en": "On price, some products can be tried for free. For example, Ant Digital Technologies has prepared three choices for new users: a free version, an \"Explore\" version for 24 yuan and a \"Premium\" version for 59 yuan. Users who place orders with Huabei also have a chance to get back 3% to 10% of the amount actually paid as \"Huabei gold\"."
+    },
+    {
+      "zh": "据介绍，过去一年里，有将近一千万人用花呗买过算力产品。在今年的“双11”期间，天猫也第一次把Token（词元）当作单独的一类商品大规模销售。",
+      "en": "According to the company, nearly ten million people have used Huabei to buy computing power products over the past year. During this year's \"Double 11\" shopping festival, Tmall also sold Tokens as a separate category of goods on a large scale for the first time."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道（转载自证券日报）",
+    "name_en": "21st Century Business Herald (republished from Securities Daily)",
+    "url": "https://m.21jingji.com/article/20261220/herald/a1e2d9c566f83550fdb624c037a69e1e.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "花呗",
+      "pinyin": "Huābei",
+      "en": "Huabei (Ant Group's 'buy now, pay later' credit product)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上线",
+      "pinyin": "shàngxiàn",
+      "en": "to launch (online); to go live",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "算力",
+      "pinyin": "suànlì",
+      "en": "computing power",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "集市",
+      "pinyin": "jíshì",
+      "en": "market; marketplace",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "service; to serve",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "蚂蚁集团",
+      "pinyin": "Mǎyǐ Jítuán",
+      "en": "Ant Group",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "旗下",
+      "pinyin": "qíxià",
+      "en": "under (a company); owned by",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "消费",
+      "pinyin": "xiāofèi",
+      "en": "consumption; consumer",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "信贷",
+      "pinyin": "xìndài",
+      "en": "credit; lending",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "蚂蚁消费金融公司",
+      "pinyin": "Mǎyǐ Xiāofèi Jīnróng Gōngsī",
+      "en": "Ant Consumer Finance Co.",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "宣布",
+      "pinyin": "xuānbù",
+      "en": "to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "合作",
+      "pinyin": "hézuò",
+      "en": "to cooperate; to work together",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "推出",
+      "pinyin": "tuīchū",
+      "en": "to launch; to roll out",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "阿里云",
+      "pinyin": "Ālǐyún",
+      "en": "Alibaba Cloud",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "智谱",
+      "pinyin": "Zhìpǔ",
+      "en": "Zhipu AI (an AI company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "蚂蚁数科",
+      "pinyin": "Mǎyǐ Shùkē",
+      "en": "Ant Digital Technologies",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "开发者",
+      "pinyin": "kāifāzhě",
+      "en": "developer",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "大模型",
+      "pinyin": "dàmóxíng",
+      "en": "large (AI) model",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "订阅",
+      "pinyin": "dìngyuè",
+      "en": "subscription; to subscribe",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "试用",
+      "pinyin": "shìyòng",
+      "en": "to try out; trial",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "版",
+      "pinyin": "bǎn",
+      "en": "version; edition",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "探索",
+      "pinyin": "tànsuǒ",
+      "en": "to explore",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "优选",
+      "pinyin": "yōuxuǎn",
+      "en": "premium; preferred choice",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "下单",
+      "pinyin": "xiàdān",
+      "en": "to place an order",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "金额",
+      "pinyin": "jīn'é",
+      "en": "amount (of money)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "花呗金",
+      "pinyin": "Huābei jīn",
+      "en": "'Huabei gold' (cash-back reward on Huabei)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "据介绍",
+      "pinyin": "jù jièshào",
+      "en": "according to (what was) introduced/stated",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "双11",
+      "pinyin": "Shuāng Shíyī",
+      "en": "'Double 11' (Nov 11 shopping festival)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "期间",
+      "pinyin": "qījiān",
+      "en": "period; during",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "天猫",
+      "pinyin": "Tiānmāo",
+      "en": "Tmall (Alibaba's online shopping platform)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "词元",
+      "pinyin": "cíyuán",
+      "en": "token (unit of text in AI models)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "当作",
+      "pinyin": "dàngzuò",
+      "en": "to treat as; to regard as",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "单独",
+      "pinyin": "dāndú",
+      "en": "separate; alone",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "商品",
+      "pinyin": "shāngpǐn",
+      "en": "goods; merchandise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "大规模",
+      "pinyin": "dàguīmó",
+      "en": "large-scale",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "销售",
+      "pinyin": "xiāoshòu",
+      "en": "to sell; sales",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use; with"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by (who provides)"
+    },
+    {
+      "w": "提供",
+      "py": "tígōng",
+      "en": "to provide"
+    },
+    {
+      "w": "东西",
+      "py": "dōngxi",
+      "en": "things"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "later; afterwards"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then; again"
+    },
+    {
+      "w": "还钱",
+      "py": "huán qián",
+      "en": "to pay money back"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "with; and"
+    },
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "several"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle for completed action)"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "at; in; during"
+    },
+    {
+      "w": "这里",
+      "py": "zhèlǐ",
+      "en": "here"
+    },
+    {
+      "w": "买到",
+      "py": "mǎi dào",
+      "en": "to be able to buy"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "大多",
+      "py": "dàduō",
+      "en": "mostly"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "for; to give"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "方面",
+      "py": "fāngmiàn",
+      "en": "aspect; regarding"
+    },
+    {
+      "w": "有的",
+      "py": "yǒu de",
+      "en": "some"
+    },
+    {
+      "w": "免费",
+      "py": "miǎnfèi",
+      "en": "free (of charge)"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "准备",
+      "py": "zhǔnbèi",
+      "en": "to prepare"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "选择",
+      "py": "xuǎnzé",
+      "en": "choice; option"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "机会",
+      "py": "jīhuì",
+      "en": "chance; opportunity"
+    },
+    {
+      "w": "拿回",
+      "py": "ná huí",
+      "en": "to get back"
+    },
+    {
+      "w": "实际",
+      "py": "shíjì",
+      "en": "actual; actually"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to (in a range)"
+    },
+    {
+      "w": "过去",
+      "py": "guòqù",
+      "en": "past"
+    },
+    {
+      "w": "一年",
+      "py": "yì nián",
+      "en": "one year"
+    },
+    {
+      "w": "里",
+      "py": "li",
+      "en": "in; within"
+    },
+    {
+      "w": "将近",
+      "py": "jiāngjìn",
+      "en": "nearly; almost"
+    },
+    {
+      "w": "一千万",
+      "py": "yìqiān wàn",
+      "en": "ten million"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "people; person"
+    },
+    {
+      "w": "过",
+      "py": "guo",
+      "en": "(particle for past experience)"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "第一次",
+      "py": "dì-yī cì",
+      "en": "for the first time"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(particle bringing the object before the verb)"
+    },
+    {
+      "w": "一类",
+      "py": "yí lèi",
+      "en": "a category; one kind"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "pos": "noun",
+      "en": "user",
+      "note": "Common: 新用户 (new users), 活跃用户 (active users), 用户体验 (user experience), 用户留存 (user retention), 用户增长 (user growth).",
+      "examples": [
+        {
+          "zh": "这个支付App的月活跃用户超过了一亿。",
+          "py": "Zhège zhīfù App de yuè huóyuè yònghù chāoguò le yí yì.",
+          "en": "This payment app has more than 100 million monthly active users."
+        },
+        {
+          "zh": "新用户第一次下单可以打八折。",
+          "py": "Xīn yònghù dì-yī cì xiàdān kěyǐ dǎ bā zhé.",
+          "en": "New users get 20% off their first order."
+        },
+        {
+          "zh": "我们正在分析为什么有的用户注册后就不再登录了。",
+          "py": "Wǒmen zhèngzài fēnxī wèishénme yǒu de yònghù zhùcè hòu jiù bú zài dēnglù le.",
+          "en": "We are analysing why some users stop logging in after they sign up."
+        }
+      ]
+    },
+    {
+      "hanzi": "下单",
+      "pinyin": "xiàdān",
+      "pos": "verb",
+      "en": "to place an order",
+      "note": "Common: 在线下单 (order online), 下单支付 (order and pay), 下单量 (order volume), 下单转化率 (order conversion rate).",
+      "examples": [
+        {
+          "zh": "双11当天，很多人半夜就开始下单。",
+          "py": "Shuāng Shíyī dàngtiān, hěn duō rén bànyè jiù kāishǐ xiàdān.",
+          "en": "On Double 11, many people start placing orders at midnight."
+        },
+        {
+          "zh": "我昨天晚上下单的东西，今天就到了。",
+          "py": "Wǒ zuótiān wǎnshang xiàdān de dōngxi, jīntiān jiù dào le.",
+          "en": "The things I ordered last night arrived today."
+        },
+        {
+          "zh": "页面改版以后，下单的用户比上周多了百分之五。",
+          "py": "Yèmiàn gǎibǎn yǐhòu, xiàdān de yònghù bǐ shàng zhōu duō le bǎi fēn zhī wǔ.",
+          "en": "After the page redesign, users placing orders rose 5% compared with last week."
+        }
+      ]
+    }
+  ]
+}

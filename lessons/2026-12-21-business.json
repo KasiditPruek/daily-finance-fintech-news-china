@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-21",
+  "category": "business",
+  "title_zh": "维信诺合肥8.6代OLED生产线点亮，投资一共550亿元",
+  "title_en": "Visionox lights up its Gen-8.6 OLED production line in Hefei, with an investment of 55 billion yuan in total",
+  "paragraphs": [
+    {
+      "zh": "12月20日，屏幕生产企业维信诺在合肥的8.6代OLED面板生产线第一期正式点亮。点亮的意思是这条线第一次做出了能发光的屏幕。",
+      "en": "On December 20, the first phase of screen maker Visionox's Gen-8.6 OLED panel production line in Hefei was officially lit up. \"Lighting up\" means the line produced a screen that can give off light for the first time."
+    },
+    {
+      "zh": "这个项目一共投资550亿元。按照设计，它每个月可以加工3.2万片玻璃基板。在全世界，这是第三条走到量产阶段的8.6代OLED生产线，前两条是三星在韩国的线和京东方在成都的线。",
+      "en": "The project's total investment is 55 billion yuan. By design, it can process 32,000 glass substrates a month. It is the third Gen-8.6 OLED production line in the world to reach the mass-production stage; the first two are Samsung's line in South Korea and BOE's line in Chengdu."
+    },
+    {
+      "zh": "这条线用的是一种叫ViP的技术，做屏幕时不需要一种叫FMM的特殊金属板，目的是让中大尺寸的OLED屏幕更便宜。",
+      "en": "The line uses a technology called ViP, which does not need a special metal sheet called FMM when making screens. The aim is to make medium and large OLED screens cheaper."
+    },
+    {
+      "zh": "根据计划，维信诺会在2027年开始大量出货，先做中等尺寸的屏幕。笔记本电脑的屏幕会最先用上，以后再用到显示器、汽车和手机上。",
+      "en": "According to the plan, Visionox will start shipping in large volumes in 2027, beginning with medium-sized screens. Laptop screens will use them first, and later they will be used in monitors, cars and mobile phones."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103498384.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "维信诺",
+      "pinyin": "Wéixìnnuò",
+      "en": "Visionox (a Chinese display maker)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "合肥",
+      "pinyin": "Héféi",
+      "en": "Hefei (capital of Anhui province)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "代",
+      "pinyin": "dài",
+      "en": "generation",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "生产线",
+      "pinyin": "shēngchǎnxiàn",
+      "en": "production line",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "点亮",
+      "pinyin": "diǎnliàng",
+      "en": "to light up (first panel of a display line)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "investment; to invest",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "屏幕",
+      "pinyin": "píngmù",
+      "en": "screen",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "生产",
+      "pinyin": "shēngchǎn",
+      "en": "to produce; production",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "面板",
+      "pinyin": "miànbǎn",
+      "en": "(display) panel",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "期",
+      "pinyin": "qī",
+      "en": "phase; stage",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "发光",
+      "pinyin": "fāguāng",
+      "en": "to give off light",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "en": "project",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "设计",
+      "pinyin": "shèjì",
+      "en": "design; to design",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "加工",
+      "pinyin": "jiāgōng",
+      "en": "to process",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "片",
+      "pinyin": "piàn",
+      "en": "(measure word for flat, thin things)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "玻璃",
+      "pinyin": "bōli",
+      "en": "glass",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基板",
+      "pinyin": "jībǎn",
+      "en": "substrate (base sheet)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "量产",
+      "pinyin": "liàngchǎn",
+      "en": "mass production; to mass-produce",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "阶段",
+      "pinyin": "jiēduàn",
+      "en": "stage; phase",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "三星",
+      "pinyin": "Sānxīng",
+      "en": "Samsung",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "京东方",
+      "pinyin": "Jīngdōngfāng",
+      "en": "BOE Technology (a Chinese display maker)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "特殊",
+      "pinyin": "tèshū",
+      "en": "special",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "金属",
+      "pinyin": "jīnshǔ",
+      "en": "metal",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "尺寸",
+      "pinyin": "chǐcùn",
+      "en": "size; dimensions",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "大量",
+      "pinyin": "dàliàng",
+      "en": "in large quantities; a large amount",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "出货",
+      "pinyin": "chūhuò",
+      "en": "to ship (products); shipments",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中等",
+      "pinyin": "zhōngděng",
+      "en": "medium; middle",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "显示器",
+      "pinyin": "xiǎnshìqì",
+      "en": "(computer) monitor; display",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "亿",
+      "py": "yì",
+      "en": "hundred million"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "正式",
+      "py": "zhèngshì",
+      "en": "officially"
+    },
+    {
+      "w": "意思",
+      "py": "yìsi",
+      "en": "meaning"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "条",
+      "py": "tiáo",
+      "en": "(measure word for lines)"
+    },
+    {
+      "w": "线",
+      "py": "xiàn",
+      "en": "line (production line)"
+    },
+    {
+      "w": "第一次",
+      "py": "dì-yī cì",
+      "en": "for the first time"
+    },
+    {
+      "w": "做出",
+      "py": "zuò chū",
+      "en": "to make; to produce"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle for completed action)"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "每个月",
+      "py": "měi ge yuè",
+      "en": "every month"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "全世界",
+      "py": "quán shìjiè",
+      "en": "the whole world"
+    },
+    {
+      "w": "第三",
+      "py": "dì-sān",
+      "en": "third"
+    },
+    {
+      "w": "走到",
+      "py": "zǒu dào",
+      "en": "to reach"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "first; front"
+    },
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "韩国",
+      "py": "Hánguó",
+      "en": "South Korea"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "成都",
+      "py": "Chéngdū",
+      "en": "Chengdu (city)"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to be called"
+    },
+    {
+      "w": "技术",
+      "py": "jìshù",
+      "en": "technology"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to make"
+    },
+    {
+      "w": "时",
+      "py": "shí",
+      "en": "when"
+    },
+    {
+      "w": "不需要",
+      "py": "bù xūyào",
+      "en": "not need"
+    },
+    {
+      "w": "板",
+      "py": "bǎn",
+      "en": "sheet; board"
+    },
+    {
+      "w": "目的",
+      "py": "mùdì",
+      "en": "aim; purpose"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to make; to let"
+    },
+    {
+      "w": "中",
+      "py": "zhōng",
+      "en": "medium"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "large"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "便宜",
+      "py": "piányi",
+      "en": "cheap"
+    },
+    {
+      "w": "根据",
+      "py": "gēnjù",
+      "en": "according to"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "笔记本电脑",
+      "py": "bǐjìběn diànnǎo",
+      "en": "laptop computer"
+    },
+    {
+      "w": "最先",
+      "py": "zuì xiān",
+      "en": "first of all; earliest"
+    },
+    {
+      "w": "用上",
+      "py": "yòng shang",
+      "en": "to start using"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "later"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then"
+    },
+    {
+      "w": "用到",
+      "py": "yòng dào",
+      "en": "to be used in"
+    },
+    {
+      "w": "汽车",
+      "py": "qìchē",
+      "en": "car"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "上",
+      "py": "shang",
+      "en": "on; in"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "pos": "noun / verb",
+      "en": "investment; to invest",
+      "note": "Common: 总投资 (total investment), 投资项目 (investment project), 投资者 (investor), 股权投资 (equity investment), 投资回报 (return on investment).",
+      "examples": [
+        {
+          "zh": "这家公司计划在泰国投资建新工厂。",
+          "py": "Zhè jiā gōngsī jìhuà zài Tàiguó tóuzī jiàn xīn gōngchǎng.",
+          "en": "This company plans to invest in building a new factory in Thailand."
+        },
+        {
+          "zh": "学一门外语是对自己最好的投资。",
+          "py": "Xué yì mén wàiyǔ shì duì zìjǐ zuì hǎo de tóuzī.",
+          "en": "Learning a foreign language is the best investment in yourself."
+        },
+        {
+          "zh": "老板让我算一下这个项目的投资回报。",
+          "py": "Lǎobǎn ràng wǒ suàn yíxià zhège xiàngmù de tóuzī huíbào.",
+          "en": "My boss asked me to calculate the return on investment of this project."
+        }
+      ]
+    },
+    {
+      "hanzi": "量产",
+      "pinyin": "liàngchǎn",
+      "pos": "verb / noun",
+      "en": "to mass-produce; mass production",
+      "note": "Common: 实现量产 (reach mass production), 量产阶段 (mass-production stage), 开始量产 (start mass production), 量产车型 (mass-production model).",
+      "examples": [
+        {
+          "zh": "这款新电池明年才能量产。",
+          "py": "Zhè kuǎn xīn diànchí míngnián cái néng liàngchǎn.",
+          "en": "This new battery can only be mass-produced next year."
+        },
+        {
+          "zh": "这种小玩具一量产，价格就便宜多了。",
+          "py": "Zhè zhǒng xiǎo wánjù yì liàngchǎn, jiàgé jiù piányi duō le.",
+          "en": "Once this little toy is mass-produced, its price becomes much cheaper."
+        },
+        {
+          "zh": "新功能先在小范围测试，效果好再大量上线，就像工厂先试产再量产。",
+          "py": "Xīn gōngnéng xiān zài xiǎo fànwéi cèshì, xiàoguǒ hǎo zài dàliàng shàngxiàn, jiù xiàng gōngchǎng xiān shìchǎn zài liàngchǎn.",
+          "en": "A new feature is first tested on a small scale and rolled out widely only if it works, just like a factory does trial production before mass production."
+        }
+      ]
+    }
+  ]
+}

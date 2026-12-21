@@ -1260,6 +1260,426 @@
      "en": "Class is over. Goodbye, everyone."
     }
    ]
+  },
+  {
+   "n": 61,
+   "hanzi": "小朋友",
+   "pinyin": "xiǎopéngyǒu",
+   "en": "child; kid",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "小朋友，你几岁了？",
+     "py": "Xiǎopéngyǒu, nǐ jǐ suì le?",
+     "en": "Little one, how old are you?"
+    },
+    {
+     "zh": "这些小朋友都很可爱。",
+     "py": "Zhèxiē xiǎopéngyǒu dōu hěn kě'ài.",
+     "en": "These children are all very cute."
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "hanzi": "小学",
+   "pinyin": "xiǎoxué",
+   "en": "elementary school; primary school",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "我女儿在上小学。",
+     "py": "Wǒ nǚ'ér zài shàng xiǎoxué.",
+     "en": "My daughter is in primary school."
+    },
+    {
+     "zh": "这个小学有很多学生。",
+     "py": "Zhège xiǎoxué yǒu hěn duō xuésheng.",
+     "en": "This primary school has many students."
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "hanzi": "小学生",
+   "pinyin": "xiǎoxuéshēng",
+   "en": "primary school student; schoolchild; (fig.) beginner",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "我弟弟是小学生。",
+     "py": "Wǒ dìdi shì xiǎoxuéshēng.",
+     "en": "My younger brother is a primary school student."
+    },
+    {
+     "zh": "小学生们在学写汉字。",
+     "py": "Xiǎoxuéshēngmen zài xué xiě Hànzì.",
+     "en": "The schoolchildren are learning to write Chinese characters."
+    }
+   ]
+  },
+  {
+   "n": 64,
+   "hanzi": "星期日",
+   "pinyin": "xīngqīrì",
+   "en": "Sunday",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "我星期日不工作。",
+     "py": "Wǒ xīngqīrì bù gōngzuò.",
+     "en": "I don't work on Sunday."
+    },
+    {
+     "zh": "这个星期日你做什么？",
+     "py": "Zhège xīngqīrì nǐ zuò shénme?",
+     "en": "What are you doing this Sunday?"
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "en": "Sunday",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "星期天我们去商店吧。",
+     "py": "Xīngqītiān wǒmen qù shāngdiàn ba.",
+     "en": "Let's go to the shop on Sunday."
+    },
+    {
+     "zh": "他星期天在家看书。",
+     "py": "Tā xīngqītiān zài jiā kàn shū.",
+     "en": "He reads at home on Sundays."
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "hanzi": "学",
+   "pinyin": "xué",
+   "en": "to learn; to study; to imitate",
+   "pos": "verb",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "我在学汉语。",
+     "py": "Wǒ zài xué Hànyǔ.",
+     "en": "I am learning Chinese."
+    },
+    {
+     "zh": "你想学什么？",
+     "py": "Nǐ xiǎng xué shénme?",
+     "en": "What do you want to learn?"
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "hanzi": "一半",
+   "pinyin": "yíbàn",
+   "en": "half",
+   "pos": "num",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "这个苹果我吃了一半。",
+     "py": "Zhège píngguǒ wǒ chī le yíbàn.",
+     "en": "I ate half of this apple."
+    },
+    {
+     "zh": "一半的学生是中国人。",
+     "py": "Yíbàn de xuésheng shì Zhōngguórén.",
+     "en": "Half of the students are Chinese."
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "hanzi": "一些",
+   "pinyin": "yìxiē",
+   "en": "some; a few; a little",
+   "pos": "num-measure",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "我买了一些水果。",
+     "py": "Wǒ mǎi le yìxiē shuǐguǒ.",
+     "en": "I bought some fruit."
+    },
+    {
+     "zh": "桌子上有一些书。",
+     "py": "Zhuōzi shang yǒu yìxiē shū.",
+     "en": "There are some books on the table."
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "hanzi": "有的",
+   "pinyin": "yǒude",
+   "en": "(there are) some (who are...); some (exist)",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "有的人喜欢喝茶，有的人喜欢喝水。",
+     "py": "Yǒude rén xǐhuan hē chá, yǒude rén xǐhuan hē shuǐ.",
+     "en": "Some people like to drink tea, and some like to drink water."
+    },
+    {
+     "zh": "这些字有的我不认识。",
+     "py": "Zhèxiē zì yǒude wǒ bú rènshi.",
+     "en": "I don't know some of these characters."
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "hanzi": "有点儿",
+   "pinyin": "yǒudiǎnr",
+   "en": "slightly; a little; somewhat",
+   "pos": "adv",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "今天有点儿冷。",
+     "py": "Jīntiān yǒudiǎnr lěng.",
+     "en": "It's a little cold today."
+    },
+    {
+     "zh": "我有点儿不高兴。",
+     "py": "Wǒ yǒudiǎnr bù gāoxìng.",
+     "en": "I'm a bit unhappy."
+    }
+   ]
+  },
+  {
+   "n": 71,
+   "hanzi": "有些",
+   "pinyin": "yǒuxiē",
+   "en": "some; somewhat",
+   "pos": "pron, adv",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "有些字我不会写。",
+     "py": "Yǒuxiē zì wǒ bú huì xiě.",
+     "en": "There are some characters I can't write."
+    },
+    {
+     "zh": "有些人不喜欢看电视。",
+     "py": "Yǒuxiē rén bù xǐhuan kàn diànshì.",
+     "en": "Some people don't like watching TV."
+    }
+   ]
+  },
+  {
+   "n": 72,
+   "hanzi": "雨",
+   "pinyin": "yǔ",
+   "en": "rain",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "今天的雨很大。",
+     "py": "Jīntiān de yǔ hěn dà.",
+     "en": "The rain is heavy today."
+    },
+    {
+     "zh": "下雨了，你带伞了吗？",
+     "py": "Xià yǔ le, nǐ dài sǎn le ma?",
+     "en": "It's raining. Did you bring an umbrella?"
+    }
+   ]
+  },
+  {
+   "n": 73,
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "en": "early",
+   "pos": "adj",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "你今天来得很早。",
+     "py": "Nǐ jīntiān lái de hěn zǎo.",
+     "en": "You came very early today."
+    },
+    {
+     "zh": "现在太早了，商店没开门。",
+     "py": "Xiànzài tài zǎo le, shāngdiàn méi kāimén.",
+     "en": "It's too early now; the shops aren't open."
+    }
+   ]
+  },
+  {
+   "n": 74,
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "en": "breakfast",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "我每天七点吃早饭。",
+     "py": "Wǒ měi tiān qī diǎn chī zǎofàn.",
+     "en": "I eat breakfast at seven every day."
+    },
+    {
+     "zh": "你早饭吃了什么？",
+     "py": "Nǐ zǎofàn chī le shénme?",
+     "en": "What did you have for breakfast?"
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "hanzi": "这边",
+   "pinyin": "zhèbiān",
+   "en": "this side; here",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "请到这边来。",
+     "py": "Qǐng dào zhèbiān lái.",
+     "en": "Please come over here."
+    },
+    {
+     "zh": "这边有很多饭店。",
+     "py": "Zhèbiān yǒu hěn duō fàndiàn.",
+     "en": "There are many restaurants around here."
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "hanzi": "这个",
+   "pinyin": "zhège",
+   "en": "this; this one",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "这个多少钱？",
+     "py": "Zhège duōshao qián?",
+     "en": "How much is this?"
+    },
+    {
+     "zh": "我很喜欢这个电影。",
+     "py": "Wǒ hěn xǐhuan zhège diànyǐng.",
+     "en": "I really like this movie."
+    }
+   ]
+  },
+  {
+   "n": 77,
+   "hanzi": "这里",
+   "pinyin": "zhèlǐ",
+   "en": "here",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "这里是我的学校。",
+     "py": "Zhèlǐ shì wǒ de xuéxiào.",
+     "en": "This is my school."
+    },
+    {
+     "zh": "我在这里住了一年。",
+     "py": "Wǒ zài zhèlǐ zhù le yì nián.",
+     "en": "I have lived here for a year."
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "hanzi": "这些",
+   "pinyin": "zhèxiē",
+   "en": "these",
+   "pos": "pron",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "这些都是我的书。",
+     "py": "Zhèxiē dōu shì wǒ de shū.",
+     "en": "These are all my books."
+    },
+    {
+     "zh": "这些菜很好吃。",
+     "py": "Zhèxiē cài hěn hǎochī.",
+     "en": "These dishes are delicious."
+    }
+   ]
+  },
+  {
+   "n": 79,
+   "hanzi": "中学",
+   "pinyin": "zhōngxué",
+   "en": "middle school",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "我哥哥是中学老师。",
+     "py": "Wǒ gēge shì zhōngxué lǎoshī.",
+     "en": "My older brother is a middle school teacher."
+    },
+    {
+     "zh": "她在一个中学工作。",
+     "py": "Tā zài yí ge zhōngxué gōngzuò.",
+     "en": "She works at a middle school."
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "hanzi": "中学生",
+   "pinyin": "zhōngxuéshēng",
+   "en": "secondary school student",
+   "pos": "noun",
+   "level": "HSK 1",
+   "date": "2026-12-21",
+   "examples": [
+    {
+     "zh": "我儿子是中学生。",
+     "py": "Wǒ érzi shì zhōngxuéshēng.",
+     "en": "My son is a secondary school student."
+    },
+    {
+     "zh": "中学生每天要学习很多东西。",
+     "py": "Zhōngxuéshēng měi tiān yào xuéxí hěn duō dōngxi.",
+     "en": "Secondary school students have to study a lot every day."
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-21",
+  "category": "finance",
+  "title_zh": "医保个人账户里的钱，以后可以买商业健康保险",
+  "title_en": "Money in medical-insurance personal accounts can now be used to buy commercial health insurance",
+  "paragraphs": [
+    {
+      "zh": "国家医保局最近开了2026年的全国医疗保障工作会议。会上，国家医保局第一次明确表示：上班的职工可以用医保个人账户里的钱买商业健康保险，但保险产品要符合条件。",
+      "en": "The National Healthcare Security Administration recently held its 2026 national medical security work conference. At the meeting, the administration said clearly for the first time that working employees may use the money in their medical-insurance personal accounts to buy commercial health insurance, as long as the insurance product meets the requirements."
+    },
+    {
+      "zh": "很多职工都有医保个人账户，平时看病、买药可以用里面的钱。到2025年年底，全国这些账户里的钱加起来超过了1.5万亿元，比五年前多了将近5000亿元。",
+      "en": "Many employees have a medical-insurance personal account, and they can normally use the money in it to see a doctor or buy medicine. By the end of 2025, the money in all these accounts across the country added up to more than 1.5 trillion yuan, nearly 500 billion yuan more than five years earlier."
+    },
+    {
+      "zh": "现在，用个人账户买商业保险还在试点阶段。目前进行试点的地方主要有浙江、上海和西藏等。在上海，有27种商业健康保险可以用个人账户付钱。",
+      "en": "At present, using personal accounts to buy commercial insurance is still at the pilot stage, mainly in places such as Zhejiang, Shanghai and Tibet. In Shanghai, 27 kinds of commercial health insurance can be paid for with a personal account."
+    },
+    {
+      "zh": "各地的规定不一样。在浙江，只有账户里超过4000元的那部分钱才能用来买保险。在西藏，账户里的钱要多于3000元，而且每年最多只能用1500元。",
+      "en": "The rules are different in each place. In Zhejiang, only the part of the money above 4,000 yuan in the account can be used to buy insurance. In Tibet, the account must hold more than 3,000 yuan, and at most 1,500 yuan can be used each year."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103498435.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "医保",
+      "pinyin": "yībǎo",
+      "en": "medical insurance (short for 医疗保险)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "personal; individual",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "en": "account",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商业",
+      "pinyin": "shāngyè",
+      "en": "commercial; business",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "保险",
+      "pinyin": "bǎoxiǎn",
+      "en": "insurance",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "国家医保局",
+      "pinyin": "Guójiā Yībǎo Jú",
+      "en": "National Healthcare Security Administration",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "全国",
+      "pinyin": "quánguó",
+      "en": "nationwide; national",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "医疗",
+      "pinyin": "yīliáo",
+      "en": "medical (care)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "保障",
+      "pinyin": "bǎozhàng",
+      "en": "security; to guarantee",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "明确",
+      "pinyin": "míngquè",
+      "en": "clearly; to make clear",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "职工",
+      "pinyin": "zhígōng",
+      "en": "employee; worker",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "万亿",
+      "pinyin": "wànyì",
+      "en": "trillion",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "将近",
+      "pinyin": "jiāngjìn",
+      "en": "nearly; almost",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "试点",
+      "pinyin": "shìdiǎn",
+      "en": "pilot (scheme); to run a trial",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "阶段",
+      "pinyin": "jiēduàn",
+      "en": "stage; phase",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "西藏",
+      "pinyin": "Xīzàng",
+      "en": "Tibet",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "里",
+      "py": "li",
+      "en": "in; inside"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "later; from now on"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "健康",
+      "py": "jiànkāng",
+      "en": "health; healthy"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (a meeting)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle for completed action)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "工作",
+      "py": "gōngzuò",
+      "en": "work"
+    },
+    {
+      "w": "会议",
+      "py": "huìyì",
+      "en": "meeting; conference"
+    },
+    {
+      "w": "会上",
+      "py": "huì shang",
+      "en": "at the meeting"
+    },
+    {
+      "w": "第一次",
+      "py": "dì-yī cì",
+      "en": "the first time"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to state; to say"
+    },
+    {
+      "w": "上班",
+      "py": "shàngbān",
+      "en": "to go to work; working"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "但",
+      "py": "dàn",
+      "en": "but"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "must; to need to"
+    },
+    {
+      "w": "符合",
+      "py": "fúhé",
+      "en": "to meet; to conform to"
+    },
+    {
+      "w": "条件",
+      "py": "tiáojiàn",
+      "en": "requirements; conditions"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have"
+    },
+    {
+      "w": "平时",
+      "py": "píngshí",
+      "en": "normally; usually"
+    },
+    {
+      "w": "看病",
+      "py": "kànbìng",
+      "en": "to see a doctor"
+    },
+    {
+      "w": "买药",
+      "py": "mǎi yào",
+      "en": "to buy medicine"
+    },
+    {
+      "w": "里面",
+      "py": "lǐmiàn",
+      "en": "inside"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "by (a time); until"
+    },
+    {
+      "w": "年底",
+      "py": "niándǐ",
+      "en": "end of the year"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "加起来",
+      "py": "jiā qǐlai",
+      "en": "to add up"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to exceed; more than"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "compared with; than"
+    },
+    {
+      "w": "五",
+      "py": "wǔ",
+      "en": "five"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "before; ago"
+    },
+    {
+      "w": "目前",
+      "py": "mùqián",
+      "en": "at present"
+    },
+    {
+      "w": "地方",
+      "py": "dìfang",
+      "en": "place"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more"
+    },
+    {
+      "w": "亿",
+      "py": "yì",
+      "en": "hundred million"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now; at present"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "still"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly"
+    },
+    {
+      "w": "浙江",
+      "py": "Zhèjiāng",
+      "en": "Zhejiang (province)"
+    },
+    {
+      "w": "上海",
+      "py": "Shànghǎi",
+      "en": "Shanghai"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; etc."
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "进行",
+      "py": "jìnxíng",
+      "en": "to be carried out"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "付钱",
+      "py": "fù qián",
+      "en": "to pay"
+    },
+    {
+      "w": "各地",
+      "py": "gè dì",
+      "en": "each place; various places"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "不一样",
+      "py": "bù yíyàng",
+      "en": "different"
+    },
+    {
+      "w": "只有",
+      "py": "zhǐyǒu",
+      "en": "only"
+    },
+    {
+      "w": "那",
+      "py": "nà",
+      "en": "that"
+    },
+    {
+      "w": "部分",
+      "py": "bùfen",
+      "en": "part"
+    },
+    {
+      "w": "才",
+      "py": "cái",
+      "en": "only then"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "用来",
+      "py": "yòng lái",
+      "en": "to be used for"
+    },
+    {
+      "w": "多于",
+      "py": "duōyú",
+      "en": "more than"
+    },
+    {
+      "w": "而且",
+      "py": "érqiě",
+      "en": "and also; moreover"
+    },
+    {
+      "w": "每年",
+      "py": "měi nián",
+      "en": "every year"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "at most"
+    },
+    {
+      "w": "只能",
+      "py": "zhǐ néng",
+      "en": "can only"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "pos": "noun",
+      "en": "account (bank, insurance, online)",
+      "note": "Common: 银行账户 (bank account), 个人账户 (personal account), 开账户/开户 (open an account), 账户余额 (account balance).",
+      "examples": [
+        {
+          "zh": "很多年轻人在手机上就能开一个银行账户。",
+          "py": "Hěn duō niánqīngrén zài shǒujī shang jiù néng kāi yí ge yínháng zhànghù.",
+          "en": "Many young people can open a bank account right on their phones."
+        },
+        {
+          "zh": "我每个月都会看一下账户里还剩多少钱。",
+          "py": "Wǒ měi ge yuè dōu huì kàn yíxià zhànghù li hái shèng duōshao qián.",
+          "en": "Every month I check how much money is left in my account."
+        },
+        {
+          "zh": "这个报表按账户类型统计了上个月的活跃用户。",
+          "py": "Zhège bàobiǎo àn zhànghù lèixíng tǒngjì le shàng ge yuè de huóyuè yònghù.",
+          "en": "This report counts last month's active users by account type."
+        }
+      ]
+    },
+    {
+      "hanzi": "保险",
+      "pinyin": "bǎoxiǎn",
+      "pos": "noun / adjective",
+      "en": "insurance; safe, secure",
+      "note": "Common: 买保险 (buy insurance), 健康保险 (health insurance), 保险公司 (insurance company), 车险 (car insurance); as adjective 这样比较保险 (this is safer).",
+      "examples": [
+        {
+          "zh": "新规定让更多人可以买商业保险。",
+          "py": "Xīn guīdìng ràng gèng duō rén kěyǐ mǎi shāngyè bǎoxiǎn.",
+          "en": "The new rule lets more people buy commercial insurance."
+        },
+        {
+          "zh": "出国旅行以前，最好买一份旅游保险。",
+          "py": "Chūguó lǚxíng yǐqián, zuìhǎo mǎi yí fèn lǚyóu bǎoxiǎn.",
+          "en": "Before travelling abroad, it's best to buy travel insurance."
+        },
+        {
+          "zh": "数据先备份一下吧，这样比较保险。",
+          "py": "Shùjù xiān bèifèn yíxià ba, zhèyàng bǐjiào bǎoxiǎn.",
+          "en": "Let's back up the data first; that's safer."
+        }
+      ]
+    }
+  ]
+}
