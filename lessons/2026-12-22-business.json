@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-22",
+  "category": "business",
+  "title_zh": "股价不到1元，绿地控股决定花钱买回自己的股票",
+  "title_en": "With its share price under 1 yuan, Greenland Holdings decides to spend money buying back its own shares",
+  "paragraphs": [
+    {
+      "zh": "绿地控股是一家总部在上海的大型房地产公司。12月21日，它的收盘价是0.88元。前一个交易日，也就是12月18日，价格也不到1元。",
+      "en": "Greenland Holdings is a large property company with its headquarters in Shanghai. On December 21, its closing price was 0.88 yuan. On the previous trading day, December 18, the price was also below 1 yuan."
+    },
+    {
+      "zh": "按照上海证券交易所的规定，如果一只A股连续20个交易日的收盘价都低于1元，这家公司就要退市。",
+      "en": "Under the rules of the Shanghai Stock Exchange, if an A-share's closing price is below 1 yuan for 20 trading days in a row, the company must be delisted."
+    },
+    {
+      "zh": "21日晚上，绿地控股公布了两个办法。第一，公司准备用5000万到1亿元回购股份，每股最多花1.1元。第二，董事长张玉良和其他一些管理人员打算在6个月内买公司的股票，一共花1500万到2000万元。",
+      "en": "On the evening of the 21st, Greenland announced two measures. First, the company plans to use 50 million to 100 million yuan to buy back shares, paying at most 1.1 yuan per share. Second, chairman Zhang Yuliang and some other managers plan to buy the company's shares within 6 months, spending 15 million to 20 million yuan in total."
+    },
+    {
+      "zh": "今年前三个季度，绿地控股的营收是905亿元，比去年同期少了约29%。公司亏损7.2亿元，但是比去年同期少了很多。",
+      "en": "In the first three quarters of this year, Greenland's revenue was 90.5 billion yuan, about 29% less than in the same period last year. The company lost 720 million yuan, but this was much less than in the same period last year."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103500361.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "股价",
+      "pinyin": "gǔjià",
+      "en": "share price",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "绿地控股",
+      "pinyin": "Lǜdì Kònggǔ",
+      "en": "Greenland Holdings (a Chinese property company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; shares",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "en": "headquarters",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "大型",
+      "pinyin": "dàxíng",
+      "en": "large; large-scale",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "房地产",
+      "pinyin": "fángdìchǎn",
+      "en": "real estate; property",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "收盘价",
+      "pinyin": "shōupánjià",
+      "en": "closing price",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "交易日",
+      "pinyin": "jiāoyìrì",
+      "en": "trading day",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "上海证券交易所",
+      "pinyin": "Shànghǎi Zhèngquàn Jiāoyìsuǒ",
+      "en": "Shanghai Stock Exchange",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "A股",
+      "pinyin": "A gǔ",
+      "en": "A-share (share traded in yuan in mainland China)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "连续",
+      "pinyin": "liánxù",
+      "en": "in a row; continuous",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "低于",
+      "pinyin": "dīyú",
+      "en": "lower than; below",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "退市",
+      "pinyin": "tuìshì",
+      "en": "to be delisted from the stock exchange",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "回购",
+      "pinyin": "huígòu",
+      "en": "to buy back; (share) buyback",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股份",
+      "pinyin": "gǔfèn",
+      "en": "shares; stock",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "每股",
+      "pinyin": "měi gǔ",
+      "en": "per share",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "董事长",
+      "pinyin": "dǒngshìzhǎng",
+      "en": "chairman of the board",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "人员",
+      "pinyin": "rényuán",
+      "en": "staff; personnel",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "en": "quarter (of a year)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "营收",
+      "pinyin": "yíngshōu",
+      "en": "revenue",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "en": "the same period",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "亏损",
+      "pinyin": "kuīsǔn",
+      "en": "to make a loss; loss",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "不到",
+      "py": "bú dào",
+      "en": "less than; under"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "花钱",
+      "py": "huā qián",
+      "en": "to spend money"
+    },
+    {
+      "w": "买回",
+      "py": "mǎihuí",
+      "en": "to buy back"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; one's own"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "a; one (measure word for companies)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "上海",
+      "py": "Shànghǎi",
+      "en": "Shanghai"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "前一个",
+      "py": "qián yí ge",
+      "en": "the previous"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "就是",
+      "py": "jiù shì",
+      "en": "is exactly; is just"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "一只",
+      "py": "yì zhī",
+      "en": "one (measure word for a stock)"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "这家",
+      "py": "zhè jiā",
+      "en": "this (company)"
+    },
+    {
+      "w": "就要",
+      "py": "jiù yào",
+      "en": "then must; will have to"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "两个",
+      "py": "liǎng ge",
+      "en": "two"
+    },
+    {
+      "w": "办法",
+      "py": "bànfǎ",
+      "en": "way; measure"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "准备",
+      "py": "zhǔnbèi",
+      "en": "to plan to; to prepare"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; up to"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "at most"
+    },
+    {
+      "w": "花",
+      "py": "huā",
+      "en": "to spend"
+    },
+    {
+      "w": "第二",
+      "py": "dì-èr",
+      "en": "second"
+    },
+    {
+      "w": "张玉良",
+      "py": "Zhāng Yùliáng",
+      "en": "Zhang Yuliang (chairman of Greenland)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "其他",
+      "py": "qítā",
+      "en": "other"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage; management"
+    },
+    {
+      "w": "打算",
+      "py": "dǎsuàn",
+      "en": "to plan to"
+    },
+    {
+      "w": "内",
+      "py": "nèi",
+      "en": "within"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "前三个",
+      "py": "qián sān ge",
+      "en": "the first three"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "compared with; than"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "fewer; less"
+    },
+    {
+      "w": "约",
+      "py": "yuē",
+      "en": "about; around"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "回购",
+      "pinyin": "huígòu",
+      "pos": "verb / noun",
+      "en": "to buy back; buyback, repurchase",
+      "note": "Common: 回购股份 / 股份回购 (share buyback), 回购计划 (buyback plan), 回购价格 (buyback price).",
+      "examples": [
+        {
+          "zh": "这家公司计划用两亿元回购股份。",
+          "py": "Zhè jiā gōngsī jìhuà yòng liǎng yì yuán huígòu gǔfèn.",
+          "en": "This company plans to use 200 million yuan to buy back shares."
+        },
+        {
+          "zh": "那家手机店可以回购旧手机。",
+          "py": "Nà jiā shǒujī diàn kěyǐ huígòu jiù shǒujī.",
+          "en": "That phone shop can buy back old phones."
+        },
+        {
+          "zh": "我把五家公司的回购金额做成了一张表格。",
+          "py": "Wǒ bǎ wǔ jiā gōngsī de huígòu jīn'é zuòchéng le yì zhāng biǎogé.",
+          "en": "I put the buyback amounts of five companies into a table."
+        }
+      ]
+    },
+    {
+      "hanzi": "亏损",
+      "pinyin": "kuīsǔn",
+      "pos": "verb / noun",
+      "en": "to make a loss; loss (of money)",
+      "note": "Opposite of 盈利 (yínglì, to make a profit). Common: 亏损 + amount, 连续亏损 (losses in a row), 减少亏损 (reduce losses).",
+      "examples": [
+        {
+          "zh": "这家汽车公司去年亏损了三亿元。",
+          "py": "Zhè jiā qìchē gōngsī qùnián kuīsǔn le sān yì yuán.",
+          "en": "This car company lost 300 million yuan last year."
+        },
+        {
+          "zh": "他开的小饭馆前半年一直亏损。",
+          "py": "Tā kāi de xiǎo fànguǎn qián bàn nián yìzhí kuīsǔn.",
+          "en": "The small restaurant he runs lost money throughout its first half year."
+        },
+        {
+          "zh": "从数据可以看出，这个业务的亏损正在减少。",
+          "py": "Cóng shùjù kěyǐ kànchū, zhège yèwù de kuīsǔn zhèngzài jiǎnshǎo.",
+          "en": "The data shows that this business's losses are shrinking."
+        }
+      ]
+    }
+  ]
+}

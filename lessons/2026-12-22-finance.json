@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-22",
+  "category": "finance",
+  "title_zh": "12月LPR还是没变，已经19个月没有调整了",
+  "title_en": "The LPR stayed the same in December and has not been adjusted for 19 months",
+  "paragraphs": [
+    {
+      "zh": "12月21日上午，中国公布了这个月的LPR。一年期的LPR是3.0%，五年期以上的是3.5%，都和11月一样。从2025年6月开始，每个月公布的数字都没有变过，已经19个月了。",
+      "en": "On the morning of December 21, China announced this month's LPR. The one-year LPR is 3.0% and the rate for five years and above is 3.5%, both the same as in November. Since June 2025, the figures announced each month have not changed; it has now been 19 months."
+    },
+    {
+      "zh": "LPR的中文名字是“贷款市场报价利率”。银行决定贷款利率的时候，会参考它。中国人民银行让全国银行间同业拆借中心每个月公布一次。",
+      "en": "The LPR's Chinese name is 贷款市场报价利率 (Loan Prime Rate). Banks refer to it when they decide their loan rates. The People's Bank of China has the National Interbank Funding Center announce it once a month."
+    },
+    {
+      "zh": "LPR有两种。一年期的主要跟企业短期贷款和个人消费贷款有关，五年期以上的主要跟买房贷款有关。比如，很多家庭的房贷利率会跟着五年期以上的LPR变化。",
+      "en": "There are two kinds of LPR. The one-year rate is mainly related to short-term business loans and personal consumer loans, and the rate for five years and above is mainly related to home loans. For example, many families' mortgage rates change along with the LPR for five years and above."
+    },
+    {
+      "zh": "上一次调整是在2025年5月，那时候两种LPR都下降了0.1个百分点。这次公布的利率会一直用到下一次公布的时候。",
+      "en": "The last adjustment was in May 2025, when both kinds of LPR fell by 0.1 percentage points. The rates announced this time will be used until the next announcement."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://m.21jingji.com/article/20261221/herald/0b92747ed57db02e9d3b30223a48d05d.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "LPR",
+      "pinyin": "LPR",
+      "en": "Loan Prime Rate, China's benchmark lending rate",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "en": "to adjust; adjustment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "一年期",
+      "pinyin": "yì nián qī",
+      "en": "one-year (term)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "五年期",
+      "pinyin": "wǔ nián qī",
+      "en": "five-year (term)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "贷款市场报价利率",
+      "pinyin": "dàikuǎn shìchǎng bàojià lìlǜ",
+      "en": "Loan Prime Rate (LPR)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "en": "loan; to lend",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "参考",
+      "pinyin": "cānkǎo",
+      "en": "to refer to; reference",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "全国银行间同业拆借中心",
+      "pinyin": "Quánguó Yínhángjiān Tóngyè Chāijiè Zhōngxīn",
+      "en": "National Interbank Funding Center",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "短期",
+      "pinyin": "duǎnqī",
+      "en": "short-term",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "消费",
+      "pinyin": "xiāofèi",
+      "en": "consumption; to spend",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "en": "to be related to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "家庭",
+      "pinyin": "jiātíng",
+      "en": "family; household",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "房贷",
+      "pinyin": "fángdài",
+      "en": "home loan; mortgage",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "en": "to fall; to go down",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "en": "percentage point",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "还是",
+      "py": "háishi",
+      "en": "still"
+    },
+    {
+      "w": "没变",
+      "py": "méi biàn",
+      "en": "didn't change"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not have; did not"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "上午",
+      "py": "shàngwǔ",
+      "en": "morning"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "以上",
+      "py": "yǐshàng",
+      "en": "and above; more than"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "一样",
+      "py": "yíyàng",
+      "en": "the same"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from; since"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start; beginning"
+    },
+    {
+      "w": "每个",
+      "py": "měi ge",
+      "en": "every; each"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "number; figure"
+    },
+    {
+      "w": "变过",
+      "py": "biànguo",
+      "en": "has changed (before)"
+    },
+    {
+      "w": "中文",
+      "py": "Zhōngwén",
+      "en": "Chinese (language)"
+    },
+    {
+      "w": "名字",
+      "py": "míngzi",
+      "en": "name"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; would"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; to have (someone do)"
+    },
+    {
+      "w": "一次",
+      "py": "yí cì",
+      "en": "once; one time"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "两种",
+      "py": "liǎng zhǒng",
+      "en": "two kinds"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main; mainly"
+    },
+    {
+      "w": "跟",
+      "py": "gēn",
+      "en": "with"
+    },
+    {
+      "w": "买房",
+      "py": "mǎi fáng",
+      "en": "to buy a home"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "跟着",
+      "py": "gēnzhe",
+      "en": "following; along with"
+    },
+    {
+      "w": "变化",
+      "py": "biànhuà",
+      "en": "to change; change"
+    },
+    {
+      "w": "上一次",
+      "py": "shàng yí cì",
+      "en": "last time; the previous time"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "那时候",
+      "py": "nà shíhou",
+      "en": "at that time"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "一直",
+      "py": "yìzhí",
+      "en": "all along; continuously"
+    },
+    {
+      "w": "用到",
+      "py": "yòngdào",
+      "en": "to be used until"
+    },
+    {
+      "w": "下一次",
+      "py": "xià yí cì",
+      "en": "next time"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "pos": "noun / verb",
+      "en": "loan; to lend or borrow (from a bank)",
+      "note": "Common: 贷款利率 (loan rate), 申请贷款 (apply for a loan), 买房贷款 (home loan), 还贷款 (huán dàikuǎn, repay a loan).",
+      "examples": [
+        {
+          "zh": "这家银行下调了小企业的贷款利率。",
+          "py": "Zhè jiā yínháng xiàtiáo le xiǎo qǐyè de dàikuǎn lìlǜ.",
+          "en": "This bank lowered its loan rate for small businesses."
+        },
+        {
+          "zh": "他们打算贷款买一套房子。",
+          "py": "Tāmen dǎsuàn dàikuǎn mǎi yí tào fángzi.",
+          "en": "They plan to take out a loan to buy a home."
+        },
+        {
+          "zh": "我们分析了上个月申请贷款的用户数据。",
+          "py": "Wǒmen fēnxī le shàng ge yuè shēnqǐng dàikuǎn de yònghù shùjù.",
+          "en": "We analyzed the data on users who applied for loans last month."
+        }
+      ]
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "pos": "noun (measure)",
+      "en": "percentage point",
+      "note": "Used for the difference between two percentages: 上升/下降 + number + 个百分点. From 3% to 4% is 1个百分点, not 1%.",
+      "examples": [
+        {
+          "zh": "央行把利率下调了0.25个百分点。",
+          "py": "Yāngháng bǎ lìlǜ xiàtiáo le líng diǎn èr wǔ ge bǎifēndiǎn.",
+          "en": "The central bank cut the interest rate by 0.25 percentage points."
+        },
+        {
+          "zh": "这个月的转化率比上个月高了两个百分点。",
+          "py": "Zhège yuè de zhuǎnhuàlǜ bǐ shàng ge yuè gāo le liǎng ge bǎifēndiǎn.",
+          "en": "This month's conversion rate is two percentage points higher than last month's."
+        },
+        {
+          "zh": "我们班通过考试的人从80%变成85%，多了5个百分点。",
+          "py": "Wǒmen bān tōngguò kǎoshì de rén cóng bǎi fēnzhī bāshí biànchéng bǎi fēnzhī bāshíwǔ, duō le wǔ ge bǎifēndiǎn.",
+          "en": "The share of our class who passed the exam went from 80% to 85%, up 5 percentage points."
+        }
+      ]
+    }
+  ]
+}

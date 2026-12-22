@@ -1680,6 +1680,426 @@
      "en": "Secondary school students have to study a lot every day."
     }
    ]
+  },
+  {
+   "n": 81,
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "en": "to prepare a meal; to cook",
+   "pos": "phrase",
+   "level": "HSK 1",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "妈妈在做饭。",
+     "py": "Māma zài zuò fàn.",
+     "en": "Mom is cooking."
+    },
+    {
+     "zh": "我不会做饭。",
+     "py": "Wǒ bú huì zuò fàn.",
+     "en": "I can't cook."
+    }
+   ]
+  },
+  {
+   "n": 82,
+   "hanzi": "白色",
+   "pinyin": "báisè",
+   "en": "white",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我喜欢白色的衣服。",
+     "py": "Wǒ xǐhuan báisè de yīfu.",
+     "en": "I like white clothes."
+    },
+    {
+     "zh": "那辆白色的车是我的。",
+     "py": "Nà liàng báisè de chē shì wǒ de.",
+     "en": "That white car is mine."
+    }
+   ]
+  },
+  {
+   "n": 83,
+   "hanzi": "帮",
+   "pinyin": "bāng",
+   "en": "to help; for sb (i.e. as a help); to assist",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "你能帮我一下吗？",
+     "py": "Nǐ néng bāng wǒ yíxià ma?",
+     "en": "Can you help me for a moment?"
+    },
+    {
+     "zh": "他常常帮妈妈做饭。",
+     "py": "Tā chángcháng bāng māma zuò fàn.",
+     "en": "He often helps his mom cook."
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "hanzi": "本子",
+   "pinyin": "běnzi",
+   "en": "notebook; book",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我买了两个本子。",
+     "py": "Wǒ mǎi le liǎng ge běnzi.",
+     "en": "I bought two notebooks."
+    },
+    {
+     "zh": "请把名字写在本子上。",
+     "py": "Qǐng bǎ míngzi xiě zài běnzi shang.",
+     "en": "Please write your name in the notebook."
+    }
+   ]
+  },
+  {
+   "n": 85,
+   "hanzi": "笔",
+   "pinyin": "bǐ",
+   "en": "pen; pencil",
+   "pos": "noun, measure",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我可以用一下你的笔吗？",
+     "py": "Wǒ kěyǐ yòng yíxià nǐ de bǐ ma?",
+     "en": "May I use your pen for a moment?"
+    },
+    {
+     "zh": "这支笔是谁的？",
+     "py": "Zhè zhī bǐ shì shéi de?",
+     "en": "Whose pen is this?"
+    }
+   ]
+  },
+  {
+   "n": 86,
+   "hanzi": "不错",
+   "pinyin": "búcuò",
+   "en": "pretty good; not bad; correct",
+   "pos": "adj",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "这家饭馆的菜不错。",
+     "py": "Zhè jiā fànguǎn de cài búcuò.",
+     "en": "The food at this restaurant is pretty good."
+    },
+    {
+     "zh": "你的汉语说得不错。",
+     "py": "Nǐ de Hànyǔ shuō de búcuò.",
+     "en": "You speak Chinese quite well."
+    }
+   ]
+  },
+  {
+   "n": 87,
+   "hanzi": "不好意思",
+   "pinyin": "bù hǎoyìsi",
+   "en": "to feel embarrassed; to find it embarrassing; to be sorry (for inconveniencing sb)",
+   "pos": "phrase",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "不好意思，我来晚了。",
+     "py": "Bù hǎoyìsi, wǒ lái wǎn le.",
+     "en": "Sorry, I'm late."
+    },
+    {
+     "zh": "不好意思，请问现在几点？",
+     "py": "Bù hǎoyìsi, qǐngwèn xiànzài jǐ diǎn?",
+     "en": "Excuse me, what time is it now?"
+    }
+   ]
+  },
+  {
+   "n": 88,
+   "hanzi": "车站",
+   "pinyin": "chēzhàn",
+   "en": "rail station; bus stop",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我在车站等你。",
+     "py": "Wǒ zài chēzhàn děng nǐ.",
+     "en": "I'll wait for you at the station."
+    },
+    {
+     "zh": "车站离我家很近。",
+     "py": "Chēzhàn lí wǒ jiā hěn jìn.",
+     "en": "The station is very close to my home."
+    }
+   ]
+  },
+  {
+   "n": 89,
+   "hanzi": "出国",
+   "pinyin": "chūguó",
+   "en": "to go abroad; to leave the country",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "他明年要出国学习。",
+     "py": "Tā míngnián yào chūguó xuéxí.",
+     "en": "He is going abroad to study next year."
+    },
+    {
+     "zh": "我没出过国，很想出国看看。",
+     "py": "Wǒ méi chūguo guó, hěn xiǎng chūguó kànkan.",
+     "en": "I've never been abroad, and I'd really like to go and see."
+    }
+   ]
+  },
+  {
+   "n": 90,
+   "hanzi": "出来",
+   "pinyin": "chūlái",
+   "en": "to come out; to appear; to arise",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "他从房间里出来了。",
+     "py": "Tā cóng fángjiān li chūlái le.",
+     "en": "He came out of the room."
+    },
+    {
+     "zh": "太阳出来了。",
+     "py": "Tàiyáng chūlái le.",
+     "en": "The sun has come out."
+    }
+   ]
+  },
+  {
+   "n": 91,
+   "hanzi": "出门",
+   "pinyin": "chūmén",
+   "en": "to go out; to leave home; to go on a journey",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我每天七点出门。",
+     "py": "Wǒ měi tiān qī diǎn chūmén.",
+     "en": "I leave home at seven every day."
+    },
+    {
+     "zh": "出门的时候别忘了带手机。",
+     "py": "Chūmén de shíhou bié wàng le dài shǒujī.",
+     "en": "Don't forget to take your phone when you go out."
+    }
+   ]
+  },
+  {
+   "n": 92,
+   "hanzi": "出去",
+   "pinyin": "chūqù",
+   "en": "to go out",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我想出去走走。",
+     "py": "Wǒ xiǎng chūqù zǒuzou.",
+     "en": "I want to go out for a walk."
+    },
+    {
+     "zh": "他刚出去，一会儿就回来。",
+     "py": "Tā gāng chūqù, yíhuìr jiù huílái.",
+     "en": "He just went out and will be back soon."
+    }
+   ]
+  },
+  {
+   "n": 93,
+   "hanzi": "床",
+   "pinyin": "chuáng",
+   "en": "bed",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我的房间里有一张床。",
+     "py": "Wǒ de fángjiān li yǒu yì zhāng chuáng.",
+     "en": "There is a bed in my room."
+    },
+    {
+     "zh": "他已经上床睡觉了。",
+     "py": "Tā yǐjīng shàng chuáng shuìjiào le.",
+     "en": "He has already gone to bed."
+    }
+   ]
+  },
+  {
+   "n": 94,
+   "hanzi": "词",
+   "pinyin": "cí",
+   "en": "word; statement; speech",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "这个词是什么意思？",
+     "py": "Zhège cí shì shénme yìsi?",
+     "en": "What does this word mean?"
+    },
+    {
+     "zh": "我今天学了二十个词。",
+     "py": "Wǒ jīntiān xué le èrshí ge cí.",
+     "en": "I learned twenty words today."
+    }
+   ]
+  },
+  {
+   "n": 95,
+   "hanzi": "从小",
+   "pinyin": "cóngxiǎo",
+   "en": "from childhood; from a young age",
+   "pos": "adv",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我从小就喜欢运动。",
+     "py": "Wǒ cóngxiǎo jiù xǐhuan yùndòng.",
+     "en": "I have liked sports since I was little."
+    },
+    {
+     "zh": "他从小在北京长大。",
+     "py": "Tā cóngxiǎo zài Běijīng zhǎngdà.",
+     "en": "He grew up in Beijing from a young age."
+    }
+   ]
+  },
+  {
+   "n": 96,
+   "hanzi": "打",
+   "pinyin": "dǎ",
+   "en": "to hit; to play (ball games); to make (a phone call)",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "他每天下午打篮球。",
+     "py": "Tā měi tiān xiàwǔ dǎ lánqiú.",
+     "en": "He plays basketball every afternoon."
+    },
+    {
+     "zh": "请不要打人。",
+     "py": "Qǐng búyào dǎ rén.",
+     "en": "Please don't hit people."
+    }
+   ]
+  },
+  {
+   "n": 97,
+   "hanzi": "打车",
+   "pinyin": "dǎchē",
+   "en": "to take a taxi (in town); to hitch a lift",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "时间来不及了，我们打车去吧。",
+     "py": "Shíjiān láibují le, wǒmen dǎchē qù ba.",
+     "en": "We're running out of time; let's take a taxi."
+    },
+    {
+     "zh": "从这儿打车到机场要多少钱？",
+     "py": "Cóng zhèr dǎchē dào jīchǎng yào duōshao qián?",
+     "en": "How much is a taxi from here to the airport?"
+    }
+   ]
+  },
+  {
+   "n": 98,
+   "hanzi": "打开",
+   "pinyin": "dǎkāi",
+   "en": "to open; to turn on; to show (a ticket)",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "请打开书，看第十页。",
+     "py": "Qǐng dǎkāi shū, kàn dì-shí yè.",
+     "en": "Please open your book and look at page ten."
+    },
+    {
+     "zh": "我可以打开门吗？",
+     "py": "Wǒ kěyǐ dǎkāi mén ma?",
+     "en": "May I open the door?"
+    }
+   ]
+  },
+  {
+   "n": 99,
+   "hanzi": "但",
+   "pinyin": "dàn",
+   "en": "but; yet; however",
+   "pos": "conj, adv",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "我很累，但很高兴。",
+     "py": "Wǒ hěn lèi, dàn hěn gāoxìng.",
+     "en": "I'm tired but happy."
+    },
+    {
+     "zh": "这件衣服很漂亮，但太贵了。",
+     "py": "Zhè jiàn yīfu hěn piàoliang, dàn tài guì le.",
+     "en": "This piece of clothing is beautiful, but too expensive."
+    }
+   ]
+  },
+  {
+   "n": 100,
+   "hanzi": "动",
+   "pinyin": "dòng",
+   "en": "(of sth) to move; to touch; to set in movement",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-22",
+   "examples": [
+    {
+     "zh": "别动，我给你照张相。",
+     "py": "Bié dòng, wǒ gěi nǐ zhào zhāng xiàng.",
+     "en": "Don't move, I'll take a photo of you."
+    },
+    {
+     "zh": "他站在那儿没动。",
+     "py": "Tā zhàn zài nàr méi dòng.",
+     "en": "He stood there without moving."
+    }
+   ]
   }
  ]
 }

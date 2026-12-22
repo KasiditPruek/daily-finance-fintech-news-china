@@ -1,0 +1,572 @@
+{
+  "date": "2026-12-22",
+  "category": "banking",
+  "title_zh": "今年银行一共收到3418张罚单，比去年同期少了约四分之一",
+  "title_en": "Banks have received 3,418 penalty notices this year, about a quarter fewer than in the same period last year",
+  "paragraphs": [
+    {
+      "zh": "第一财经12月21日报道，按照企业预警通的不完全统计，今年中国的监管部门给银行开了3418张罚单，罚款和没收的钱加起来有20.71亿元。跟去年同一时期比，罚单少了约26%，钱少了约18%。",
+      "en": "Yicai reported on December 21 that, according to incomplete statistics from Qiyeyujingtong, China's regulators have issued 3,418 penalty notices to the banking industry this year, and the fines and confiscated money add up to 2.071 billion yuan. Compared with the same period last year, there were about 26% fewer notices and about 18% less money."
+    },
+    {
+      "zh": "被罚的不只是银行，还有员工等个人。今年个人一共被罚了3245次，也比去年少。其中，2634人受到警告，288人被禁止从事相关工作。",
+      "en": "It was not only banks that were punished, but also individuals such as employees. Individuals were punished 3,245 times in total this year, also fewer than last year. Among them, 2,634 people received warnings and 288 were banned from doing related work."
+    },
+    {
+      "zh": "差不多一半的罚单跟贷款业务有关，一共有1688张。很多问题是：银行借钱以前没有认真调查客户，或者借出去以后没有好好管理。",
+      "en": "Almost half of the notices, 1,688 in total, were related to the loan business. Many of the problems were that banks did not check customers carefully before lending, or did not manage the loans properly after lending."
+    },
+    {
+      "zh": "今年中国人民银行开出的最大一张罚单是给中国建设银行的，金额约4350万元。另外，有7家银行因为考核指标不符合规定被罚。在中国，管理银行的主要部门是中国人民银行和国家金融监督管理总局。",
+      "en": "The biggest penalty notice issued by the People's Bank of China this year went to China Construction Bank, for about 43.5 million yuan. In addition, 7 banks were punished because their performance targets did not meet the rules. In China, the main authorities that manage banks are the People's Bank of China and the National Financial Regulatory Administration."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103500084.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "罚单",
+      "pinyin": "fádān",
+      "en": "penalty notice; ticket",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "en": "the same period",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "四分之一",
+      "pinyin": "sì fēnzhī yī",
+      "en": "one quarter",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "企业预警通",
+      "pinyin": "Qǐyè Yùjǐngtōng",
+      "en": "a Chinese company-data service (Qiyeyujingtong)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "统计",
+      "pinyin": "tǒngjì",
+      "en": "statistics; to count",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "en": "to supervise; regulation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department; authority",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "罚款",
+      "pinyin": "fákuǎn",
+      "en": "a fine; to fine",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "没收",
+      "pinyin": "mòshōu",
+      "en": "to confiscate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "同一",
+      "pinyin": "tóngyī",
+      "en": "the same",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "时期",
+      "pinyin": "shíqī",
+      "en": "period (of time)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "罚",
+      "pinyin": "fá",
+      "en": "to punish; to fine",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "staff; employee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "警告",
+      "pinyin": "jǐnggào",
+      "en": "warning; to warn",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "从事",
+      "pinyin": "cóngshì",
+      "en": "to be engaged in (a line of work)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "相关",
+      "pinyin": "xiāngguān",
+      "en": "related",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "en": "loan; to lend",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; line of work",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "en": "to be related to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国建设银行",
+      "pinyin": "Zhōngguó Jiànshè Yínháng",
+      "en": "China Construction Bank (CCB)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "金额",
+      "pinyin": "jīn'é",
+      "en": "amount (of money)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "考核",
+      "pinyin": "kǎohé",
+      "en": "to assess (performance); assessment",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "指标",
+      "pinyin": "zhǐbiāo",
+      "en": "target; indicator",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "国家金融监督管理总局",
+      "pinyin": "Guójiā Jīnróng Jiāndū Guǎnlǐ Zǒngjú",
+      "en": "National Financial Regulatory Administration (NFRA)",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "收到",
+      "py": "shōudào",
+      "en": "to receive"
+    },
+    {
+      "w": "张",
+      "py": "zhāng",
+      "en": "(measure word for flat things)"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "compared with; than"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "fewer; less"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "约",
+      "py": "yuē",
+      "en": "about; around"
+    },
+    {
+      "w": "第一财经",
+      "py": "Dìyī Cáijīng",
+      "en": "Yicai (China Business Network)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "不完全",
+      "py": "bù wánquán",
+      "en": "incomplete"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to; to give"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to issue; to write out"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "加起来",
+      "py": "jiā qǐlai",
+      "en": "to add up"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "跟",
+      "py": "gēn",
+      "en": "with"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(passive marker) by"
+    },
+    {
+      "w": "不只",
+      "py": "bùzhǐ",
+      "en": "not only"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "还有",
+      "py": "hái yǒu",
+      "en": "also; there is also"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; etc."
+    },
+    {
+      "w": "次",
+      "py": "cì",
+      "en": "time (number of times)"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; people"
+    },
+    {
+      "w": "受到",
+      "py": "shòudào",
+      "en": "to receive; to be subjected to"
+    },
+    {
+      "w": "禁止",
+      "py": "jìnzhǐ",
+      "en": "to forbid; to ban"
+    },
+    {
+      "w": "工作",
+      "py": "gōngzuò",
+      "en": "to work; work"
+    },
+    {
+      "w": "差不多",
+      "py": "chàbuduō",
+      "en": "almost; about"
+    },
+    {
+      "w": "一半",
+      "py": "yíbàn",
+      "en": "half"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "借钱",
+      "py": "jiè qián",
+      "en": "to lend (or borrow) money"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not have; did not"
+    },
+    {
+      "w": "认真",
+      "py": "rènzhēn",
+      "en": "carefully; seriously"
+    },
+    {
+      "w": "调查",
+      "py": "diàochá",
+      "en": "to investigate; to check"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "借出去",
+      "py": "jiè chūqu",
+      "en": "to lend out"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "好好",
+      "py": "hǎohāo",
+      "en": "properly; well"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage; management"
+    },
+    {
+      "w": "开出",
+      "py": "kāichū",
+      "en": "to issue"
+    },
+    {
+      "w": "最大",
+      "py": "zuì dà",
+      "en": "biggest"
+    },
+    {
+      "w": "一张",
+      "py": "yì zhāng",
+      "en": "one (sheet)"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "符合",
+      "py": "fúhé",
+      "en": "to meet; to conform to"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main; mainly"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "pos": "verb / noun",
+      "en": "to supervise, to regulate; regulation",
+      "note": "Common: 监管部门 (regulator), 金融监管 (financial regulation), 加强监管 (strengthen regulation), 监管要求 (regulatory requirements).",
+      "examples": [
+        {
+          "zh": "监管部门要求银行保护好客户的信息。",
+          "py": "Jiānguǎn bùmén yāoqiú yínháng bǎohù hǎo kèhù de xìnxī.",
+          "en": "Regulators require banks to protect their customers' information well."
+        },
+        {
+          "zh": "大家都希望加强对食品安全的监管。",
+          "py": "Dàjiā dōu xīwàng jiāqiáng duì shípǐn ānquán de jiānguǎn.",
+          "en": "Everyone hopes that supervision of food safety will be strengthened."
+        },
+        {
+          "zh": "新功能上线以前，我们要先看看是不是符合监管要求。",
+          "py": "Xīn gōngnéng shàngxiàn yǐqián, wǒmen yào xiān kànkan shì bu shì fúhé jiānguǎn yāoqiú.",
+          "en": "Before the new feature goes live, we first need to see whether it meets regulatory requirements."
+        }
+      ]
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "pos": "noun",
+      "en": "business; line of work; professional work",
+      "note": "Common: 贷款业务 (loan business), 办理业务 (handle a transaction at a counter), 业务部门 (business department), 海外业务 (overseas business).",
+      "examples": [
+        {
+          "zh": "这家银行的海外业务增长得很快。",
+          "py": "Zhè jiā yínháng de hǎiwài yèwù zēngzhǎng de hěn kuài.",
+          "en": "This bank's overseas business is growing fast."
+        },
+        {
+          "zh": "请问，您今天要办什么业务？",
+          "py": "Qǐngwèn, nín jīntiān yào bàn shénme yèwù?",
+          "en": "Excuse me, what service do you need today?"
+        },
+        {
+          "zh": "做数据分析，要先了解公司的业务。",
+          "py": "Zuò shùjù fēnxī, yào xiān liǎojiě gōngsī de yèwù.",
+          "en": "To do data analysis, you first need to understand the company's business."
+        }
+      ]
+    }
+  ]
+}
