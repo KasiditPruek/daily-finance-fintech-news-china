@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-23",
+  "category": "finance",
+  "title_zh": "周二A股下跌，创业板跌了3.4%",
+  "title_en": "A-shares fell on Tuesday, with the ChiNext down 3.4%",
+  "paragraphs": [
+    {
+      "zh": "12月22日是星期二，这一天中国A股下跌。上证指数收在3603.06点，比前一天低0.59%。深证成指跌了1.95%，创业板指跌得更多，是3.4%。",
+      "en": "December 22 was a Tuesday, and China's A-shares fell that day. The Shanghai Composite Index closed at 3603.06 points, 0.59% lower than the day before. The Shenzhen Component Index fell 1.95%, and the ChiNext Index fell even more, by 3.4%."
+    },
+    {
+      "zh": "在上海和深圳两个市场里，价格上涨的股票有1048只，下跌的有4078只。这一天，两个市场一共成交了大约1.43万亿元。",
+      "en": "On the Shanghai and Shenzhen markets, 1,048 stocks rose in price and 4,078 fell. Trading on the two markets that day came to about 1.43 trillion yuan in total."
+    },
+    {
+      "zh": "不同行业的情况不一样。通信设备和半导体公司的股票跌得比较多，但是白酒和食品公司的股票上涨了。",
+      "en": "The situation differed from industry to industry. Shares of communications equipment and semiconductor companies fell quite a lot, but shares of baijiu and food companies rose."
+    },
+    {
+      "zh": "A股是在中国内地上市、用人民币买卖的股票。上证指数主要看上海市场，深证成指主要看深圳市场。创业板是深圳市场的一部分，那里有很多做新技术的公司。",
+      "en": "A-shares are stocks that are listed in mainland China and bought and sold in renminbi. The Shanghai Composite mainly tracks the Shanghai market, and the Shenzhen Component mainly tracks the Shenzhen market. The ChiNext is part of the Shenzhen market, and many companies there work on new technology."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道（21财经）",
+    "name_en": "21st Century Business Herald (21 Finance)",
+    "url": "https://m.21jingji.com/article/20261222/herald/54f5063c2d8cb257e9fd88c08e85b05d.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "A股",
+      "pinyin": "A gǔ",
+      "en": "A-shares (mainland Chinese stocks traded in renminbi)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "下跌",
+      "pinyin": "xiàdiē",
+      "en": "to fall (of prices); to drop",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "创业板",
+      "pinyin": "chuàngyèbǎn",
+      "en": "ChiNext (Shenzhen's board for growth companies)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "跌",
+      "pinyin": "diē",
+      "en": "to fall (of prices); to fall over",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "上证指数",
+      "pinyin": "Shàngzhèng Zhǐshù",
+      "en": "Shanghai Composite Index",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "收在",
+      "pinyin": "shōu zài",
+      "en": "to close at (a price or level)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "深证成指",
+      "pinyin": "Shēnzhèng Chéngzhǐ",
+      "en": "Shenzhen Component Index",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "创业板指",
+      "pinyin": "chuàngyèbǎn zhǐ",
+      "en": "ChiNext Index",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "上涨",
+      "pinyin": "shàngzhǎng",
+      "en": "to rise (of prices)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; share",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "成交",
+      "pinyin": "chéngjiāo",
+      "en": "to trade; to close a deal",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "万亿",
+      "pinyin": "wànyì",
+      "en": "trillion",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "en": "industry; sector",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "通信",
+      "pinyin": "tōngxìn",
+      "en": "communications; telecom",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "设备",
+      "pinyin": "shèbèi",
+      "en": "equipment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "半导体",
+      "pinyin": "bàndǎotǐ",
+      "en": "semiconductor",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "白酒",
+      "pinyin": "báijiǔ",
+      "en": "baijiu (Chinese spirits)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "食品",
+      "pinyin": "shípǐn",
+      "en": "food; food products",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "内地",
+      "pinyin": "nèidì",
+      "en": "mainland (China); inland",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "en": "to be listed on a stock market; to go on sale",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi; Chinese yuan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "买卖",
+      "pinyin": "mǎimài",
+      "en": "to buy and sell; business",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "周二",
+      "py": "zhōu'èr",
+      "en": "Tuesday"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "星期二",
+      "py": "xīngqī'èr",
+      "en": "Tuesday"
+    },
+    {
+      "w": "这一天",
+      "py": "zhè yì tiān",
+      "en": "this day; that day"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "点",
+      "py": "diǎn",
+      "en": "point (of an index)"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "前一天",
+      "py": "qián yì tiān",
+      "en": "the day before"
+    },
+    {
+      "w": "低",
+      "py": "dī",
+      "en": "low; lower"
+    },
+    {
+      "w": "得",
+      "py": "de",
+      "en": "(particle linking a verb to how it is done)"
+    },
+    {
+      "w": "更多",
+      "py": "gèng duō",
+      "en": "more; even more"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "上海",
+      "py": "Shànghǎi",
+      "en": "Shanghai"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "深圳",
+      "py": "Shēnzhèn",
+      "en": "Shenzhen"
+    },
+    {
+      "w": "两个",
+      "py": "liǎng ge",
+      "en": "two"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "只",
+      "py": "zhī",
+      "en": "(measure word for stocks)"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about; approximately"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "不同",
+      "py": "bùtóng",
+      "en": "different"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "不一样",
+      "py": "bù yíyàng",
+      "en": "not the same"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "quite; relatively"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "much; many"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use; with"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly"
+    },
+    {
+      "w": "看",
+      "py": "kàn",
+      "en": "to look at"
+    },
+    {
+      "w": "一部分",
+      "py": "yí bùfen",
+      "en": "a part"
+    },
+    {
+      "w": "那里",
+      "py": "nàlǐ",
+      "en": "there"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do; to make"
+    },
+    {
+      "w": "新技术",
+      "py": "xīn jìshù",
+      "en": "new technology"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "下跌",
+      "pinyin": "xiàdiē",
+      "pos": "verb",
+      "en": "to fall, to drop (of prices, stocks, numbers)",
+      "note": "Common: 股价下跌 (share prices fall), 价格下跌, 大幅下跌 (fall sharply). Opposite: 上涨.",
+      "examples": [
+        {
+          "zh": "昨天银行股上涨，科技股下跌。",
+          "py": "Zuótiān yínháng gǔ shàngzhǎng, kējì gǔ xiàdiē.",
+          "en": "Yesterday bank stocks rose and tech stocks fell."
+        },
+        {
+          "zh": "最近水果的价格下跌了，我买了很多苹果。",
+          "py": "Zuìjìn shuǐguǒ de jiàgé xiàdiē le, wǒ mǎi le hěn duō píngguǒ.",
+          "en": "Fruit prices have dropped recently, so I bought a lot of apples."
+        },
+        {
+          "zh": "我们要找出用户数量下跌的原因。",
+          "py": "Wǒmen yào zhǎochū yònghù shùliàng xiàdiē de yuányīn.",
+          "en": "We need to find the reason the number of users has fallen."
+        }
+      ]
+    },
+    {
+      "hanzi": "成交",
+      "pinyin": "chéngjiāo",
+      "pos": "verb",
+      "en": "to trade; to close a deal",
+      "note": "Common: 成交额 (trading value), 成交量 (trading volume), 成交价 (final price), 顺利成交 (close a deal smoothly).",
+      "examples": [
+        {
+          "zh": "今天股市的成交额比昨天多。",
+          "py": "Jīntiān gǔshì de chéngjiāo'é bǐ zuótiān duō.",
+          "en": "The stock market's trading value today is higher than yesterday's."
+        },
+        {
+          "zh": "我们谈了半个小时，最后八十块钱成交。",
+          "py": "Wǒmen tán le bàn ge xiǎoshí, zuìhòu bāshí kuài qián chéngjiāo.",
+          "en": "We bargained for half an hour and finally made the deal at 80 yuan."
+        },
+        {
+          "zh": "这张表格里有每个商户的成交数量。",
+          "py": "Zhè zhāng biǎogé lǐ yǒu měi ge shānghù de chéngjiāo shùliàng.",
+          "en": "This table has the number of completed deals for each merchant."
+        }
+      ]
+    }
+  ]
+}

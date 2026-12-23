@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-23",
+  "category": "banking",
+  "title_zh": "绍兴银行和温州银行被罚，每家都超过460万元",
+  "title_en": "Bank of Shaoxing and Bank of Wenzhou are fined, each more than 4.6 million yuan",
+  "paragraphs": [
+    {
+      "zh": "最近，浙江省有两家银行收到了罚单。一家是绍兴银行，要交495万元；另一家是温州银行，要交467.25万元。",
+      "en": "Recently, two banks in Zhejiang Province received penalties. One is Bank of Shaoxing, which must pay 4.95 million yuan; the other is Bank of Wenzhou, which must pay 4.6725 million yuan."
+    },
+    {
+      "zh": "绍兴银行的罚单是12月21日晚上公布的。金融监管总局在绍兴的分局说，这家银行管理贷款的时候不够谨慎。五个有责任的人受到警告，还有一个人两年内不能在银行业工作。",
+      "en": "Bank of Shaoxing's penalty was announced on the evening of December 21. The Shaoxing office of the National Financial Regulatory Administration said the bank was not careful enough in managing its loans. Five people responsible were given warnings, and one more person may not work in the banking industry for two years."
+    },
+    {
+      "zh": "温州银行的罚单来自中国人民银行浙江省分行，是12月18日公布的。这家银行一共有十个问题，比如没有按照规定管理账户、商户和数据安全，也没有按照规定了解客户的情况。三个当时在银行工作的人也要交罚款，一共15万元。",
+      "en": "Bank of Wenzhou's penalty came from the Zhejiang branch of the People's Bank of China and was announced on December 18. The bank had ten problems in all; for example, it did not follow the rules in managing accounts, merchants and data security, and it did not follow the rules on getting to know its customers. Three people who worked at the bank at the time must also pay fines, 150,000 yuan in total."
+    },
+    {
+      "zh": "这两家都是城市商业银行。这种银行主要为自己的城市和附近的居民、企业服务。绍兴银行是1997年成立的，现在有137家分支机构。",
+      "en": "Both are city commercial banks. Banks of this kind mainly serve residents and businesses in their own city and nearby. Bank of Shaoxing was founded in 1997 and now has 137 branches and sub-branches."
+    }
+  ],
+  "source": {
+    "name": "中国基金报（21财经转载）",
+    "name_en": "China Fund News (republished by 21st Century Business Herald / 21 Finance)",
+    "url": "https://m.21jingji.com/article/20261222/herald/9d4943cdc6f5eb5fb66c16603903c4cb.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "罚",
+      "pinyin": "fá",
+      "en": "to fine; to punish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "罚单",
+      "pinyin": "fádān",
+      "en": "penalty notice; ticket",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "金融监管总局",
+      "pinyin": "Jīnróng Jiānguǎn Zǒngjú",
+      "en": "National Financial Regulatory Administration (NFRA)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分局",
+      "pinyin": "fēnjú",
+      "en": "local office; sub-bureau",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "en": "loan; to lend",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "谨慎",
+      "pinyin": "jǐnshèn",
+      "en": "careful; cautious",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "警告",
+      "pinyin": "jǐnggào",
+      "en": "warning; to warn",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "银行业",
+      "pinyin": "yínhángyè",
+      "en": "banking industry",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分行",
+      "pinyin": "fēnháng",
+      "en": "branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "en": "account",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商户",
+      "pinyin": "shānghù",
+      "en": "merchant",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "罚款",
+      "pinyin": "fákuǎn",
+      "en": "fine; to fine",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商业银行",
+      "pinyin": "shāngyè yínháng",
+      "en": "commercial bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "居民",
+      "pinyin": "jūmín",
+      "en": "resident",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "to serve; service",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to be founded; to set up",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "分支机构",
+      "pinyin": "fēnzhī jīgòu",
+      "en": "branch office; branches and sub-branches",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "绍兴银行",
+      "py": "Shàoxīng Yínháng",
+      "en": "Bank of Shaoxing"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "温州银行",
+      "py": "Wēnzhōu Yínháng",
+      "en": "Bank of Wenzhou"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(passive marker) by"
+    },
+    {
+      "w": "每家",
+      "py": "měi jiā",
+      "en": "each (company or bank)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "both; all"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to be more than"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "浙江省",
+      "py": "Zhèjiāng Shěng",
+      "en": "Zhejiang Province"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "两家",
+      "py": "liǎng jiā",
+      "en": "two (companies or banks)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "收到",
+      "py": "shōudào",
+      "en": "to receive"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "one (company or bank)"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "must; need to"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to pay; to hand over"
+    },
+    {
+      "w": "另一家",
+      "py": "lìng yì jiā",
+      "en": "the other one (company or bank)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "绍兴",
+      "py": "Shàoxīng",
+      "en": "Shaoxing (a city in Zhejiang)"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "这家",
+      "py": "zhè jiā",
+      "en": "this (company or bank)"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "不够",
+      "py": "búgòu",
+      "en": "not enough"
+    },
+    {
+      "w": "五个",
+      "py": "wǔ ge",
+      "en": "five"
+    },
+    {
+      "w": "责任",
+      "py": "zérèn",
+      "en": "responsibility"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; people"
+    },
+    {
+      "w": "受到",
+      "py": "shòudào",
+      "en": "to receive; to be given"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; in addition"
+    },
+    {
+      "w": "一个",
+      "py": "yí ge",
+      "en": "one"
+    },
+    {
+      "w": "两年内",
+      "py": "liǎng nián nèi",
+      "en": "within two years"
+    },
+    {
+      "w": "不能",
+      "py": "bù néng",
+      "en": "cannot; may not"
+    },
+    {
+      "w": "工作",
+      "py": "gōngzuò",
+      "en": "to work; work"
+    },
+    {
+      "w": "来自",
+      "py": "láizì",
+      "en": "to come from"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "十个",
+      "py": "shí ge",
+      "en": "ten"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "did not; not have"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "安全",
+      "py": "ānquán",
+      "en": "security; safe"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "了解",
+      "py": "liǎojiě",
+      "en": "to get to know; to understand"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "三个",
+      "py": "sān ge",
+      "en": "three"
+    },
+    {
+      "w": "当时",
+      "py": "dāngshí",
+      "en": "at that time"
+    },
+    {
+      "w": "这两家",
+      "py": "zhè liǎng jiā",
+      "en": "these two (banks)"
+    },
+    {
+      "w": "城市",
+      "py": "chéngshì",
+      "en": "city"
+    },
+    {
+      "w": "这种",
+      "py": "zhè zhǒng",
+      "en": "this kind of"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; one's own"
+    },
+    {
+      "w": "附近",
+      "py": "fùjìn",
+      "en": "nearby"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and branches)"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "商业银行",
+      "pinyin": "shāngyè yínháng",
+      "pos": "noun",
+      "en": "commercial bank",
+      "note": "Common: 城市商业银行 (city commercial bank, short form 城商行), 农村商业银行 (rural commercial bank, 农商行), 国有商业银行 (state-owned commercial bank).",
+      "examples": [
+        {
+          "zh": "这家城市商业银行今年开了三家新分行。",
+          "py": "Zhè jiā chéngshì shāngyè yínháng jīnnián kāi le sān jiā xīn fēnháng.",
+          "en": "This city commercial bank opened three new branches this year."
+        },
+        {
+          "zh": "我哥哥在一家商业银行上班。",
+          "py": "Wǒ gēge zài yì jiā shāngyè yínháng shàngbān.",
+          "en": "My older brother works at a commercial bank."
+        },
+        {
+          "zh": "这份报告比较了五家商业银行的手机应用。",
+          "py": "Zhè fèn bàogào bǐjiào le wǔ jiā shāngyè yínháng de shǒujī yìngyòng.",
+          "en": "This report compares the mobile apps of five commercial banks."
+        }
+      ]
+    },
+    {
+      "hanzi": "分支机构",
+      "pinyin": "fēnzhī jīgòu",
+      "pos": "noun",
+      "en": "branch office; branches and sub-branches",
+      "note": "Common: 设立分支机构 (set up a branch), 海外分支机构 (overseas branches). A bank's 分支机构 include 分行 (branches) and 支行 (sub-branches).",
+      "examples": [
+        {
+          "zh": "这家银行在泰国有两家分支机构。",
+          "py": "Zhè jiā yínháng zài Tàiguó yǒu liǎng jiā fēnzhī jīgòu.",
+          "en": "This bank has two branch offices in Thailand."
+        },
+        {
+          "zh": "我家附近没有这家银行的分支机构，所以我常用手机银行。",
+          "py": "Wǒ jiā fùjìn méiyǒu zhè jiā yínháng de fēnzhī jīgòu, suǒyǐ wǒ cháng yòng shǒujī yínháng.",
+          "en": "There is no branch of this bank near my home, so I often use mobile banking."
+        },
+        {
+          "zh": "请把每个分支机构的数据放在一张表格里。",
+          "py": "Qǐng bǎ měi ge fēnzhī jīgòu de shùjù fàng zài yì zhāng biǎogé lǐ.",
+          "en": "Please put the data from every branch office in one table."
+        }
+      ]
+    }
+  ]
+}

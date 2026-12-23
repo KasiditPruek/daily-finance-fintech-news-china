@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-23",
+  "category": "fintech",
+  "title_zh": "10个App的借钱广告用语违规，被要求改正",
+  "title_en": "10 apps broke the rules with the wording of their loan ads and were told to fix it",
+  "paragraphs": [
+    {
+      "zh": "中国互联网金融协会在12月22日点名了10个App，因为它们的广告里有不允许用的词语。哈银消金、万卡和乐享借都在名单上。",
+      "en": "On December 22, the National Internet Finance Association of China named 10 apps because their ads contained words that are not allowed. Hayin Xiaojin (Harbin Bank Consumer Finance), Wanka and Lexiangjie are all on the list."
+    },
+    {
+      "zh": "协会检查后发现，9个App在广告里说利息或者利率低，5个App说借钱的门槛低。例如，乐享借的广告说，每天的利率最低只有0.02%，有身份证就能借到钱。",
+      "en": "After checking, the association found that 9 apps said in their ads that their interest or interest rates were low, and 5 apps said it was easy to qualify for a loan. For example, Lexiangjie's ad said that its daily interest rate was as low as 0.02% and that anyone with an ID card could borrow money."
+    },
+    {
+      "zh": "今年9月30日，中国开始实行金融产品网络营销的新规定。按照这个规定，广告里不能用“低利率”“低门槛”和“秒到账”这样的话。",
+      "en": "On September 30 this year, China put into effect new rules on the online marketing of financial products. Under these rules, ads may not use phrases such as \"low interest rate\", \"low threshold\" and \"money arrives in seconds\"."
+    },
+    {
+      "zh": "这些App要在15个工作日里改好广告，再把结果告诉协会。如果没有按时改好，协会会把情况交给有关部门。这是协会第二次公布这样的名单，第一次是在11月2日，有8个App。",
+      "en": "These apps must fix their ads within 15 working days and then report the result to the association. If they do not fix them on time, the association will pass the matter to the relevant authorities. This is the second time the association has published such a list; the first was on November 2, with 8 apps."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://m.21jingji.com/article/20261222/herald/8a07178aea3472be94de1eaebf10cfdc.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "App",
+      "pinyin": "App",
+      "en": "app (mobile application)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "用语",
+      "pinyin": "yòngyǔ",
+      "en": "wording; terms",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "违规",
+      "pinyin": "wéiguī",
+      "en": "to break the rules",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "改正",
+      "pinyin": "gǎizhèng",
+      "en": "to correct; to put right",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中国互联网金融协会",
+      "pinyin": "Zhōngguó Hùliánwǎng Jīnróng Xiéhuì",
+      "en": "National Internet Finance Association of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "点名",
+      "pinyin": "diǎnmíng",
+      "en": "to name (publicly); to call the roll",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "名单",
+      "pinyin": "míngdān",
+      "en": "list of names",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "协会",
+      "pinyin": "xiéhuì",
+      "en": "association",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "利息",
+      "pinyin": "lìxī",
+      "en": "interest (on money)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "门槛",
+      "pinyin": "ménkǎn",
+      "en": "threshold; requirement to get in",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "身份证",
+      "pinyin": "shēnfènzhèng",
+      "en": "ID card",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "实行",
+      "pinyin": "shíxíng",
+      "en": "to put into effect; to carry out",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "金融",
+      "pinyin": "jīnróng",
+      "en": "finance; financial",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "网络",
+      "pinyin": "wǎngluò",
+      "en": "internet; network",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "营销",
+      "pinyin": "yíngxiāo",
+      "en": "marketing",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "秒到账",
+      "pinyin": "miǎo dàozhàng",
+      "en": "money arrives in seconds",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "工作日",
+      "pinyin": "gōngzuòrì",
+      "en": "working day",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "有关部门",
+      "pinyin": "yǒuguān bùmén",
+      "en": "the relevant authorities",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "借钱",
+      "py": "jiè qián",
+      "en": "to borrow money"
+    },
+    {
+      "w": "广告",
+      "py": "guǎnggào",
+      "en": "advertisement"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(passive marker) by"
+    },
+    {
+      "w": "要求",
+      "py": "yāoqiú",
+      "en": "to require; to ask"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they; them (things)"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "允许",
+      "py": "yǔnxǔ",
+      "en": "to allow"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "词语",
+      "py": "cíyǔ",
+      "en": "words; expressions"
+    },
+    {
+      "w": "哈银消金",
+      "py": "Hāyín Xiāojīn",
+      "en": "Hayin Xiaojin (Harbin Bank Consumer Finance's app)"
+    },
+    {
+      "w": "万卡",
+      "py": "Wànkǎ",
+      "en": "Wanka (an app)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "乐享借",
+      "py": "Lèxiǎngjiè",
+      "en": "Lexiangjie (a loan app)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "on; in; at"
+    },
+    {
+      "w": "上",
+      "py": "shàng",
+      "en": "on"
+    },
+    {
+      "w": "检查",
+      "py": "jiǎnchá",
+      "en": "to check"
+    },
+    {
+      "w": "后",
+      "py": "hòu",
+      "en": "after"
+    },
+    {
+      "w": "发现",
+      "py": "fāxiàn",
+      "en": "to find; to discover"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "低",
+      "py": "dī",
+      "en": "low"
+    },
+    {
+      "w": "例如",
+      "py": "lìrú",
+      "en": "for example"
+    },
+    {
+      "w": "每天",
+      "py": "měi tiān",
+      "en": "every day; per day"
+    },
+    {
+      "w": "最低",
+      "py": "zuì dī",
+      "en": "lowest"
+    },
+    {
+      "w": "只有",
+      "py": "zhǐyǒu",
+      "en": "only"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then; (shows a condition is enough)"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "借到",
+      "py": "jièdào",
+      "en": "to succeed in borrowing"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "新规定",
+      "py": "xīn guīdìng",
+      "en": "new rules"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "不能",
+      "py": "bù néng",
+      "en": "cannot; may not"
+    },
+    {
+      "w": "这样",
+      "py": "zhèyàng",
+      "en": "such; like this"
+    },
+    {
+      "w": "话",
+      "py": "huà",
+      "en": "words; what is said"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "must; need to"
+    },
+    {
+      "w": "改好",
+      "py": "gǎihǎo",
+      "en": "to finish fixing"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(marks the object that is acted on)"
+    },
+    {
+      "w": "结果",
+      "py": "jiéguǒ",
+      "en": "result"
+    },
+    {
+      "w": "告诉",
+      "py": "gàosu",
+      "en": "to tell"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "did not"
+    },
+    {
+      "w": "按时",
+      "py": "ànshí",
+      "en": "on time"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "交给",
+      "py": "jiāo gěi",
+      "en": "to hand over to"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "第二次",
+      "py": "dì èr cì",
+      "en": "the second time"
+    },
+    {
+      "w": "第一次",
+      "py": "dì yī cì",
+      "en": "the first time"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "营销",
+      "pinyin": "yíngxiāo",
+      "pos": "noun / verb",
+      "en": "marketing; to market",
+      "note": "Common: 网络营销 (online marketing), 营销活动 (marketing campaign), 营销费用 (marketing costs), 精准营销 (targeted marketing).",
+      "examples": [
+        {
+          "zh": "支付公司常常在节日做营销活动。",
+          "py": "Zhīfù gōngsī chángcháng zài jiérì zuò yíngxiāo huódòng.",
+          "en": "Payment companies often run marketing campaigns on holidays."
+        },
+        {
+          "zh": "我每天都收到很多营销短信。",
+          "py": "Wǒ měi tiān dōu shōudào hěn duō yíngxiāo duǎnxìn.",
+          "en": "I get a lot of marketing text messages every day."
+        },
+        {
+          "zh": "我们用数据来看这次营销的效果。",
+          "py": "Wǒmen yòng shùjù lái kàn zhè cì yíngxiāo de xiàoguǒ.",
+          "en": "We use data to look at how well this marketing worked."
+        }
+      ]
+    },
+    {
+      "hanzi": "门槛",
+      "pinyin": "ménkǎn",
+      "pos": "noun",
+      "en": "threshold; entry requirement (also: doorsill)",
+      "note": "Common: 门槛高/低 (hard/easy to get in), 降低门槛 (lower the bar), 贷款门槛 (loan requirements), 零门槛 (no requirements).",
+      "examples": [
+        {
+          "zh": "平台降低了小商户申请贷款的门槛。",
+          "py": "Píngtái jiàngdī le xiǎo shānghù shēnqǐng dàikuǎn de ménkǎn.",
+          "en": "The platform lowered the requirements for small merchants to apply for loans."
+        },
+        {
+          "zh": "进门的时候小心，别碰到门槛。",
+          "py": "Jìn mén de shíhou xiǎoxīn, bié pèngdào ménkǎn.",
+          "en": "Be careful when you come in, and don't bump into the doorsill."
+        },
+        {
+          "zh": "这个工作的门槛不高，但是要会用表格分析数据。",
+          "py": "Zhège gōngzuò de ménkǎn bù gāo, dànshì yào huì yòng biǎogé fēnxī shùjù.",
+          "en": "The requirements for this job are not high, but you need to know how to analyze data with spreadsheets."
+        }
+      ]
+    }
+  ]
+}

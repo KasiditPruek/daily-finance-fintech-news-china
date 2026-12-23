@@ -2100,6 +2100,426 @@
      "en": "He stood there without moving."
     }
    ]
+  },
+  {
+   "n": 101,
+   "hanzi": "饭馆",
+   "pinyin": "fànguǎn",
+   "en": "restaurant",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "学校旁边有一家饭馆。",
+     "py": "Xuéxiào pángbiān yǒu yì jiā fànguǎn.",
+     "en": "There is a restaurant next to the school."
+    },
+    {
+     "zh": "这家饭馆的鱼很好吃。",
+     "py": "Zhè jiā fànguǎn de yú hěn hǎochī.",
+     "en": "The fish at this restaurant is delicious."
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "hanzi": "飞",
+   "pinyin": "fēi",
+   "en": "to fly",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "小鸟飞走了。",
+     "py": "Xiǎo niǎo fēizǒu le.",
+     "en": "The little bird flew away."
+    },
+    {
+     "zh": "我明天飞北京。",
+     "py": "Wǒ míngtiān fēi Běijīng.",
+     "en": "I'm flying to Beijing tomorrow."
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "hanzi": "高中",
+   "pinyin": "gāozhōng",
+   "en": "senior high school",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我弟弟在上高中。",
+     "py": "Wǒ dìdi zài shàng gāozhōng.",
+     "en": "My younger brother is in senior high school."
+    },
+    {
+     "zh": "我们是高中同学。",
+     "py": "Wǒmen shì gāozhōng tóngxué.",
+     "en": "We were high school classmates."
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "hanzi": "公交车",
+   "pinyin": "gōngjiāochē",
+   "en": "public transport vehicle; town bus",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我每天坐公交车上班。",
+     "py": "Wǒ měi tiān zuò gōngjiāochē shàngbān.",
+     "en": "I take the bus to work every day."
+    },
+    {
+     "zh": "这路公交车到火车站吗？",
+     "py": "Zhè lù gōngjiāochē dào huǒchēzhàn ma?",
+     "en": "Does this bus go to the train station?"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "hanzi": "过来",
+   "pinyin": "guòlái",
+   "en": "to come over; to manage; to handle",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "请你过来一下。",
+     "py": "Qǐng nǐ guòlái yíxià.",
+     "en": "Please come over here for a moment."
+    },
+    {
+     "zh": "他向我走过来。",
+     "py": "Tā xiàng wǒ zǒu guòlái.",
+     "en": "He walked over to me."
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "hanzi": "过年",
+   "pinyin": "guònián",
+   "en": "to celebrate the Chinese New Year",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "过年的时候我要回家。",
+     "py": "Guònián de shíhou wǒ yào huí jiā.",
+     "en": "I'm going home for Chinese New Year."
+    },
+    {
+     "zh": "中国人过年要吃饺子。",
+     "py": "Zhōngguó rén guònián yào chī jiǎozi.",
+     "en": "Chinese people eat dumplings at Chinese New Year."
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "hanzi": "黑色",
+   "pinyin": "hēisè",
+   "en": "black",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "他穿着一件黑色的衣服。",
+     "py": "Tā chuānzhe yí jiàn hēisè de yīfu.",
+     "en": "He is wearing black clothes."
+    },
+    {
+     "zh": "我的手机是黑色的。",
+     "py": "Wǒ de shǒujī shì hēisè de.",
+     "en": "My phone is black."
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "hanzi": "红茶",
+   "pinyin": "hóngchá",
+   "en": "black tea",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我喜欢喝红茶。",
+     "py": "Wǒ xǐhuan hē hóngchá.",
+     "en": "I like drinking black tea."
+    },
+    {
+     "zh": "请给我一杯红茶。",
+     "py": "Qǐng gěi wǒ yì bēi hóngchá.",
+     "en": "Please give me a cup of black tea."
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "hanzi": "红色",
+   "pinyin": "hóngsè",
+   "en": "red",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "中国人喜欢红色。",
+     "py": "Zhōngguó rén xǐhuan hóngsè.",
+     "en": "Chinese people like red."
+    },
+    {
+     "zh": "她买了一件红色的衣服。",
+     "py": "Tā mǎi le yí jiàn hóngsè de yīfu.",
+     "en": "She bought a red piece of clothing."
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "hanzi": "回来",
+   "pinyin": "huílái",
+   "en": "to return; to come back",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "爸爸晚上八点回来。",
+     "py": "Bàba wǎnshang bā diǎn huílái.",
+     "en": "Dad will be back at eight in the evening."
+    },
+    {
+     "zh": "你什么时候从北京回来？",
+     "py": "Nǐ shénme shíhou cóng Běijīng huílái?",
+     "en": "When are you coming back from Beijing?"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "hanzi": "回去",
+   "pinyin": "huíqù",
+   "en": "to return; to go back",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "时间不早了，我要回去了。",
+     "py": "Shíjiān bù zǎo le, wǒ yào huíqù le.",
+     "en": "It's getting late; I have to go back."
+    },
+    {
+     "zh": "他昨天已经回去了。",
+     "py": "Tā zuótiān yǐjīng huíqù le.",
+     "en": "He already went back yesterday."
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "hanzi": "机票",
+   "pinyin": "jīpiào",
+   "en": "plane ticket; airline ticket",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我已经买好机票了。",
+     "py": "Wǒ yǐjīng mǎihǎo jīpiào le.",
+     "en": "I've already bought my plane ticket."
+    },
+    {
+     "zh": "去上海的机票多少钱？",
+     "py": "Qù Shànghǎi de jīpiào duōshao qián?",
+     "en": "How much is a plane ticket to Shanghai?"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "hanzi": "间",
+   "pinyin": "jiān",
+   "en": "(measure word for rooms)",
+   "pos": "measure, noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我家有三间房。",
+     "py": "Wǒ jiā yǒu sān jiān fáng.",
+     "en": "My home has three rooms."
+    },
+    {
+     "zh": "这间教室很大。",
+     "py": "Zhè jiān jiàoshì hěn dà.",
+     "en": "This classroom is very big."
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "hanzi": "进来",
+   "pinyin": "jìnlái",
+   "en": "to come in",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "请进来坐吧。",
+     "py": "Qǐng jìnlái zuò ba.",
+     "en": "Please come in and sit down."
+    },
+    {
+     "zh": "老师走进来了。",
+     "py": "Lǎoshī zǒu jìnlái le.",
+     "en": "The teacher walked in."
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "hanzi": "进去",
+   "pinyin": "jìnqù",
+   "en": "to go in",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "门开着，我们进去吧。",
+     "py": "Mén kāizhe, wǒmen jìnqù ba.",
+     "en": "The door is open; let's go in."
+    },
+    {
+     "zh": "外面很冷，快进去。",
+     "py": "Wàimiàn hěn lěng, kuài jìnqù.",
+     "en": "It's cold outside; go in quickly."
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "hanzi": "酒店",
+   "pinyin": "jiǔdiàn",
+   "en": "hotel; wine shop; pub (public house)",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我们住在机场旁边的酒店。",
+     "py": "Wǒmen zhù zài jīchǎng pángbiān de jiǔdiàn.",
+     "en": "We are staying at a hotel next to the airport."
+    },
+    {
+     "zh": "这家酒店的房间很干净。",
+     "py": "Zhè jiā jiǔdiàn de fángjiān hěn gānjìng.",
+     "en": "The rooms in this hotel are very clean."
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "hanzi": "开学",
+   "pinyin": "kāixué",
+   "en": "(of school) to start a new term",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我们九月一号开学。",
+     "py": "Wǒmen jiǔ yuè yī hào kāixué.",
+     "en": "Our term starts on September 1."
+    },
+    {
+     "zh": "开学以后我就没时间玩儿了。",
+     "py": "Kāixué yǐhòu wǒ jiù méi shíjiān wánr le.",
+     "en": "Once school starts, I won't have time to play."
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "hanzi": "考",
+   "pinyin": "kǎo",
+   "en": "to take an exam; to take an entrance exam for; to examine",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我明天考汉语。",
+     "py": "Wǒ míngtiān kǎo Hànyǔ.",
+     "en": "I have a Chinese exam tomorrow."
+    },
+    {
+     "zh": "你考得怎么样？",
+     "py": "Nǐ kǎo de zěnmeyàng?",
+     "en": "How did you do in the exam?"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "hanzi": "快要",
+   "pinyin": "kuàiyào",
+   "en": "nearly at the point of (doing sth); about to (do sth)",
+   "pos": "adv",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "快要下雨了，我们走吧。",
+     "py": "Kuàiyào xià yǔ le, wǒmen zǒu ba.",
+     "en": "It's about to rain; let's go."
+    },
+    {
+     "zh": "我快要到家了。",
+     "py": "Wǒ kuàiyào dào jiā le.",
+     "en": "I'm almost home."
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "hanzi": "篮球",
+   "pinyin": "lánqiú",
+   "en": "basketball",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-23",
+   "examples": [
+    {
+     "zh": "我哥哥喜欢打篮球。",
+     "py": "Wǒ gēge xǐhuan dǎ lánqiú.",
+     "en": "My older brother likes playing basketball."
+    },
+    {
+     "zh": "下午我们有一场篮球比赛。",
+     "py": "Xiàwǔ wǒmen yǒu yì chǎng lánqiú bǐsài.",
+     "en": "We have a basketball game this afternoon."
+    }
+   ]
   }
  ]
 }

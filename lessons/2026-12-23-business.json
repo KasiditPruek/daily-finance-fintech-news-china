@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-23",
+  "category": "business",
+  "title_zh": "京东决定给追觅投资，希望帮它解决经营困难",
+  "title_en": "JD.com decides to invest in Dreame, hoping to help it solve its business difficulties",
+  "paragraphs": [
+    {
+      "zh": "12月22日，京东集团说，它要给追觅科技投入一笔资金。京东希望追觅能继续经营，员工队伍也能稳定。媒体报道这个消息的时候，京东还没有公布要投多少钱。",
+      "en": "On December 22, JD.com said it would put a sum of money into Dreame Technology. JD.com hopes that Dreame can keep operating and that its workforce can stay stable. When the media reported the news, JD.com had not yet announced how much it would invest."
+    },
+    {
+      "zh": "追觅是2017年成立的，扫地机器人是它的重要产品。IDC的数据显示，今年前九个月，追觅扫地机器人在全世界的出货量大约是420万台。后来，追觅还进入了手机、汽车和芯片等行业。",
+      "en": "Dreame was founded in 2017, and robot vacuum cleaners are an important product for it. IDC data show that in the first nine months of this year, worldwide shipments of Dreame robot vacuum cleaners were about 4.2 million units. Dreame later also went into industries such as mobile phones, cars and chips."
+    },
+    {
+      "zh": "最近，追觅的资金比较紧张，有的供应商还在等它付款。12月21日，追觅说，正在一步一步安排给供应商付钱。网上有人说它一共欠了200亿元，追觅表示这个数字不对。",
+      "en": "Recently, Dreame has been rather short of money, and some suppliers are still waiting for it to pay. On December 21, Dreame said it was arranging payments to suppliers step by step. Some people online said it owed 20 billion yuan in total; Dreame said this figure is wrong."
+    },
+    {
+      "zh": "京东说，追觅有过失误，但是它有自己的技术，产品也受欢迎。京东还说，会用自己的海外仓库和物流来帮助追觅。京东表示，这样做对几万名员工和几千家供应商都有好处。",
+      "en": "JD.com said that Dreame has made mistakes, but that it has its own technology and its products are popular. JD.com also said it would use its own overseas warehouses and logistics to help Dreame. JD.com said that doing this is good for tens of thousands of employees and several thousand suppliers."
+    }
+  ],
+  "source": {
+    "name": "澎湃新闻",
+    "name_en": "The Paper",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34761524"
+  },
+  "vocab": [
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "to invest; investment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "经营",
+      "pinyin": "jīngyíng",
+      "en": "to run (a business); operations",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "集团",
+      "pinyin": "jítuán",
+      "en": "group (company)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "科技",
+      "pinyin": "kējì",
+      "en": "technology; science and technology",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投入",
+      "pinyin": "tóurù",
+      "en": "to put in (money, effort)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "en": "(measure word for sums of money); pen",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "en": "funds; money",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "employee; staff",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "队伍",
+      "pinyin": "duìwu",
+      "en": "team; workforce",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "稳定",
+      "pinyin": "wěndìng",
+      "en": "stable; to stabilize",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "媒体",
+      "pinyin": "méitǐ",
+      "en": "the media",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投",
+      "pinyin": "tóu",
+      "en": "to invest; to throw",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to be founded; to set up",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "扫地机器人",
+      "pinyin": "sǎodì jīqìrén",
+      "en": "robot vacuum cleaner",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "显示",
+      "pinyin": "xiǎnshì",
+      "en": "to show",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "出货量",
+      "pinyin": "chūhuòliàng",
+      "en": "shipments; number of units shipped",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "进入",
+      "pinyin": "jìnrù",
+      "en": "to enter; to go into",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "芯片",
+      "pinyin": "xīnpiàn",
+      "en": "chip (electronics)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "en": "industry; sector",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "供应商",
+      "pinyin": "gōngyìngshāng",
+      "en": "supplier",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "欠",
+      "pinyin": "qiàn",
+      "en": "to owe",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "失误",
+      "pinyin": "shīwù",
+      "en": "mistake; error",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "海外",
+      "pinyin": "hǎiwài",
+      "en": "overseas",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "仓库",
+      "pinyin": "cāngkù",
+      "en": "warehouse",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "物流",
+      "pinyin": "wùliú",
+      "en": "logistics; delivery",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "名",
+      "pinyin": "míng",
+      "en": "(measure word for people); name",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "京东",
+      "py": "Jīngdōng",
+      "en": "JD.com"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to; for; to give"
+    },
+    {
+      "w": "追觅",
+      "py": "Zhuīmì",
+      "en": "Dreame (a home appliance company)"
+    },
+    {
+      "w": "希望",
+      "py": "xīwàng",
+      "en": "to hope"
+    },
+    {
+      "w": "帮",
+      "py": "bāng",
+      "en": "to help"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "解决",
+      "py": "jiějué",
+      "en": "to solve"
+    },
+    {
+      "w": "困难",
+      "py": "kùnnan",
+      "en": "difficulty"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "will; to be going to"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "继续",
+      "py": "jìxù",
+      "en": "to continue"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "消息",
+      "py": "xiāoxi",
+      "en": "news"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "还没有",
+      "py": "hái méiyǒu",
+      "en": "not yet"
+    },
+    {
+      "w": "多少",
+      "py": "duōshao",
+      "en": "how much"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "重要",
+      "py": "zhòngyào",
+      "en": "important"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "前九个月",
+      "py": "qián jiǔ ge yuè",
+      "en": "the first nine months"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; (action in progress)"
+    },
+    {
+      "w": "全世界",
+      "py": "quán shìjiè",
+      "en": "the whole world"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about; approximately"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "台",
+      "py": "tái",
+      "en": "(measure word for machines)"
+    },
+    {
+      "w": "后来",
+      "py": "hòulái",
+      "en": "later"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "汽车",
+      "py": "qìchē",
+      "en": "car"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; such as"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "quite; rather"
+    },
+    {
+      "w": "紧张",
+      "py": "jǐnzhāng",
+      "en": "tight, short (of money); nervous"
+    },
+    {
+      "w": "有的",
+      "py": "yǒude",
+      "en": "some"
+    },
+    {
+      "w": "等它",
+      "py": "děng tā",
+      "en": "to wait for it"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "正在",
+      "py": "zhèngzài",
+      "en": "in the process of"
+    },
+    {
+      "w": "一步一步",
+      "py": "yí bù yí bù",
+      "en": "step by step"
+    },
+    {
+      "w": "安排",
+      "py": "ānpái",
+      "en": "to arrange"
+    },
+    {
+      "w": "付钱",
+      "py": "fù qián",
+      "en": "to pay money"
+    },
+    {
+      "w": "网上",
+      "py": "wǎngshàng",
+      "en": "online"
+    },
+    {
+      "w": "有人",
+      "py": "yǒu rén",
+      "en": "some people; someone"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "number; figure"
+    },
+    {
+      "w": "不对",
+      "py": "bú duì",
+      "en": "wrong; not correct"
+    },
+    {
+      "w": "有过",
+      "py": "yǒuguo",
+      "en": "has had"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; one's own"
+    },
+    {
+      "w": "技术",
+      "py": "jìshù",
+      "en": "technology"
+    },
+    {
+      "w": "受欢迎",
+      "py": "shòu huānyíng",
+      "en": "to be popular"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "(links to the purpose) in order to"
+    },
+    {
+      "w": "帮助",
+      "py": "bāngzhù",
+      "en": "to help"
+    },
+    {
+      "w": "这样做",
+      "py": "zhèyàng zuò",
+      "en": "doing this"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "for; to"
+    },
+    {
+      "w": "几万",
+      "py": "jǐ wàn",
+      "en": "tens of thousands"
+    },
+    {
+      "w": "几千",
+      "py": "jǐ qiān",
+      "en": "several thousand"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "好处",
+      "py": "hǎochù",
+      "en": "benefit"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "pos": "noun",
+      "en": "funds; money (used for business)",
+      "note": "Common: 投入资金 (put in funds), 资金紧张 (short of funds), 资金安全 (safety of funds), 流动资金 (working capital).",
+      "examples": [
+        {
+          "zh": "这家公司需要更多资金来开发新产品。",
+          "py": "Zhè jiā gōngsī xūyào gèng duō zījīn lái kāifā xīn chǎnpǐn.",
+          "en": "This company needs more funds to develop new products."
+        },
+        {
+          "zh": "他想开一家咖啡店，但是资金不够。",
+          "py": "Tā xiǎng kāi yì jiā kāfēidiàn, dànshì zījīn bú gòu.",
+          "en": "He wants to open a coffee shop but doesn't have enough money."
+        },
+        {
+          "zh": "平台每天都会检查资金的变化情况。",
+          "py": "Píngtái měi tiān dōu huì jiǎnchá zījīn de biànhuà qíngkuàng.",
+          "en": "The platform checks how its funds have changed every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "供应商",
+      "pinyin": "gōngyìngshāng",
+      "pos": "noun",
+      "en": "supplier",
+      "note": "Common: 选择供应商 (choose a supplier), 主要供应商 (main supplier), 向供应商付款 (pay a supplier). Related: 供应 (to supply), 供应链 (supply chain).",
+      "examples": [
+        {
+          "zh": "这家汽车公司有两百多家供应商。",
+          "py": "Zhè jiā qìchē gōngsī yǒu liǎng bǎi duō jiā gōngyìngshāng.",
+          "en": "This car company has more than two hundred suppliers."
+        },
+        {
+          "zh": "这家饭馆换了供应商，菜比以前新鲜了。",
+          "py": "Zhè jiā fànguǎn huàn le gōngyìngshāng, cài bǐ yǐqián xīnxiān le.",
+          "en": "This restaurant changed suppliers, and the vegetables are fresher than before."
+        },
+        {
+          "zh": "我们先比较三个供应商的价格，再做决定。",
+          "py": "Wǒmen xiān bǐjiào sān ge gōngyìngshāng de jiàgé, zài zuò juédìng.",
+          "en": "We will first compare the prices of three suppliers and then decide."
+        }
+      ]
+    }
+  ]
+}
