@@ -1,0 +1,465 @@
+{
+  "date": "2026-12-24",
+  "category": "business",
+  "title_zh": "美的创始人打算转让自己的3000万股，支持公司科研",
+  "title_en": "Midea's founder plans to transfer 30 million shares to support the company's research",
+  "paragraphs": [
+    {
+      "zh": "12月23日晚上，家电公司美的集团发布了一个公告，介绍了何享健的计划。何享健是美的的创始人，也是实际控制人。何享健打算把3000万股美的股票转让给自己控制的另一家公司，它叫广东辰略。",
+      "en": "On the evening of December 23, home appliance company Midea Group released an announcement about a plan by He Xiangjian. He Xiangjian is Midea's founder and also its actual controller. He Xiangjian plans to transfer 30 million Midea shares to another company that He Xiangjian controls, called Guangdong Chenlüe."
+    },
+    {
+      "zh": "这些股票大约是美的全部股票的0.4%。每股的价格是94.68元，一共28.4亿元左右。",
+      "en": "These shares are about 0.4% of all Midea shares. The price is 94.68 yuan per share, or about 2.84 billion yuan in total."
+    },
+    {
+      "zh": "广东辰略今年11月才成立。它会长期拿着这些股票，管理股票的分红，支持美的的基础研究和科研人员。",
+      "en": "Guangdong Chenlüe was only founded in November this year. It will hold the shares for the long term, manage their dividends, and support Midea's basic research and research staff."
+    },
+    {
+      "zh": "这些股票不会在市场上卖，何享健一共控制的股份还是29.42%。这次转让还需要深圳证券交易所确认。今年前三个季度，美的的营收是3674亿元，净利润是413.93亿元。",
+      "en": "The shares will not be sold on the market, and the total stake controlled by He Xiangjian stays at 29.42%. The transfer still needs confirmation from the Shenzhen Stock Exchange. In the first three quarters of this year, Midea's revenue was 367.4 billion yuan and its net profit was 41.393 billion yuan."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103504122.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "美的",
+      "pinyin": "Měidì",
+      "en": "Midea (a home appliance company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "创始人",
+      "pinyin": "chuàngshǐrén",
+      "en": "founder",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "转让",
+      "pinyin": "zhuǎnràng",
+      "en": "to transfer (shares, rights, property)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "股",
+      "pinyin": "gǔ",
+      "en": "share (of a company)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "科研",
+      "pinyin": "kēyán",
+      "en": "scientific research",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "家电",
+      "pinyin": "jiādiàn",
+      "en": "home appliances",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "美的集团",
+      "pinyin": "Měidì Jítuán",
+      "en": "Midea Group",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to release; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "en": "announcement; public notice",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "何享健",
+      "pinyin": "Hé Xiǎngjiàn",
+      "en": "He Xiangjian (founder of Midea)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "实际控制人",
+      "pinyin": "shíjì kòngzhìrén",
+      "en": "actual controller",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; share",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "控制",
+      "pinyin": "kòngzhì",
+      "en": "to control",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "广东辰略",
+      "pinyin": "Guǎngdōng Chénlüè",
+      "en": "Guangdong Chenlüe (a company controlled by He Xiangjian)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to be founded; to set up",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "长期",
+      "pinyin": "chángqī",
+      "en": "long-term",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "分红",
+      "pinyin": "fēnhóng",
+      "en": "dividend; to pay dividends",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "基础研究",
+      "pinyin": "jīchǔ yánjiū",
+      "en": "basic research",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "人员",
+      "pinyin": "rényuán",
+      "en": "staff; personnel",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "股份",
+      "pinyin": "gǔfèn",
+      "en": "shares; stake",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "深圳证券交易所",
+      "pinyin": "Shēnzhèn Zhèngquàn Jiāoyìsuǒ",
+      "en": "Shenzhen Stock Exchange",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "quèrèn",
+      "en": "to confirm",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "en": "quarter (of a year)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "营收",
+      "pinyin": "yíngshōu",
+      "en": "revenue",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "净利润",
+      "pinyin": "jìnglìrùn",
+      "en": "net profit",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "打算",
+      "py": "dǎsuàn",
+      "en": "to plan; to intend"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; one's own"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "支持",
+      "py": "zhīchí",
+      "en": "to support"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "一个",
+      "py": "yí ge",
+      "en": "one; a"
+    },
+    {
+      "w": "介绍",
+      "py": "jièshào",
+      "en": "to introduce; to present"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(marks the object that is acted on)"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to; to give"
+    },
+    {
+      "w": "另一家",
+      "py": "lìng yì jiā",
+      "en": "another (company)"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to be called"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about; approximately"
+    },
+    {
+      "w": "全部",
+      "py": "quánbù",
+      "en": "all; whole"
+    },
+    {
+      "w": "每",
+      "py": "měi",
+      "en": "each; every"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "左右",
+      "py": "zuǒyòu",
+      "en": "about; or so"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "才",
+      "py": "cái",
+      "en": "only (not until)"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; (as a noun) meeting"
+    },
+    {
+      "w": "拿着",
+      "py": "ná zhe",
+      "en": "to hold; to keep"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "不会",
+      "py": "bú huì",
+      "en": "will not"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "上",
+      "py": "shang",
+      "en": "on; in"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "还是",
+      "py": "háishi",
+      "en": "still"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "still; also"
+    },
+    {
+      "w": "需要",
+      "py": "xūyào",
+      "en": "to need"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "first; before"
+    },
+    {
+      "w": "三个",
+      "py": "sān ge",
+      "en": "three"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "转让",
+      "pinyin": "zhuǎnràng",
+      "pos": "verb, noun",
+      "en": "to transfer (shares, rights, property)",
+      "note": "Common: 转让股份 / 股票 (transfer shares), 转让给… (transfer to …), 协议转让 (transfer by agreement), 转让价格 (transfer price).",
+      "examples": [
+        {
+          "zh": "这家公司把两成股份转让给了一家外国企业。",
+          "py": "Zhè jiā gōngsī bǎ liǎng chéng gǔfèn zhuǎnràng gěi le yì jiā wàiguó qǐyè.",
+          "en": "This company transferred twenty percent of its shares to a foreign company."
+        },
+        {
+          "zh": "他要回老家，所以想把咖啡店转让给朋友。",
+          "py": "Tā yào huí lǎojiā, suǒyǐ xiǎng bǎ kāfēidiàn zhuǎnràng gěi péngyou.",
+          "en": "He is moving back to his hometown, so he wants to transfer his coffee shop to a friend."
+        },
+        {
+          "zh": "请注意，这张会员卡不能转让。",
+          "py": "Qǐng zhùyì, zhè zhāng huìyuánkǎ bù néng zhuǎnràng.",
+          "en": "Please note that this membership card cannot be transferred."
+        }
+      ]
+    },
+    {
+      "hanzi": "分红",
+      "pinyin": "fēnhóng",
+      "pos": "noun, verb",
+      "en": "dividend; to pay dividends",
+      "note": "Common: 现金分红 (cash dividend), 年终分红 (year-end dividend or bonus), 给股东分红 (pay dividends to shareholders).",
+      "examples": [
+        {
+          "zh": "公司决定今年给股东分红两次。",
+          "py": "Gōngsī juédìng jīnnián gěi gǔdōng fēnhóng liǎng cì.",
+          "en": "The company decided to pay dividends to shareholders twice this year."
+        },
+        {
+          "zh": "爸爸用股票的分红给我买了一台电脑。",
+          "py": "Bàba yòng gǔpiào de fēnhóng gěi wǒ mǎi le yì tái diànnǎo.",
+          "en": "Dad used his stock dividends to buy me a computer."
+        },
+        {
+          "zh": "我把这五家公司的分红数据放在一张表格里了。",
+          "py": "Wǒ bǎ zhè wǔ jiā gōngsī de fēnhóng shùjù fàng zài yì zhāng biǎogé li le.",
+          "en": "I put the dividend data of these five companies in one table."
+        }
+      ]
+    }
+  ]
+}

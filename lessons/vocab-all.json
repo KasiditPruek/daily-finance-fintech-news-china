@@ -372,7 +372,8 @@
     "2026-12-12-business",
     "2026-12-15-banking",
     "2026-12-16-finance",
-    "2026-12-22-finance"
+    "2026-12-22-finance",
+    "2026-12-24-finance"
    ]
   },
   "不予": {
@@ -503,7 +504,9 @@
     "2026-12-18-banking",
     "2026-12-19-finance",
     "2026-12-20-fintech",
-    "2026-12-22-banking"
+    "2026-12-22-banking",
+    "2026-12-24-banking",
+    "2026-12-24-fintech"
    ]
   },
   "业绩": {
@@ -595,7 +598,9 @@
     "2026-12-21-finance",
     "2026-12-21-fintech",
     "2026-12-22-banking",
-    "2026-12-22-finance"
+    "2026-12-22-finance",
+    "2026-12-24-finance",
+    "2026-12-24-fintech"
    ]
   },
   "个股": {
@@ -628,7 +633,8 @@
    "en": "China CITIC Bank",
    "hsk": "超纲",
    "seen": [
-    "2026-12-17-banking"
+    "2026-12-17-banking",
+    "2026-12-24-banking"
    ]
   },
   "中国上市公司协会": {
@@ -995,6 +1001,14 @@
     "2026-12-13-banking"
    ]
   },
+  "临安": {
+   "py": "Lín'ān",
+   "en": "Lin'an (a district of Hangzhou)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-banking"
+   ]
+  },
   "为止": {
    "py": "wéizhǐ",
    "en": "up to; until",
@@ -1349,7 +1363,7 @@
   },
   "交易": {
    "py": "jiāoyì",
-   "en": "deal; transaction",
+   "en": "transaction; deal",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-13-fintech",
@@ -1368,7 +1382,8 @@
     "2026-12-09-business",
     "2026-12-12-finance",
     "2026-12-14-fintech",
-    "2026-12-19-business"
+    "2026-12-19-business",
+    "2026-12-24-fintech"
    ]
   },
   "交易所": {
@@ -1506,7 +1521,8 @@
    "en": "staff; personnel",
    "hsk": "HSK 5",
    "seen": [
-    "2026-12-22-business"
+    "2026-12-22-business",
+    "2026-12-24-business"
    ]
   },
   "人工智能": {
@@ -1518,7 +1534,8 @@
     "2026-11-15-finance",
     "2026-12-08-fintech",
     "2026-12-09-business",
-    "2026-12-14-banking"
+    "2026-12-14-banking",
+    "2026-12-24-finance"
    ]
   },
   "人才": {
@@ -1603,7 +1620,9 @@
     "2026-12-16-finance",
     "2026-12-22-banking",
     "2026-12-22-business",
-    "2026-12-23-business"
+    "2026-12-23-business",
+    "2026-12-24-business",
+    "2026-12-24-finance"
    ]
   },
   "亿元": {
@@ -1823,7 +1842,9 @@
     "2026-12-19-fintech",
     "2026-12-21-business",
     "2026-12-22-finance",
-    "2026-12-23-banking"
+    "2026-12-23-banking",
+    "2026-12-24-banking",
+    "2026-12-24-fintech"
    ]
   },
   "企业所得税": {
@@ -1940,6 +1961,14 @@
    "seen": [
     "2026-11-13-fintech",
     "2026-11-14-finance"
+   ]
+  },
+  "何享健": {
+   "py": "Hé Xiǎngjiàn",
+   "en": "He Xiangjian (founder of Midea)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-business"
    ]
   },
   "余伟文": {
@@ -2591,7 +2620,8 @@
     "2026-12-10-business",
     "2026-12-11-business",
     "2026-12-14-fintech",
-    "2026-12-17-business"
+    "2026-12-17-business",
+    "2026-12-24-business"
    ]
   },
   "公安机关": {
@@ -2651,7 +2681,9 @@
     "2026-12-22-finance",
     "2026-12-23-banking",
     "2026-12-23-business",
-    "2026-12-23-fintech"
+    "2026-12-23-fintech",
+    "2026-12-24-finance",
+    "2026-12-24-fintech"
    ]
   },
   "公平": {
@@ -2875,7 +2907,8 @@
    "seen": [
     "2026-11-29-finance",
     "2026-12-09-banking",
-    "2026-12-16-banking"
+    "2026-12-16-banking",
+    "2026-12-24-banking"
    ]
   },
   "农村信用社": {
@@ -2894,6 +2927,14 @@
    "seen": [
     "2026-11-15-fintech",
     "2026-12-18-banking"
+   ]
+  },
+  "农民": {
+   "py": "nóngmín",
+   "en": "farmer",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-24-banking"
    ]
   },
   "农银": {
@@ -2952,7 +2993,8 @@
    "seen": [
     "2026-12-07-banking",
     "2026-12-08-banking",
-    "2026-12-16-business"
+    "2026-12-16-business",
+    "2026-12-24-business"
    ]
   },
   "净息差": {
@@ -3009,7 +3051,8 @@
    "en": "export; to export",
    "hsk": "HSK 5",
    "seen": [
-    "2026-12-09-finance"
+    "2026-12-09-finance",
+    "2026-12-24-fintech"
    ]
   },
   "出台": {
@@ -3152,7 +3195,8 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-07-banking",
-    "2026-12-07-finance"
+    "2026-12-07-finance",
+    "2026-12-24-business"
    ]
   },
   "分行": {
@@ -3173,7 +3217,8 @@
     "2026-12-15-fintech",
     "2026-12-16-fintech",
     "2026-12-18-banking",
-    "2026-12-23-banking"
+    "2026-12-23-banking",
+    "2026-12-24-banking"
    ]
   },
   "列为": {
@@ -3220,7 +3265,8 @@
    "seen": [
     "2026-12-11-fintech",
     "2026-12-14-business",
-    "2026-12-16-business"
+    "2026-12-16-business",
+    "2026-12-24-business"
    ]
   },
   "创新": {
@@ -3382,7 +3428,8 @@
    "seen": [
     "2026-11-30-finance",
     "2026-12-14-banking",
-    "2026-12-16-finance"
+    "2026-12-16-finance",
+    "2026-12-24-finance"
    ]
   },
   "刷": {
@@ -3485,7 +3532,8 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-11-16-fintech",
-    "2026-12-15-finance"
+    "2026-12-15-finance",
+    "2026-12-24-fintech"
    ]
   },
   "功能": {
@@ -3617,7 +3665,8 @@
     "2026-12-12-fintech",
     "2026-12-15-finance",
     "2026-12-19-finance",
-    "2026-12-22-fintech"
+    "2026-12-22-fintech",
+    "2026-12-24-fintech"
    ]
   },
   "北亚区": {
@@ -3778,7 +3827,8 @@
     "2026-11-08-fintech",
     "2026-12-03-fintech",
     "2026-12-17-fintech",
-    "2026-12-23-fintech"
+    "2026-12-23-fintech",
+    "2026-12-24-finance"
    ]
   },
   "协议": {
@@ -4097,7 +4147,9 @@
     "2026-12-17-business",
     "2026-12-17-fintech",
     "2026-12-20-business",
-    "2026-12-22-fintech"
+    "2026-12-22-fintech",
+    "2026-12-24-business",
+    "2026-12-24-finance"
    ]
   },
   "发布会": {
@@ -4323,7 +4375,8 @@
    "seen": [
     "2026-11-12-fintech",
     "2026-12-16-banking",
-    "2026-12-20-banking"
+    "2026-12-20-banking",
+    "2026-12-24-banking"
    ]
   },
   "合成": {
@@ -4426,7 +4479,8 @@
     "2026-12-16-business",
     "2026-12-16-finance",
     "2026-12-22-banking",
-    "2026-12-22-business"
+    "2026-12-22-business",
+    "2026-12-24-finance"
    ]
   },
   "同样": {
@@ -4513,7 +4567,8 @@
     "2026-12-19-banking",
     "2026-12-19-finance",
     "2026-12-22-banking",
-    "2026-12-23-business"
+    "2026-12-23-business",
+    "2026-12-24-banking"
    ]
   },
   "咨询": {
@@ -4597,7 +4652,8 @@
     "2026-12-16-finance",
     "2026-12-19-fintech",
     "2026-12-21-fintech",
-    "2026-12-22-fintech"
+    "2026-12-22-fintech",
+    "2026-12-24-fintech"
    ]
   },
   "商场": {
@@ -4616,7 +4672,8 @@
     "2026-11-16-fintech",
     "2026-11-21-fintech",
     "2026-12-09-fintech",
-    "2026-12-19-business"
+    "2026-12-19-business",
+    "2026-12-24-fintech"
    ]
   },
   "商户": {
@@ -4810,13 +4867,22 @@
     "2026-12-21-finance"
    ]
   },
+  "国家发改委": {
+   "py": "Guójiā Fāgǎiwěi",
+   "en": "National Development and Reform Commission (NDRC, the state planning agency)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-finance"
+   ]
+  },
   "国家外汇管理局": {
    "py": "Guójiā Wàihuì Guǎnlǐjú",
    "en": "State Administration of Foreign Exchange (SAFE)",
    "hsk": "超纲",
    "seen": [
     "2026-11-08-finance",
-    "2026-12-15-finance"
+    "2026-12-15-finance",
+    "2026-12-24-fintech"
    ]
   },
   "国家市场监督管理总局": {
@@ -5024,6 +5090,14 @@
     "2026-12-04-finance",
     "2026-12-06-finance",
     "2026-12-15-banking"
+   ]
+  },
+  "基础研究": {
+   "py": "jīchǔ yánjiū",
+   "en": "basic research",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-business"
    ]
   },
   "基础设施": {
@@ -5238,13 +5312,14 @@
   },
   "外汇": {
    "py": "wàihuì",
-   "en": "foreign currency; foreign exchange",
+   "en": "foreign exchange; foreign currency",
    "hsk": "HSK 6",
    "seen": [
     "2026-12-02-fintech",
     "2026-12-04-finance",
     "2026-12-15-finance",
-    "2026-12-19-fintech"
+    "2026-12-19-fintech",
+    "2026-12-24-fintech"
    ]
   },
   "外汇储备": {
@@ -5277,7 +5352,16 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-12-09-finance",
-    "2026-12-19-fintech"
+    "2026-12-19-fintech",
+    "2026-12-24-fintech"
+   ]
+  },
+  "外贸综合服务": {
+   "py": "wàimào zōnghé fúwù",
+   "en": "comprehensive foreign trade services",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-fintech"
    ]
   },
   "外部": {
@@ -5735,7 +5819,8 @@
     "2026-12-14-banking",
     "2026-12-14-business",
     "2026-12-17-banking",
-    "2026-12-22-business"
+    "2026-12-22-business",
+    "2026-12-24-business"
    ]
   },
   "学历": {
@@ -5928,7 +6013,8 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-14-fintech",
-    "2026-12-19-finance"
+    "2026-12-19-finance",
+    "2026-12-24-business"
    ]
   },
   "审查": {
@@ -5977,7 +6063,8 @@
     "2026-12-18-banking",
     "2026-12-19-banking",
     "2026-12-22-banking",
-    "2026-12-23-banking"
+    "2026-12-23-banking",
+    "2026-12-24-fintech"
    ]
   },
   "客服": {
@@ -6033,6 +6120,14 @@
    "hsk": "HSK 5",
    "seen": [
     "2026-12-22-finance"
+   ]
+  },
+  "家电": {
+   "py": "jiādiàn",
+   "en": "home appliances",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-business"
    ]
   },
   "宽松": {
@@ -6217,7 +6312,8 @@
     "2026-12-10-finance",
     "2026-12-13-fintech",
     "2026-12-20-finance",
-    "2026-12-23-banking"
+    "2026-12-23-banking",
+    "2026-12-24-banking"
    ]
   },
   "届": {
@@ -6442,7 +6538,9 @@
     "2026-12-17-finance",
     "2026-12-18-fintech",
     "2026-12-19-fintech",
-    "2026-12-23-finance"
+    "2026-12-23-finance",
+    "2026-12-24-business",
+    "2026-12-24-fintech"
    ]
   },
   "市场监管总局": {
@@ -6452,6 +6550,14 @@
    "seen": [
     "2026-12-18-business",
     "2026-12-20-business"
+   ]
+  },
+  "市场采购贸易": {
+   "py": "shìchǎng cǎigòu màoyì",
+   "en": "market procurement trade (exporting goods bought in approved markets)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-fintech"
    ]
   },
   "市政": {
@@ -6622,6 +6728,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-18-business"
+   ]
+  },
+  "广东辰略": {
+   "py": "Guǎngdōng Chénlüè",
+   "en": "Guangdong Chenlüe (a company controlled by He Xiangjian)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-business"
    ]
   },
   "广义货币": {
@@ -6928,12 +7042,13 @@
   },
   "当地": {
    "py": "dāngdì",
-   "en": "local",
+   "en": "local; that place",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-11-fintech",
     "2026-11-26-fintech",
-    "2026-12-19-fintech"
+    "2026-12-19-fintech",
+    "2026-12-24-banking"
    ]
   },
   "当天": {
@@ -7235,7 +7350,9 @@
     "2026-12-20-banking",
     "2026-12-20-business",
     "2026-12-23-banking",
-    "2026-12-23-business"
+    "2026-12-23-business",
+    "2026-12-24-banking",
+    "2026-12-24-business"
    ]
   },
   "成都银行": {
@@ -7281,7 +7398,8 @@
     "2026-11-17-finance",
     "2026-11-18-finance",
     "2026-12-16-finance",
-    "2026-12-22-business"
+    "2026-12-22-business",
+    "2026-12-24-finance"
    ]
   },
   "房贷": {
@@ -7319,7 +7437,8 @@
    "en": "procedure; formalities",
    "hsk": "HSK 5",
    "seen": [
-    "2026-12-15-finance"
+    "2026-12-15-finance",
+    "2026-12-24-fintech"
    ]
   },
   "手续费": {
@@ -7463,7 +7582,7 @@
   },
   "批准": {
    "py": "pīzhǔn",
-   "en": "to approve",
+   "en": "to approve; approval",
    "hsk": "HSK 6",
    "seen": [
     "2026-11-26-fintech",
@@ -7473,7 +7592,8 @@
     "2026-12-19-business",
     "2026-12-19-fintech",
     "2026-12-20-banking",
-    "2026-12-21-banking"
+    "2026-12-21-banking",
+    "2026-12-24-banking"
    ]
   },
   "批复": {
@@ -7604,7 +7724,8 @@
     "2026-12-17-business",
     "2026-12-21-banking",
     "2026-12-21-business",
-    "2026-12-23-business"
+    "2026-12-23-business",
+    "2026-12-24-finance"
    ]
   },
   "投资方": {
@@ -7661,7 +7782,7 @@
   },
   "报告": {
    "py": "bàogào",
-   "en": "report",
+   "en": "to report; report",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-12-finance",
@@ -7676,7 +7797,8 @@
     "2026-12-13-finance",
     "2026-12-15-banking",
     "2026-12-17-fintech",
-    "2026-12-19-finance"
+    "2026-12-19-finance",
+    "2026-12-24-fintech"
    ]
   },
   "报道": {
@@ -7775,6 +7897,14 @@
     "2026-12-17-banking"
    ]
   },
+  "拦": {
+   "py": "lán",
+   "en": "to block; to stop",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-24-fintech"
+   ]
+  },
   "拦截": {
    "py": "lánjié",
    "en": "block; intercept",
@@ -7859,10 +7989,11 @@
   },
   "指定": {
    "py": "zhǐdìng",
-   "en": "designated; to designate",
+   "en": "to designate; designated",
    "hsk": "HSK 6",
    "seen": [
-    "2026-11-18-fintech"
+    "2026-11-18-fintech",
+    "2026-12-24-fintech"
    ]
   },
   "指导": {
@@ -8048,6 +8179,14 @@
     "2026-11-21-fintech"
    ]
   },
+  "接手": {
+   "py": "jiēshǒu",
+   "en": "to take over",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-banking"
+   ]
+  },
   "接收": {
    "py": "jiēshōu",
    "en": "to receive",
@@ -8070,7 +8209,8 @@
    "en": "to control",
    "hsk": "HSK 5",
    "seen": [
-    "2026-12-16-business"
+    "2026-12-16-business",
+    "2026-12-24-business"
    ]
   },
   "控制人": {
@@ -8163,7 +8303,8 @@
    "seen": [
     "2026-12-02-finance",
     "2026-12-17-fintech",
-    "2026-12-19-banking"
+    "2026-12-19-banking",
+    "2026-12-24-fintech"
    ]
   },
   "提交": {
@@ -8297,10 +8438,11 @@
   },
   "支付机构": {
    "py": "zhīfù jīgòu",
-   "en": "payment institution",
+   "en": "payment institution (a non-bank payment company)",
    "hsk": "超纲",
    "seen": [
-    "2026-11-13-fintech"
+    "2026-11-13-fintech",
+    "2026-12-24-fintech"
    ]
   },
   "支出": {
@@ -8335,7 +8477,8 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-15-fintech",
-    "2026-12-17-banking"
+    "2026-12-17-banking",
+    "2026-12-24-banking"
    ]
   },
   "收于": {
@@ -8480,6 +8623,14 @@
     "2026-12-17-fintech"
    ]
   },
+  "收集": {
+   "py": "shōují",
+   "en": "to collect; to gather",
+   "hsk": "HSK 5",
+   "seen": [
+    "2026-12-24-fintech"
+   ]
+  },
   "改任": {
    "py": "gǎirèn",
    "en": "to change to (a new post)",
@@ -8540,7 +8691,8 @@
     "2026-12-11-finance",
     "2026-12-14-finance",
     "2026-12-15-finance",
-    "2026-12-20-finance"
+    "2026-12-20-finance",
+    "2026-12-24-finance"
    ]
   },
   "政策": {
@@ -8790,6 +8942,14 @@
     "2026-11-14-finance"
    ]
   },
+  "新能源": {
+   "py": "xīn néngyuán",
+   "en": "new energy (such as solar and wind power)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-finance"
+   ]
+  },
   "新设合并": {
    "py": "xīnshè hébìng",
    "en": "consolidation (merger that creates a new company)",
@@ -8829,6 +8989,14 @@
     "2026-12-16-banking",
     "2026-12-18-fintech",
     "2026-12-20-banking"
+   ]
+  },
+  "方案": {
+   "py": "fāng'àn",
+   "en": "plan; scheme",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-24-finance"
    ]
   },
   "旗下": {
@@ -9203,7 +9371,9 @@
     "2026-12-18-finance",
     "2026-12-21-fintech",
     "2026-12-22-fintech",
-    "2026-12-23-banking"
+    "2026-12-23-banking",
+    "2026-12-24-banking",
+    "2026-12-24-fintech"
    ]
   },
   "服务业": {
@@ -9212,7 +9382,8 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-11-17-finance",
-    "2026-12-16-finance"
+    "2026-12-16-finance",
+    "2026-12-24-finance"
    ]
   },
   "服务商": {
@@ -9383,12 +9554,13 @@
   },
   "村镇银行": {
    "py": "cūnzhèn yínháng",
-   "en": "rural bank (a small bank serving towns and villages)",
+   "en": "village bank (a small bank serving towns and villages)",
    "hsk": "超纲",
    "seen": [
     "2026-11-15-fintech",
     "2026-12-06-finance",
-    "2026-12-10-banking"
+    "2026-12-10-banking",
+    "2026-12-24-banking"
    ]
   },
   "杠杆": {
@@ -9662,7 +9834,32 @@
    "en": "private company",
    "hsk": "超纲",
    "seen": [
-    "2026-12-11-finance"
+    "2026-12-11-finance",
+    "2026-12-24-finance"
+   ]
+  },
+  "民间": {
+   "py": "mínjiān",
+   "en": "private, non-government; among the people",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-24-finance"
+   ]
+  },
+  "民间投资": {
+   "py": "mínjiān tóuzī",
+   "en": "private investment",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-finance"
+   ]
+  },
+  "水利": {
+   "py": "shuǐlì",
+   "en": "water conservancy; water projects",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-24-finance"
    ]
   },
   "水平": {
@@ -9688,6 +9885,22 @@
    "seen": [
     "2026-12-01-fintech",
     "2026-12-11-banking"
+   ]
+  },
+  "汇丰中国": {
+   "py": "Huìfēng Zhōngguó",
+   "en": "HSBC China",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-banking"
+   ]
+  },
+  "汇丰银行": {
+   "py": "Huìfēng Yínháng",
+   "en": "HSBC",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-banking"
    ]
   },
   "汇出": {
@@ -10131,6 +10344,14 @@
     "2026-12-16-fintech"
    ]
   },
+  "深圳证券交易所": {
+   "py": "Shēnzhèn Zhèngquàn Jiāoyìsuǒ",
+   "en": "Shenzhen Stock Exchange",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-business"
+   ]
+  },
   "深证成指": {
    "py": "Shēnzhèng Chéngzhǐ",
    "en": "Shenzhen Component Index",
@@ -10168,6 +10389,14 @@
    "hsk": "超纲",
    "seen": [
     "2026-11-27-fintech"
+   ]
+  },
+  "渠道": {
+   "py": "qúdào",
+   "en": "channel",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-24-finance"
    ]
   },
   "渠道商": {
@@ -10410,7 +10639,8 @@
    "hsk": "HSK 7–9",
    "seen": [
     "2026-11-26-fintech",
-    "2026-12-23-business"
+    "2026-12-23-business",
+    "2026-12-24-finance"
    ]
   },
   "特殊": {
@@ -10674,13 +10904,14 @@
   },
   "电子": {
    "py": "diànzǐ",
-   "en": "electronics; electronic",
+   "en": "electronic; electronics",
    "hsk": "HSK 5",
    "seen": [
     "2026-12-02-finance",
     "2026-12-03-finance",
     "2026-12-08-fintech",
-    "2026-12-10-business"
+    "2026-12-10-business",
+    "2026-12-24-fintech"
    ]
   },
   "电子产品": {
@@ -11076,7 +11307,8 @@
     "2026-11-30-fintech",
     "2026-12-01-fintech",
     "2026-12-09-fintech",
-    "2026-12-11-fintech"
+    "2026-12-11-fintech",
+    "2026-12-24-business"
    ]
   },
   "碰": {
@@ -11184,6 +11416,14 @@
     "2026-12-15-finance",
     "2026-12-15-fintech",
     "2026-12-23-business"
+   ]
+  },
+  "科研": {
+   "py": "kēyán",
+   "en": "scientific research",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-24-business"
    ]
   },
   "秒到账": {
@@ -11862,14 +12102,15 @@
   },
   "统一": {
    "py": "tǒngyī",
-   "en": "to unify; unified; together",
+   "en": "unified; to unify",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-09-fintech",
     "2026-12-05-finance",
     "2026-12-07-fintech",
     "2026-12-20-banking",
-    "2026-12-20-finance"
+    "2026-12-20-finance",
+    "2026-12-24-finance"
    ]
   },
   "统计": {
@@ -12113,6 +12354,22 @@
     "2026-12-19-business"
    ]
   },
+  "美的": {
+   "py": "Měidì",
+   "en": "Midea (a home appliance company)",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-business"
+   ]
+  },
+  "美的集团": {
+   "py": "Měidì Jítuán",
+   "en": "Midea Group",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-business"
+   ]
+  },
   "美联储": {
    "py": "Měiliánchǔ",
    "en": "US Federal Reserve (the Fed)",
@@ -12268,7 +12525,8 @@
    "seen": [
     "2026-12-03-finance",
     "2026-12-07-business",
-    "2026-12-08-banking"
+    "2026-12-08-banking",
+    "2026-12-24-business"
    ]
   },
   "股东": {
@@ -12305,14 +12563,17 @@
   },
   "股份": {
    "py": "gǔfèn",
-   "en": "shares; stock",
+   "en": "shares; stake",
    "hsk": "HSK 6",
    "seen": [
     "2026-11-13-finance",
     "2026-12-15-fintech",
     "2026-12-16-business",
     "2026-12-19-business",
-    "2026-12-22-business"
+    "2026-12-22-business",
+    "2026-12-24-banking",
+    "2026-12-24-business",
+    "2026-12-24-finance"
    ]
   },
   "股份制银行": {
@@ -12321,7 +12582,8 @@
    "hsk": "超纲",
    "seen": [
     "2026-12-14-banking",
-    "2026-12-18-banking"
+    "2026-12-18-banking",
+    "2026-12-24-banking"
    ]
   },
   "股份有限公司": {
@@ -12394,7 +12656,8 @@
     "2026-12-18-finance",
     "2026-12-19-finance",
     "2026-12-22-business",
-    "2026-12-23-finance"
+    "2026-12-23-finance",
+    "2026-12-24-business"
    ]
   },
   "背景": {
@@ -12705,7 +12968,8 @@
     "2026-12-13-business",
     "2026-12-14-business",
     "2026-12-16-business",
-    "2026-12-22-business"
+    "2026-12-22-business",
+    "2026-12-24-business"
    ]
   },
   "营销": {
@@ -12875,14 +13139,15 @@
   },
   "行业": {
    "py": "hángyè",
-   "en": "industry; sector",
+   "en": "industry; line of business",
    "hsk": "HSK 5",
    "seen": [
     "2026-11-30-finance",
     "2026-12-02-finance",
     "2026-12-03-finance",
     "2026-12-23-business",
-    "2026-12-23-finance"
+    "2026-12-23-finance",
+    "2026-12-24-finance"
    ]
   },
   "行为": {
@@ -13096,6 +13361,14 @@
    "hsk": "HSK 5",
    "seen": [
     "2026-12-19-banking"
+   ]
+  },
+  "解散": {
+   "py": "jiěsàn",
+   "en": "to dissolve; to break up",
+   "hsk": "HSK 6",
+   "seen": [
+    "2026-12-24-banking"
    ]
   },
   "解除": {
@@ -13903,7 +14176,7 @@
   "资金": {
    "py": "zījīn",
    "en": "funds; money",
-   "hsk": "HSK 6",
+   "hsk": "HSK 5",
    "seen": [
     "2026-11-13-finance",
     "2026-11-14-finance",
@@ -13919,7 +14192,8 @@
     "2026-12-13-banking",
     "2026-12-13-finance",
     "2026-12-19-fintech",
-    "2026-12-23-business"
+    "2026-12-23-business",
+    "2026-12-24-finance"
    ]
   },
   "资金归集": {
@@ -14099,6 +14373,14 @@
     "2026-12-10-fintech"
    ]
   },
+  "跨境电商": {
+   "py": "kuàjìng diànshāng",
+   "en": "cross-border e-commerce",
+   "hsk": "超纲",
+   "seen": [
+    "2026-12-24-fintech"
+   ]
+  },
   "跨行": {
    "py": "kuàháng",
    "en": "interbank",
@@ -14191,6 +14473,14 @@
    "seen": [
     "2026-12-11-finance",
     "2026-12-14-finance"
+   ]
+  },
+  "转让": {
+   "py": "zhuǎnràng",
+   "en": "to transfer (shares, rights, property)",
+   "hsk": "HSK 7–9",
+   "seen": [
+    "2026-12-24-business"
    ]
   },
   "转账": {
@@ -14522,7 +14812,8 @@
    "hsk": "HSK 6",
    "seen": [
     "2026-11-10-fintech",
-    "2026-12-14-fintech"
+    "2026-12-14-fintech",
+    "2026-12-24-banking"
    ]
   },
   "退市": {
@@ -14715,7 +15006,8 @@
     "2026-12-15-finance",
     "2026-12-17-fintech",
     "2026-12-20-finance",
-    "2026-12-22-banking"
+    "2026-12-22-banking",
+    "2026-12-24-finance"
    ]
   },
   "配置": {
@@ -14764,7 +15056,8 @@
    "en": "major; important",
    "hsk": "HSK 6",
    "seen": [
-    "2026-12-14-finance"
+    "2026-12-14-finance",
+    "2026-12-24-finance"
    ]
   },
   "重度": {
@@ -15089,7 +15382,8 @@
     "2026-11-15-finance",
     "2026-12-06-finance",
     "2026-12-09-business",
-    "2026-12-17-banking"
+    "2026-12-17-banking",
+    "2026-12-24-business"
    ]
   },
   "门店": {
@@ -15540,20 +15834,22 @@
     "2026-12-15-finance",
     "2026-12-18-banking",
     "2026-12-19-fintech",
-    "2026-12-21-banking"
+    "2026-12-21-banking",
+    "2026-12-24-fintech"
    ]
   },
   "项目": {
    "py": "xiàngmù",
    "en": "project",
-   "hsk": "HSK 6",
+   "hsk": "HSK 5",
    "seen": [
     "2026-12-09-banking",
     "2026-12-10-business",
     "2026-12-14-banking",
     "2026-12-14-finance",
     "2026-12-17-business",
-    "2026-12-21-business"
+    "2026-12-21-business",
+    "2026-12-24-finance"
    ]
   },
   "预付卡": {

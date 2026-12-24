@@ -2520,6 +2520,426 @@
      "en": "We have a basketball game this afternoon."
     }
    ]
+  },
+  {
+   "n": 121,
+   "hanzi": "里面",
+   "pinyin": "lǐmiàn",
+   "en": "inside; interior",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "房间里面没有人。",
+     "py": "Fángjiān lǐmiàn méiyǒu rén.",
+     "en": "There is no one in the room."
+    },
+    {
+     "zh": "包里面有什么？",
+     "py": "Bāo lǐmiàn yǒu shénme?",
+     "en": "What is in the bag?"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "hanzi": "路上",
+   "pinyin": "lùshang",
+   "en": "on the road; on the way; en route",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "我在回家的路上。",
+     "py": "Wǒ zài huí jiā de lùshang.",
+     "en": "I am on my way home."
+    },
+    {
+     "zh": "路上的车很多。",
+     "py": "Lùshang de chē hěn duō.",
+     "en": "There are many cars on the road."
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "hanzi": "绿茶",
+   "pinyin": "lǜchá",
+   "en": "green tea",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "这是今年的绿茶。",
+     "py": "Zhè shì jīnnián de lǜchá.",
+     "en": "This is this year's green tea."
+    },
+    {
+     "zh": "我每天早上喝一杯绿茶。",
+     "py": "Wǒ měi tiān zǎoshang hē yì bēi lǜchá.",
+     "en": "I drink a cup of green tea every morning."
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "hanzi": "绿色",
+   "pinyin": "lǜsè",
+   "en": "green",
+   "pos": "noun, adj",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "我喜欢绿色。",
+     "py": "Wǒ xǐhuan lǜsè.",
+     "en": "I like green."
+    },
+    {
+     "zh": "春天到了，树都变成绿色的了。",
+     "py": "Chūntiān dào le, shù dōu biànchéng lǜsè de le.",
+     "en": "Spring has come, and the trees have all turned green."
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "hanzi": "没意思",
+   "pinyin": "méi yìsi",
+   "en": "boring; of no interest",
+   "pos": "phrase",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "这个电影真没意思。",
+     "py": "Zhège diànyǐng zhēn méi yìsi.",
+     "en": "This movie is really boring."
+    },
+    {
+     "zh": "一个人在家很没意思。",
+     "py": "Yí ge rén zài jiā hěn méi yìsi.",
+     "en": "Being home alone is very boring."
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "en": "doorway; gate",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "我在学校门口等你。",
+     "py": "Wǒ zài xuéxiào ménkǒu děng nǐ.",
+     "en": "I will wait for you at the school gate."
+    },
+    {
+     "zh": "门口有一辆车。",
+     "py": "Ménkǒu yǒu yí liàng chē.",
+     "en": "There is a car at the entrance."
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "hanzi": "门票",
+   "pinyin": "ménpiào",
+   "en": "ticket (for theater, cinema etc)",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "这儿的门票多少钱？",
+     "py": "Zhèr de ménpiào duōshao qián?",
+     "en": "How much is a ticket here?"
+    },
+    {
+     "zh": "我买了两张门票。",
+     "py": "Wǒ mǎi le liǎng zhāng ménpiào.",
+     "en": "I bought two tickets."
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "hanzi": "面",
+   "pinyin": "miàn",
+   "en": "(suffix) side, as in 前面, 上面",
+   "pos": "suffix, verb, noun, measure",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "我家前面有一个公园。",
+     "py": "Wǒ jiā qiánmiàn yǒu yí ge gōngyuán.",
+     "en": "There is a park in front of my home."
+    },
+    {
+     "zh": "桌子上面有一本书。",
+     "py": "Zhuōzi shàngmiàn yǒu yì běn shū.",
+     "en": "There is a book on the table."
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "hanzi": "名",
+   "pinyin": "míng",
+   "en": "name; classifier for people; place (e.g. among winners)",
+   "pos": "noun, measure",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "我们班有二十名学生。",
+     "py": "Wǒmen bān yǒu èrshí míng xuésheng.",
+     "en": "There are twenty students in our class."
+    },
+    {
+     "zh": "他是一名医生。",
+     "py": "Tā shì yì míng yīshēng.",
+     "en": "He is a doctor."
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "hanzi": "那么",
+   "pinyin": "nàme",
+   "en": "like that; in that way; to that extent",
+   "pos": "pron, conj",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "你为什么那么高兴？",
+     "py": "Nǐ wèishénme nàme gāoxìng?",
+     "en": "Why are you so happy?"
+    },
+    {
+     "zh": "今天没有昨天那么冷。",
+     "py": "Jīntiān méiyǒu zuótiān nàme lěng.",
+     "en": "Today is not as cold as yesterday."
+    }
+   ]
+  },
+  {
+   "n": 131,
+   "hanzi": "那样",
+   "pinyin": "nàyàng",
+   "en": "that kind; that sort",
+   "pos": "pron",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "别那样说话。",
+     "py": "Bié nàyàng shuōhuà.",
+     "en": "Don't talk like that."
+    },
+    {
+     "zh": "我也想买一件那样的衣服。",
+     "py": "Wǒ yě xiǎng mǎi yí jiàn nàyàng de yīfu.",
+     "en": "I also want to buy a piece of clothing like that."
+    }
+   ]
+  },
+  {
+   "n": 132,
+   "hanzi": "奶茶",
+   "pinyin": "nǎichá",
+   "en": "milk tea",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "我想喝一杯奶茶。",
+     "py": "Wǒ xiǎng hē yì bēi nǎichá.",
+     "en": "I want to drink a cup of milk tea."
+    },
+    {
+     "zh": "这家店的奶茶很好喝。",
+     "py": "Zhè jiā diàn de nǎichá hěn hǎohē.",
+     "en": "The milk tea at this shop is delicious."
+    }
+   ]
+  },
+  {
+   "n": 133,
+   "hanzi": "男孩儿",
+   "pinyin": "nánháir",
+   "en": "boy",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "那个男孩儿是我弟弟。",
+     "py": "Nàge nánháir shì wǒ dìdi.",
+     "en": "That boy is my younger brother."
+    },
+    {
+     "zh": "她生了一个男孩儿。",
+     "py": "Tā shēng le yí ge nánháir.",
+     "en": "She gave birth to a boy."
+    }
+   ]
+  },
+  {
+   "n": 134,
+   "hanzi": "女孩儿",
+   "pinyin": "nǚháir",
+   "en": "girl; lass",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "那个女孩儿在唱歌。",
+     "py": "Nàge nǚháir zài chànggē.",
+     "en": "That girl is singing."
+    },
+    {
+     "zh": "这个女孩儿很爱笑。",
+     "py": "Zhège nǚháir hěn ài xiào.",
+     "en": "This girl loves to laugh."
+    }
+   ]
+  },
+  {
+   "n": 135,
+   "hanzi": "跑",
+   "pinyin": "pǎo",
+   "en": "to run; to run away; to escape",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "他跑得很快。",
+     "py": "Tā pǎo de hěn kuài.",
+     "en": "He runs very fast."
+    },
+    {
+     "zh": "我每天早上去公园跑步，跑三十分钟。",
+     "py": "Wǒ měi tiān zǎoshang qù gōngyuán pǎobù, pǎo sānshí fēnzhōng.",
+     "en": "I go running in the park every morning, for thirty minutes."
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "hanzi": "球",
+   "pinyin": "qiú",
+   "en": "ball; ball game; sphere",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "他每天下午都去打球。",
+     "py": "Tā měi tiān xiàwǔ dōu qù dǎ qiú.",
+     "en": "He goes to play ball every afternoon."
+    },
+    {
+     "zh": "这个球是谁的？",
+     "py": "Zhège qiú shì shéi de?",
+     "en": "Whose ball is this?"
+    }
+   ]
+  },
+  {
+   "n": 137,
+   "hanzi": "肉",
+   "pinyin": "ròu",
+   "en": "meat; flesh; pulp (of a fruit)",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "我不吃肉。",
+     "py": "Wǒ bù chī ròu.",
+     "en": "I don't eat meat."
+    },
+    {
+     "zh": "今天的肉很新鲜。",
+     "py": "Jīntiān de ròu hěn xīnxiān.",
+     "en": "Today's meat is very fresh."
+    }
+   ]
+  },
+  {
+   "n": 138,
+   "hanzi": "商场",
+   "pinyin": "shāngchǎng",
+   "en": "shopping mall; emporium; shopping center",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "我们去商场买衣服吧。",
+     "py": "Wǒmen qù shāngchǎng mǎi yīfu ba.",
+     "en": "Let's go to the mall to buy clothes."
+    },
+    {
+     "zh": "这家商场周末人很多。",
+     "py": "Zhè jiā shāngchǎng zhōumò rén hěn duō.",
+     "en": "This mall is crowded on weekends."
+    }
+   ]
+  },
+  {
+   "n": 139,
+   "hanzi": "上来",
+   "pinyin": "shànglái",
+   "en": "to come up",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "请你上来一下。",
+     "py": "Qǐng nǐ shànglái yíxià.",
+     "en": "Please come up for a moment."
+    },
+    {
+     "zh": "他从楼下走上来了。",
+     "py": "Tā cóng lóuxià zǒu shànglái le.",
+     "en": "He walked up from downstairs."
+    }
+   ]
+  },
+  {
+   "n": 140,
+   "hanzi": "上面",
+   "pinyin": "shàngmiàn",
+   "en": "on top of; above-mentioned",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-24",
+   "examples": [
+    {
+     "zh": "桌子上面有一杯水。",
+     "py": "Zhuōzi shàngmiàn yǒu yì bēi shuǐ.",
+     "en": "There is a glass of water on the table."
+    },
+    {
+     "zh": "请看上面的字。",
+     "py": "Qǐng kàn shàngmiàn de zì.",
+     "en": "Please look at the words above."
+    }
+   ]
   }
  ]
 }

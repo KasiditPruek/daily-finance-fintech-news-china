@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-24",
+  "category": "finance",
+  "title_zh": "国家发改委又介绍了46个项目，请民营企业参加投资",
+  "title_en": "The NDRC presents another 46 projects and invites private companies to invest",
+  "paragraphs": [
+    {
+      "zh": "12月23日，国家发改委开了一个会，向民营企业和行业协会介绍了46个投资项目。这些项目一共需要大约1931亿元，其中268亿元希望来自民间资金。",
+      "en": "On December 23, the National Development and Reform Commission (NDRC) held a meeting and presented 46 investment projects to private companies and industry associations. Together the projects need about 193.1 billion yuan, of which it hopes 26.8 billion yuan will come from private funds."
+    },
+    {
+      "zh": "这些项目有很多种，有铁路、水利和物流，也有制造业和服务业。民营企业可以自己完成全部投资，也可以只买一部分股份。",
+      "en": "There are many kinds of projects: railways, water projects and logistics, as well as manufacturing and services. Private companies can make the whole investment themselves, or buy only part of the shares."
+    },
+    {
+      "zh": "前一天，国家发改委和另外七个部门公布了一份新方案。方案说，民营企业可以参加机场、新能源、人工智能等方面的国家重大项目。以后，全国会用统一的渠道发布这些项目的信息。",
+      "en": "The day before, the NDRC and seven other departments published a new plan. It says private companies can take part in major national projects in areas such as airports, new energy and artificial intelligence. In the future, information about these projects will be released through one unified national channel."
+    },
+    {
+      "zh": "民间投资主要是指民营企业和个人的投资，不是政府的投资。今年前11个月，如果不算房地产，民间投资比去年同期下降了8.4%。",
+      "en": "Private investment mainly means investment by private companies and individuals, not by the government. In the first 11 months of this year, not counting real estate, private investment fell 8.4% from the same period last year."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103503951.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "国家发改委",
+      "pinyin": "Guójiā Fāgǎiwěi",
+      "en": "National Development and Reform Commission (NDRC, the state planning agency)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "en": "project",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "民营企业",
+      "pinyin": "mínyíng qǐyè",
+      "en": "private company",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "to invest; investment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "en": "industry; line of business",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "协会",
+      "pinyin": "xiéhuì",
+      "en": "association",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "民间",
+      "pinyin": "mínjiān",
+      "en": "private, non-government; among the people",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "en": "funds; money",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "水利",
+      "pinyin": "shuǐlì",
+      "en": "water conservancy; water projects",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "物流",
+      "pinyin": "wùliú",
+      "en": "logistics; delivery",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "制造业",
+      "pinyin": "zhìzàoyè",
+      "en": "manufacturing industry",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "服务业",
+      "pinyin": "fúwùyè",
+      "en": "service industry; services sector",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "股份",
+      "pinyin": "gǔfèn",
+      "en": "shares; stake",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department; authority",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "方案",
+      "pinyin": "fāng'àn",
+      "en": "plan; scheme",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "新能源",
+      "pinyin": "xīn néngyuán",
+      "en": "new energy (such as solar and wind power)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "人工智能",
+      "pinyin": "réngōng zhìnéng",
+      "en": "artificial intelligence",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "重大",
+      "pinyin": "zhòngdà",
+      "en": "major; important",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "统一",
+      "pinyin": "tǒngyī",
+      "en": "unified; to unify",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "渠道",
+      "pinyin": "qúdào",
+      "en": "channel",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to release; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "民间投资",
+      "pinyin": "mínjiān tóuzī",
+      "en": "private investment",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "en": "government",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "房地产",
+      "pinyin": "fángdìchǎn",
+      "en": "real estate; property",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "en": "the same period",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "en": "to fall; to go down",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "又",
+      "py": "yòu",
+      "en": "again"
+    },
+    {
+      "w": "介绍",
+      "py": "jièshào",
+      "en": "to introduce; to present"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "请",
+      "py": "qǐng",
+      "en": "to invite; to ask"
+    },
+    {
+      "w": "参加",
+      "py": "cānjiā",
+      "en": "to take part in"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (a meeting); to open"
+    },
+    {
+      "w": "一个",
+      "py": "yí ge",
+      "en": "one; a"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; (as a noun) meeting"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "to; towards"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "需要",
+      "py": "xūyào",
+      "en": "to need"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about; approximately"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them; of which"
+    },
+    {
+      "w": "希望",
+      "py": "xīwàng",
+      "en": "to hope"
+    },
+    {
+      "w": "来自",
+      "py": "láizì",
+      "en": "to come from"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is; some"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many; a lot"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "铁路",
+      "py": "tiělù",
+      "en": "railway"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; one's own"
+    },
+    {
+      "w": "完成",
+      "py": "wánchéng",
+      "en": "to complete"
+    },
+    {
+      "w": "全部",
+      "py": "quánbù",
+      "en": "all; whole"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "一部分",
+      "py": "yí bùfen",
+      "en": "a part; a portion"
+    },
+    {
+      "w": "前一天",
+      "py": "qián yì tiān",
+      "en": "the day before"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "other; in addition"
+    },
+    {
+      "w": "七个",
+      "py": "qī ge",
+      "en": "seven"
+    },
+    {
+      "w": "一份",
+      "py": "yí fèn",
+      "en": "one (document)"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "机场",
+      "py": "jīchǎng",
+      "en": "airport"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on; etc."
+    },
+    {
+      "w": "方面",
+      "py": "fāngmiàn",
+      "en": "area; aspect"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "国家",
+      "py": "guójiā",
+      "en": "country; national"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; in the future"
+    },
+    {
+      "w": "全国",
+      "py": "quánguó",
+      "en": "the whole country"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "信息",
+      "py": "xìnxī",
+      "en": "information"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly; main"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "指",
+      "py": "zhǐ",
+      "en": "to refer to; to mean"
+    },
+    {
+      "w": "不是",
+      "py": "bú shì",
+      "en": "is not"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "first; before"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "不算",
+      "py": "bú suàn",
+      "en": "not counting"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "pos": "noun",
+      "en": "project",
+      "note": "Common: 投资项目 (investment project), 重大项目 (major project), 参加项目 (take part in a project), 项目经理 (project manager). Measure word: 个.",
+      "examples": [
+        {
+          "zh": "这个铁路项目一共需要五十亿元。",
+          "py": "Zhège tiělù xiàngmù yígòng xūyào wǔshí yì yuán.",
+          "en": "This railway project needs five billion yuan in total."
+        },
+        {
+          "zh": "我们组这个月有三个数据分析项目。",
+          "py": "Wǒmen zǔ zhège yuè yǒu sān ge shùjù fēnxī xiàngmù.",
+          "en": "Our team has three data analysis projects this month."
+        },
+        {
+          "zh": "学校的这个项目可以帮助学生去国外学习。",
+          "py": "Xuéxiào de zhège xiàngmù kěyǐ bāngzhù xuésheng qù guówài xuéxí.",
+          "en": "This school program can help students study abroad."
+        }
+      ]
+    },
+    {
+      "hanzi": "民间投资",
+      "pinyin": "mínjiān tóuzī",
+      "pos": "noun",
+      "en": "private investment",
+      "note": "Common: 民间投资增长 / 下降 (private investment grows / falls), 鼓励民间投资 (encourage private investment). The opposite is 政府投资 (government investment).",
+      "examples": [
+        {
+          "zh": "今年上半年，这个省的民间投资增加了百分之五。",
+          "py": "Jīnnián shàng bànnián, zhège shěng de mínjiān tóuzī zēngjiā le bǎi fēn zhī wǔ.",
+          "en": "In the first half of this year, private investment in this province rose by five percent."
+        },
+        {
+          "zh": "我们村的小饭店和商店都是靠民间投资开起来的。",
+          "py": "Wǒmen cūn de xiǎo fàndiàn hé shāngdiàn dōu shì kào mínjiān tóuzī kāi qǐlai de.",
+          "en": "The small restaurants and shops in our village were all opened with private investment."
+        },
+        {
+          "zh": "请在表格里把政府投资和民间投资分开。",
+          "py": "Qǐng zài biǎogé li bǎ zhèngfǔ tóuzī hé mínjiān tóuzī fēnkāi.",
+          "en": "Please separate government investment and private investment in the table."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-24",
+  "category": "banking",
+  "title_zh": "村镇银行越来越少，全国现在只剩884家",
+  "title_en": "Village banks are getting fewer: only 884 are left in China",
+  "paragraphs": [
+    {
+      "zh": "到12月23日，中国的村镇银行只剩884家。去年年底，这种银行还有一千多家，而2021年年底有1651家。",
+      "en": "As of December 23, only 884 village banks were left in China. At the end of last year there were still more than a thousand, and at the end of 2021 there were 1,651."
+    },
+    {
+      "zh": "今年，360多家这种小银行得到批准，有的跟别的银行合并，有的解散。最近，浙江的临安中信村镇银行也得到了解散的批准。它是2011年成立的，中信银行有51%的股份。",
+      "en": "This year, more than 360 of these small banks received approval: some to merge with other banks, some to dissolve. Recently, Lin'an CITIC Village Bank in Zhejiang was also approved to dissolve. It was founded in 2011, and China CITIC Bank holds 51% of its shares."
+    },
+    {
+      "zh": "中信银行会在当地开一家支行，接手这家村镇银行的业务和员工。这样，六家股份制银行开的69家村镇银行就全部退出了。汇丰银行在中国还有最后三家村镇银行，也准备在2027年1月18日以前把业务转给汇丰中国的分行。",
+      "en": "China CITIC Bank will open a sub-branch there and take over the village bank's business and staff. With this, all 69 village banks opened by six joint-stock banks have exited. HSBC still has its last three village banks in China, and it also plans to transfer their business to HSBC China branches before January 18, 2027."
+    },
+    {
+      "zh": "村镇银行是开在农村和小城市的小银行，主要为农民、当地居民和小企业服务。",
+      "en": "Village banks are small banks in rural areas and small towns. They mainly serve farmers, local residents and small businesses."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103503810.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "村镇银行",
+      "pinyin": "cūnzhèn yínháng",
+      "en": "village bank (a small bank serving towns and villages)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "批准",
+      "pinyin": "pīzhǔn",
+      "en": "to approve; approval",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "合并",
+      "pinyin": "hébìng",
+      "en": "to merge",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "解散",
+      "pinyin": "jiěsàn",
+      "en": "to dissolve; to break up",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "临安",
+      "pinyin": "Lín'ān",
+      "en": "Lin'an (a district of Hangzhou)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to be founded; to set up",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中信银行",
+      "pinyin": "Zhōngxìn Yínháng",
+      "en": "China CITIC Bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股份",
+      "pinyin": "gǔfèn",
+      "en": "shares; stake",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "当地",
+      "pinyin": "dāngdì",
+      "en": "local; that place",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支行",
+      "pinyin": "zhīháng",
+      "en": "sub-branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "接手",
+      "pinyin": "jiēshǒu",
+      "en": "to take over",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; line of work",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "employee; staff",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "股份制银行",
+      "pinyin": "gǔfènzhì yínháng",
+      "en": "joint-stock bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "退出",
+      "pinyin": "tuìchū",
+      "en": "to exit; to withdraw",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "汇丰银行",
+      "pinyin": "Huìfēng Yínháng",
+      "en": "HSBC",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "汇丰中国",
+      "pinyin": "Huìfēng Zhōngguó",
+      "en": "HSBC China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分行",
+      "pinyin": "fēnháng",
+      "en": "branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "农村",
+      "pinyin": "nóngcūn",
+      "en": "countryside; rural area",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "农民",
+      "pinyin": "nóngmín",
+      "en": "farmer",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "居民",
+      "pinyin": "jūmín",
+      "en": "resident",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "to serve; service",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "越来越",
+      "py": "yuè lái yuè",
+      "en": "more and more"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "few; little"
+    },
+    {
+      "w": "全国",
+      "py": "quánguó",
+      "en": "the whole country"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "剩",
+      "py": "shèng",
+      "en": "to remain; to be left"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and banks)"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "by; until; to"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "年底",
+      "py": "niándǐ",
+      "en": "end of the year"
+    },
+    {
+      "w": "这种",
+      "py": "zhè zhǒng",
+      "en": "this kind of"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "still; also"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is; some"
+    },
+    {
+      "w": "一千",
+      "py": "yì qiān",
+      "en": "one thousand"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "而",
+      "py": "ér",
+      "en": "while; but"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "小",
+      "py": "xiǎo",
+      "en": "small"
+    },
+    {
+      "w": "得到",
+      "py": "dédào",
+      "en": "to get; to obtain"
+    },
+    {
+      "w": "有的",
+      "py": "yǒude",
+      "en": "some"
+    },
+    {
+      "w": "跟",
+      "py": "gēn",
+      "en": "with"
+    },
+    {
+      "w": "别的",
+      "py": "biéde",
+      "en": "other"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "浙江",
+      "py": "Zhèjiāng",
+      "en": "Zhejiang (a province)"
+    },
+    {
+      "w": "中信",
+      "py": "Zhōngxìn",
+      "en": "CITIC (part of the bank's name)"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; (as a noun) meeting"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (a meeting); to open"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "one (company or bank)"
+    },
+    {
+      "w": "这家",
+      "py": "zhè jiā",
+      "en": "this (company or bank)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "这样",
+      "py": "zhèyàng",
+      "en": "in this way"
+    },
+    {
+      "w": "六家",
+      "py": "liù jiā",
+      "en": "six (banks)"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then; (shows a result)"
+    },
+    {
+      "w": "全部",
+      "py": "quánbù",
+      "en": "all; whole"
+    },
+    {
+      "w": "最后",
+      "py": "zuìhòu",
+      "en": "last; final"
+    },
+    {
+      "w": "三家",
+      "py": "sān jiā",
+      "en": "three (banks)"
+    },
+    {
+      "w": "准备",
+      "py": "zhǔnbèi",
+      "en": "to plan to; to prepare"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(marks the object that is acted on)"
+    },
+    {
+      "w": "转给",
+      "py": "zhuǎn gěi",
+      "en": "to transfer to"
+    },
+    {
+      "w": "城市",
+      "py": "chéngshì",
+      "en": "city; town"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly; main"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "村镇银行",
+      "pinyin": "cūnzhèn yínháng",
+      "pos": "noun",
+      "en": "village bank (a small bank serving towns and villages)",
+      "note": "Common: 设立村镇银行 (set up a village bank), 村镇银行改革 (village bank reform), 村改支 (turning a village bank into a sub-branch). Measure word: 家.",
+      "examples": [
+        {
+          "zh": "这家大银行收购了两家村镇银行。",
+          "py": "Zhè jiā dà yínháng shōugòu le liǎng jiā cūnzhèn yínháng.",
+          "en": "This big bank acquired two village banks."
+        },
+        {
+          "zh": "奶奶把钱存在家附近的村镇银行里。",
+          "py": "Nǎinai bǎ qián cún zài jiā fùjìn de cūnzhèn yínháng li.",
+          "en": "Grandma keeps her money in the village bank near home."
+        },
+        {
+          "zh": "这张表格里有每家村镇银行的客户数量。",
+          "py": "Zhè zhāng biǎogé li yǒu měi jiā cūnzhèn yínháng de kèhù shùliàng.",
+          "en": "This table has the number of customers at each village bank."
+        }
+      ]
+    },
+    {
+      "hanzi": "支行",
+      "pinyin": "zhīháng",
+      "pos": "noun",
+      "en": "sub-branch (of a bank)",
+      "note": "A 支行 (sub-branch) is smaller than a 分行 (branch); the head office is 总行. Common: 开设支行 (open a sub-branch), 支行行长 (sub-branch manager).",
+      "examples": [
+        {
+          "zh": "这家银行明年要在农村开十家新支行。",
+          "py": "Zhè jiā yínháng míngnián yào zài nóngcūn kāi shí jiā xīn zhīháng.",
+          "en": "This bank will open ten new sub-branches in rural areas next year."
+        },
+        {
+          "zh": "我家楼下就有一家支行，取钱很方便。",
+          "py": "Wǒ jiā lóuxià jiù yǒu yì jiā zhīháng, qǔ qián hěn fāngbiàn.",
+          "en": "There is a sub-branch right below my home, so withdrawing money is convenient."
+        },
+        {
+          "zh": "我们比较了各个支行上个月的贷款数据。",
+          "py": "Wǒmen bǐjiào le gègè zhīháng shàng ge yuè de dàikuǎn shùjù.",
+          "en": "We compared last month's loan data from each sub-branch."
+        }
+      ]
+    }
+  ]
+}

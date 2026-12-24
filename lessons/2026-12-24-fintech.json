@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-24",
+  "category": "fintech",
+  "title_zh": "明年2月起，支付机构可以为更多外贸商家办理外汇业务",
+  "title_en": "From next February, payment institutions can handle foreign exchange for more foreign trade merchants",
+  "paragraphs": [
+    {
+      "zh": "国家外汇管理局在12月23日公布了一份新通知。从2027年2月1日开始，支付机构能办理的外汇业务会比现在多。",
+      "en": "On December 23, the State Administration of Foreign Exchange published a new notice. From February 1, 2027, payment institutions will be able to handle more foreign exchange business than now."
+    },
+    {
+      "zh": "现在，支付机构主要为跨境电商提供这种服务。新规定开始以后，市场采购贸易和外贸综合服务的客户也可以使用。市场采购贸易是指在指定的市场里买商品，然后卖到国外。外贸综合服务公司主要帮助小企业办理出口手续。",
+      "en": "Now, payment institutions mainly provide this service for cross-border e-commerce. After the new rules start, customers in market procurement trade and comprehensive foreign trade services can use it too. Market procurement trade means buying goods in designated markets and then selling them abroad. Comprehensive foreign trade service companies mainly help small businesses with export procedures."
+    },
+    {
+      "zh": "支付机构必须做好三件事：了解客户是谁，收集交易的电子信息，检查交易是不是真的。如果发现有问题的交易，银行和支付机构要拦下来，并且及时报告。",
+      "en": "Payment institutions must do three things well: know who the customer is, collect electronic information about transactions, and check whether transactions are real. If they find a problem transaction, banks and payment institutions must stop it and report it promptly."
+    },
+    {
+      "zh": "这个通知一共有九项措施，也包括关于个人外汇业务的新规定。支付机构不是银行，但是可以帮人们和商家收钱、付钱。",
+      "en": "The notice has nine measures in all, including new rules on foreign exchange business for individuals. Payment institutions are not banks, but they can help people and merchants receive and pay money."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/23193643.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "支付机构",
+      "pinyin": "zhīfù jīgòu",
+      "en": "payment institution (a non-bank payment company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "外贸",
+      "pinyin": "wàimào",
+      "en": "foreign trade",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "商家",
+      "pinyin": "shāngjiā",
+      "en": "merchant; business",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "办理",
+      "pinyin": "bànlǐ",
+      "en": "to handle; to go through (procedures)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "外汇",
+      "pinyin": "wàihuì",
+      "en": "foreign exchange; foreign currency",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; line of work",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "国家外汇管理局",
+      "pinyin": "Guójiā Wàihuì Guǎnlǐjú",
+      "en": "State Administration of Foreign Exchange (SAFE)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "跨境电商",
+      "pinyin": "kuàjìng diànshāng",
+      "en": "cross-border e-commerce",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "to serve; service",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "市场采购贸易",
+      "pinyin": "shìchǎng cǎigòu màoyì",
+      "en": "market procurement trade (exporting goods bought in approved markets)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "外贸综合服务",
+      "pinyin": "wàimào zōnghé fúwù",
+      "en": "comprehensive foreign trade services",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "指定",
+      "pinyin": "zhǐdìng",
+      "en": "to designate; designated",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商品",
+      "pinyin": "shāngpǐn",
+      "en": "goods; product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "出口",
+      "pinyin": "chūkǒu",
+      "en": "export; to export",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "手续",
+      "pinyin": "shǒuxù",
+      "en": "procedure; formalities",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "收集",
+      "pinyin": "shōují",
+      "en": "to collect; to gather",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "en": "transaction; deal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "电子",
+      "pinyin": "diànzǐ",
+      "en": "electronic; electronics",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "拦",
+      "pinyin": "lán",
+      "en": "to block; to stop",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报告",
+      "pinyin": "bàogào",
+      "en": "to report; report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "项",
+      "pinyin": "xiàng",
+      "en": "(measure word for items)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "措施",
+      "pinyin": "cuòshī",
+      "en": "measure; step",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "包括",
+      "pinyin": "bāokuò",
+      "en": "to include",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "明年",
+      "py": "míngnián",
+      "en": "next year"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "起",
+      "py": "qǐ",
+      "en": "starting from"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "更多",
+      "py": "gèng duō",
+      "en": "more"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "一份",
+      "py": "yí fèn",
+      "en": "one (document)"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "通知",
+      "py": "tōngzhī",
+      "en": "notice"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can; to be able to"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; (as a noun) meeting"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly; main"
+    },
+    {
+      "w": "提供",
+      "py": "tígōng",
+      "en": "to provide"
+    },
+    {
+      "w": "这种",
+      "py": "zhè zhǒng",
+      "en": "this kind of"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; in the future"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "指",
+      "py": "zhǐ",
+      "en": "to refer to; to mean"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "然后",
+      "py": "ránhòu",
+      "en": "then"
+    },
+    {
+      "w": "卖到",
+      "py": "mài dào",
+      "en": "to sell to (a place)"
+    },
+    {
+      "w": "国外",
+      "py": "guówài",
+      "en": "abroad"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "帮助",
+      "py": "bāngzhù",
+      "en": "to help"
+    },
+    {
+      "w": "小",
+      "py": "xiǎo",
+      "en": "small"
+    },
+    {
+      "w": "必须",
+      "py": "bìxū",
+      "en": "must"
+    },
+    {
+      "w": "做好",
+      "py": "zuò hǎo",
+      "en": "to do well"
+    },
+    {
+      "w": "三件事",
+      "py": "sān jiàn shì",
+      "en": "three things"
+    },
+    {
+      "w": "了解",
+      "py": "liǎojiě",
+      "en": "to know; to understand"
+    },
+    {
+      "w": "谁",
+      "py": "shéi",
+      "en": "who"
+    },
+    {
+      "w": "信息",
+      "py": "xìnxī",
+      "en": "information"
+    },
+    {
+      "w": "检查",
+      "py": "jiǎnchá",
+      "en": "to check"
+    },
+    {
+      "w": "是不是",
+      "py": "shì bu shì",
+      "en": "whether or not"
+    },
+    {
+      "w": "真的",
+      "py": "zhēn de",
+      "en": "real; true"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "发现",
+      "py": "fāxiàn",
+      "en": "to discover; to find"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is; some"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "must; to be going to"
+    },
+    {
+      "w": "下来",
+      "py": "xiàlai",
+      "en": "(after a verb: down; to a stop)"
+    },
+    {
+      "w": "并且",
+      "py": "bìngqiě",
+      "en": "and; moreover"
+    },
+    {
+      "w": "及时",
+      "py": "jíshí",
+      "en": "promptly; in time"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "九",
+      "py": "jiǔ",
+      "en": "nine"
+    },
+    {
+      "w": "关于",
+      "py": "guānyú",
+      "en": "about"
+    },
+    {
+      "w": "不是",
+      "py": "bú shì",
+      "en": "is not"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "帮",
+      "py": "bāng",
+      "en": "to help"
+    },
+    {
+      "w": "人们",
+      "py": "rénmen",
+      "en": "people"
+    },
+    {
+      "w": "收钱",
+      "py": "shōu qián",
+      "en": "to receive money"
+    },
+    {
+      "w": "付钱",
+      "py": "fù qián",
+      "en": "to pay money"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "外汇",
+      "pinyin": "wàihuì",
+      "pos": "noun",
+      "en": "foreign exchange; foreign currency",
+      "note": "Common: 外汇业务 (foreign exchange business), 外汇市场 (FX market), 外汇管理 (FX administration), 买卖外汇 (buy and sell foreign currency).",
+      "examples": [
+        {
+          "zh": "这家支付公司可以帮商家办理外汇业务。",
+          "py": "Zhè jiā zhīfù gōngsī kěyǐ bāng shāngjiā bànlǐ wàihuì yèwù.",
+          "en": "This payment company can help merchants handle foreign exchange business."
+        },
+        {
+          "zh": "出国旅行以前，我去银行换了一些外汇。",
+          "py": "Chūguó lǚxíng yǐqián, wǒ qù yínháng huàn le yìxiē wàihuì.",
+          "en": "Before traveling abroad, I went to the bank to get some foreign currency."
+        },
+        {
+          "zh": "这份报告分析了平台每天的外汇交易数量。",
+          "py": "Zhè fèn bàogào fēnxī le píngtái měi tiān de wàihuì jiāoyì shùliàng.",
+          "en": "This report analyzes the number of foreign exchange transactions on the platform each day."
+        }
+      ]
+    },
+    {
+      "hanzi": "跨境电商",
+      "pinyin": "kuàjìng diànshāng",
+      "pos": "noun",
+      "en": "cross-border e-commerce",
+      "note": "跨境 (cross-border) + 电商 (e-commerce). Common: 跨境电商平台 (cross-border e-commerce platform), 做跨境电商 (do cross-border e-commerce), 跨境电商卖家 (cross-border seller).",
+      "examples": [
+        {
+          "zh": "很多跨境电商平台都在东南亚找新客户。",
+          "py": "Hěn duō kuàjìng diànshāng píngtái dōu zài Dōngnányà zhǎo xīn kèhù.",
+          "en": "Many cross-border e-commerce platforms are looking for new customers in Southeast Asia."
+        },
+        {
+          "zh": "我姐姐做跨境电商，把泰国水果干卖到中国。",
+          "py": "Wǒ jiějie zuò kuàjìng diànshāng, bǎ Tàiguó shuǐguǒgān mài dào Zhōngguó.",
+          "en": "My older sister does cross-border e-commerce, selling Thai dried fruit to China."
+        },
+        {
+          "zh": "我们发现，跨境电商的客户更喜欢用手机付款。",
+          "py": "Wǒmen fāxiàn, kuàjìng diànshāng de kèhù gèng xǐhuan yòng shǒujī fùkuǎn.",
+          "en": "We found that cross-border e-commerce customers prefer to pay by phone."
+        }
+      ]
+    }
+  ]
+}
