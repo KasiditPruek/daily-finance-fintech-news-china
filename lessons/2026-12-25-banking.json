@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-25",
+  "category": "banking",
+  "title_zh": "镇江四家农商银行打算合成一家，总资产接近2000亿元",
+  "title_en": "Four rural commercial banks in Zhenjiang plan to become one, with total assets of nearly 200 billion yuan",
+  "paragraphs": [
+    {
+      "zh": "江苏省镇江市有四家农村商业银行打算合并，它们是镇江、丹阳、句容和扬中农商银行。2027年1月5日，四家银行会分别开股东大会，对这个计划进行投票。",
+      "en": "Four rural commercial banks in Zhenjiang, Jiangsu Province, plan to merge: the Zhenjiang, Danyang, Jurong and Yangzhong rural commercial banks. On January 5, 2027, the four banks will each hold a shareholders' meeting to vote on the plan."
+    },
+    {
+      "zh": "按照计划，镇江农商银行会保留下来。另外三家银行会解散，然后变成镇江农商银行的分支机构。",
+      "en": "Under the plan, Zhenjiang Rural Commercial Bank will be kept. The other three banks will be dissolved and then become branches of Zhenjiang Rural Commercial Bank."
+    },
+    {
+      "zh": "到2026年6月底，四家银行的总资产大约是1947.59亿元。其中丹阳农商银行最大，有696.69亿元；镇江农商银行的资产是378.71亿元，排在第三。不过，2025年镇江农商银行赚的钱最多，净利润是1.64亿元。",
+      "en": "At the end of June 2026, the four banks' total assets were about 194.759 billion yuan. Danyang Rural Commercial Bank was the biggest, with 69.669 billion yuan; Zhenjiang Rural Commercial Bank's assets were 37.871 billion yuan, ranking third. However, in 2025 Zhenjiang Rural Commercial Bank earned the most, with a net profit of 164 million yuan."
+    },
+    {
+      "zh": "农商银行主要为当地的农民、居民和小企业服务。在江苏省，常州和徐州已经有了全市统一的农商银行。镇江的计划现在还没有通过，也需要监管部门批准。",
+      "en": "Rural commercial banks mainly serve local farmers, residents and small businesses. In Jiangsu Province, Changzhou and Xuzhou already have a unified rural commercial bank for the whole city. Zhenjiang's plan has not been passed yet, and it also needs approval from the regulator."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://www.21jingji.com/article/20261224/herald/36204178a0adc1d2afc87eba1d088dea.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "农商银行",
+      "pinyin": "nóngshāng yínháng",
+      "en": "rural commercial bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "合成",
+      "pinyin": "héchéng",
+      "en": "to combine into",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "总资产",
+      "pinyin": "zǒng zīchǎn",
+      "en": "total assets",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "接近",
+      "pinyin": "jiējìn",
+      "en": "to be close to; to approach",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "农村商业银行",
+      "pinyin": "nóngcūn shāngyè yínháng",
+      "en": "rural commercial bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "合并",
+      "pinyin": "hébìng",
+      "en": "to merge",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "分别",
+      "pinyin": "fēnbié",
+      "en": "separately; respectively",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "股东大会",
+      "pinyin": "gǔdōng dàhuì",
+      "en": "shareholders' meeting",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "投票",
+      "pinyin": "tóupiào",
+      "en": "to vote; vote",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "保留",
+      "pinyin": "bǎoliú",
+      "en": "to keep; to retain",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "解散",
+      "pinyin": "jiěsàn",
+      "en": "to dissolve; to break up",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "分支机构",
+      "pinyin": "fēnzhī jīgòu",
+      "en": "branch office; branches and sub-branches",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "资产",
+      "pinyin": "zīchǎn",
+      "en": "assets",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "净利润",
+      "pinyin": "jìnglìrùn",
+      "en": "net profit",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "当地",
+      "pinyin": "dāngdì",
+      "en": "local; that place",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "农民",
+      "pinyin": "nóngmín",
+      "en": "farmer",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "居民",
+      "pinyin": "jūmín",
+      "en": "resident",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "小企业",
+      "pinyin": "xiǎo qǐyè",
+      "en": "small business",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "to serve; service",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "统一",
+      "pinyin": "tǒngyī",
+      "en": "unified; to unify",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "监管部门",
+      "pinyin": "jiānguǎn bùmén",
+      "en": "regulator; regulatory department",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "批准",
+      "pinyin": "pīzhǔn",
+      "en": "to approve; approval",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "镇江",
+      "py": "Zhènjiāng",
+      "en": "Zhenjiang (city in Jiangsu)"
+    },
+    {
+      "w": "四家",
+      "py": "sì jiā",
+      "en": "four (banks)"
+    },
+    {
+      "w": "打算",
+      "py": "dǎsuàn",
+      "en": "to plan to"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "one; a (company, bank, shop)"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "江苏省",
+      "py": "Jiāngsū Shěng",
+      "en": "Jiangsu Province"
+    },
+    {
+      "w": "镇江市",
+      "py": "Zhènjiāng Shì",
+      "en": "Zhenjiang City"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they (things)"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "丹阳",
+      "py": "Dānyáng",
+      "en": "Danyang (city in Zhenjiang)"
+    },
+    {
+      "w": "句容",
+      "py": "Jùróng",
+      "en": "Jurong (city in Zhenjiang)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "扬中",
+      "py": "Yángzhōng",
+      "en": "Yangzhong (city in Zhenjiang)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; can"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (a meeting)"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "on; about; toward"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan; to plan"
+    },
+    {
+      "w": "进行",
+      "py": "jìnxíng",
+      "en": "to carry out"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "下来",
+      "py": "xiàlai",
+      "en": "(after a verb: remaining)"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "the other"
+    },
+    {
+      "w": "三家",
+      "py": "sān jiā",
+      "en": "three (banks)"
+    },
+    {
+      "w": "然后",
+      "py": "ránhòu",
+      "en": "then"
+    },
+    {
+      "w": "变成",
+      "py": "biànchéng",
+      "en": "to become"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "by; as of"
+    },
+    {
+      "w": "6月底",
+      "py": "liù yuè dǐ",
+      "en": "the end of June"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "最大",
+      "py": "zuì dà",
+      "en": "the biggest"
+    },
+    {
+      "w": "排在",
+      "py": "pái zài",
+      "en": "to rank (at)"
+    },
+    {
+      "w": "第三",
+      "py": "dì sān",
+      "en": "third"
+    },
+    {
+      "w": "不过",
+      "py": "búguò",
+      "en": "however"
+    },
+    {
+      "w": "赚",
+      "py": "zhuàn",
+      "en": "to earn"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "the most"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly; main"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on; (before a verb) be doing"
+    },
+    {
+      "w": "常州",
+      "py": "Chángzhōu",
+      "en": "Changzhou (city in Jiangsu)"
+    },
+    {
+      "w": "徐州",
+      "py": "Xúzhōu",
+      "en": "Xuzhou (city in Jiangsu)"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "全市",
+      "py": "quán shì",
+      "en": "the whole city"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "still; yet"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not (yet); not have"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "to pass; through"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "需要",
+      "py": "xūyào",
+      "en": "to need"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "合并",
+      "pinyin": "hébìng",
+      "pos": "verb / noun",
+      "en": "to merge; merger",
+      "note": "Common: 银行合并 (bank merger), 合并成一家 (merge into one), A和B合并 (A merges with B), 合并数据 (merge data).",
+      "examples": [
+        {
+          "zh": "这两家小银行明年会合并成一家。",
+          "py": "Zhè liǎng jiā xiǎo yínháng míngnián huì hébìng chéng yì jiā.",
+          "en": "These two small banks will merge into one next year."
+        },
+        {
+          "zh": "学生太少，学校把两个班合并了。",
+          "py": "Xuésheng tài shǎo, xuéxiào bǎ liǎng gè bān hébìng le.",
+          "en": "There were too few students, so the school merged the two classes."
+        },
+        {
+          "zh": "请先合并这两张表，再分析数据。",
+          "py": "Qǐng xiān hébìng zhè liǎng zhāng biǎo, zài fēnxī shùjù.",
+          "en": "Please merge these two tables first, then analyze the data."
+        }
+      ]
+    },
+    {
+      "hanzi": "净利润",
+      "pinyin": "jìnglìrùn",
+      "pos": "noun",
+      "en": "net profit",
+      "note": "Common: 净利润增长 (net profit grows), 净利润下降 (net profit falls), 全年净利润 (full-year net profit).",
+      "examples": [
+        {
+          "zh": "这家银行去年的净利润增长了5%。",
+          "py": "Zhè jiā yínháng qùnián de jìnglìrùn zēngzhǎng le bǎi fēn zhī wǔ.",
+          "en": "This bank's net profit grew 5% last year."
+        },
+        {
+          "zh": "朋友开的咖啡店生意很好，但是净利润不高。",
+          "py": "Péngyou kāi de kāfēidiàn shēngyi hěn hǎo, dànshì jìnglìrùn bù gāo.",
+          "en": "My friend's coffee shop does good business, but its net profit is not high."
+        },
+        {
+          "zh": "经理让我算一下每个产品的净利润。",
+          "py": "Jīnglǐ ràng wǒ suàn yíxià měi gè chǎnpǐn de jìnglìrùn.",
+          "en": "The manager asked me to calculate the net profit of each product."
+        }
+      ]
+    }
+  ]
+}

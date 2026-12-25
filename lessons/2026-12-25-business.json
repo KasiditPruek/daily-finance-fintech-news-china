@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-25",
+  "category": "business",
+  "title_zh": "韩国三养在浙江开了新工厂，以后火鸡面可以在中国生产",
+  "title_en": "South Korea's Samyang opens a new factory in Zhejiang, so its spicy \"fire chicken\" noodles can now be made in China",
+  "paragraphs": [
+    {
+      "zh": "韩国食品公司三养在中国有了自己的工厂。这家工厂在浙江省嘉兴市，12月23日正式投产。它是三养在中国的第一个生产基地。",
+      "en": "The South Korean food company Samyang now has its own factory in China. The factory is in Jiaxing, Zhejiang Province, and officially went into production on December 23. It is Samyang's first production base in China."
+    },
+    {
+      "zh": "三养为这个项目一共投资了大约10亿元。按照计划，工厂会有8条生产线。全部投产以后，每年可以做大约11.3亿份方便面。这里主要生产火鸡面，卖给中国的顾客。",
+      "en": "Samyang invested about 1 billion yuan in the project in total. According to the plan, the factory will have 8 production lines. Once they are all in production, it can make about 1.13 billion servings of instant noodles a year. It mainly produces \"fire chicken\" noodles to sell to customers in China."
+    },
+    {
+      "zh": "以前，三养在中国卖的火鸡面都是从韩国进口的，从订货到运到中国要一个多月。第一批在嘉兴生产的火鸡面，计划2027年1月开始销售。",
+      "en": "Before, all the \"fire chicken\" noodles Samyang sold in China were imported from South Korea, and it took more than a month from ordering to arrival in China. The first batch of noodles made in Jiaxing is planned to go on sale in January 2027."
+    },
+    {
+      "zh": "火鸡面是一种很辣的方便面，很多年轻人喜欢吃。根据世界方便面协会的数字，2025年中国内地和香港的方便面需求量是432.7亿份，比前一年少了约1%。",
+      "en": "\"Fire chicken\" noodles are a very spicy kind of instant noodles that many young people like to eat. According to figures from the World Instant Noodles Association, demand for instant noodles in mainland China and Hong Kong was 43.27 billion servings in 2025, about 1% less than the year before."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103505948.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "工厂",
+      "pinyin": "gōngchǎng",
+      "en": "factory",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "火鸡面",
+      "pinyin": "huǒjīmiàn",
+      "en": "\"fire chicken\" noodles (Buldak spicy instant noodles)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "生产",
+      "pinyin": "shēngchǎn",
+      "en": "to produce; production",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "食品",
+      "pinyin": "shípǐn",
+      "en": "food; food products",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投产",
+      "pinyin": "tóuchǎn",
+      "en": "to go into production",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "生产基地",
+      "pinyin": "shēngchǎn jīdì",
+      "en": "production base",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "en": "project",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "to invest; investment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "生产线",
+      "pinyin": "shēngchǎnxiàn",
+      "en": "production line",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "方便面",
+      "pinyin": "fāngbiànmiàn",
+      "en": "instant noodles",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "进口",
+      "pinyin": "jìnkǒu",
+      "en": "to import; import",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "订货",
+      "pinyin": "dìng huò",
+      "en": "to order goods",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "第一批",
+      "pinyin": "dì yī pī",
+      "en": "the first batch",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "销售",
+      "pinyin": "xiāoshòu",
+      "en": "to sell; sales",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "世界方便面协会",
+      "pinyin": "Shìjiè Fāngbiànmiàn Xiéhuì",
+      "en": "World Instant Noodles Association",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "内地",
+      "pinyin": "nèidì",
+      "en": "mainland (China); inland",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "需求量",
+      "pinyin": "xūqiúliàng",
+      "en": "(amount of) demand",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "en": "about; approximately",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "韩国",
+      "py": "Hánguó",
+      "en": "South Korea"
+    },
+    {
+      "w": "三养",
+      "py": "Sānyǎng",
+      "en": "Samyang (Korean food company)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on; (before a verb) be doing"
+    },
+    {
+      "w": "浙江",
+      "py": "Zhèjiāng",
+      "en": "Zhejiang (province)"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to open"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "from now on; after"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "own; oneself"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "这家",
+      "py": "zhè jiā",
+      "en": "this (factory)"
+    },
+    {
+      "w": "浙江省",
+      "py": "Zhèjiāng Shěng",
+      "en": "Zhejiang Province"
+    },
+    {
+      "w": "嘉兴市",
+      "py": "Jiāxīng Shì",
+      "en": "Jiaxing City"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "正式",
+      "py": "zhèngshì",
+      "en": "officially; formal"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "第一个",
+      "py": "dì yī gè",
+      "en": "the first"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan; planned to"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; can"
+    },
+    {
+      "w": "条",
+      "py": "tiáo",
+      "en": "(measure word for lines)"
+    },
+    {
+      "w": "全部",
+      "py": "quánbù",
+      "en": "all"
+    },
+    {
+      "w": "每年",
+      "py": "měi nián",
+      "en": "every year"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to make; to do"
+    },
+    {
+      "w": "份",
+      "py": "fèn",
+      "en": "portion; serving (measure word)"
+    },
+    {
+      "w": "这里",
+      "py": "zhèlǐ",
+      "en": "here"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly; main"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to; for; to give"
+    },
+    {
+      "w": "顾客",
+      "py": "gùkè",
+      "en": "customer"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before; in the past"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "by; to; until"
+    },
+    {
+      "w": "运到",
+      "py": "yùn dào",
+      "en": "to ship to"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to take; to need"
+    },
+    {
+      "w": "一个多月",
+      "py": "yí gè duō yuè",
+      "en": "more than a month"
+    },
+    {
+      "w": "嘉兴",
+      "py": "Jiāxīng",
+      "en": "Jiaxing (city in Zhejiang)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "一种",
+      "py": "yì zhǒng",
+      "en": "a kind of"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "辣",
+      "py": "là",
+      "en": "spicy"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "年轻人",
+      "py": "niánqīngrén",
+      "en": "young people"
+    },
+    {
+      "w": "喜欢",
+      "py": "xǐhuan",
+      "en": "to like"
+    },
+    {
+      "w": "吃",
+      "py": "chī",
+      "en": "to eat"
+    },
+    {
+      "w": "根据",
+      "py": "gēnjù",
+      "en": "according to"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "figure; number"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "香港",
+      "py": "Xiānggǎng",
+      "en": "Hong Kong"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "previous; before"
+    },
+    {
+      "w": "一年",
+      "py": "yì nián",
+      "en": "one year"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "less; few"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "投产",
+      "pinyin": "tóuchǎn",
+      "pos": "verb",
+      "en": "to go into production",
+      "note": "Common: 正式投产 (officially go into production), 工厂投产 (a factory starts production), 全部投产 (all in production).",
+      "examples": [
+        {
+          "zh": "这家汽车公司的泰国工厂去年正式投产。",
+          "py": "Zhè jiā qìchē gōngsī de Tàiguó gōngchǎng qùnián zhèngshì tóuchǎn.",
+          "en": "This car company's Thai factory officially went into production last year."
+        },
+        {
+          "zh": "新工厂投产以后，我哥哥在那儿找到了工作。",
+          "py": "Xīn gōngchǎng tóuchǎn yǐhòu, wǒ gēge zài nàr zhǎodào le gōngzuò.",
+          "en": "After the new factory went into production, my older brother found a job there."
+        },
+        {
+          "zh": "报告里有每条生产线的投产时间。",
+          "py": "Bàogào li yǒu měi tiáo shēngchǎnxiàn de tóuchǎn shíjiān.",
+          "en": "The report has the production start date of each production line."
+        }
+      ]
+    },
+    {
+      "hanzi": "需求量",
+      "pinyin": "xūqiúliàng",
+      "pos": "noun",
+      "en": "(amount of) demand",
+      "note": "需求 (demand) + 量 (amount). Common: 需求量大 (demand is large), 需求量增加 (demand increases), 市场需求量 (market demand).",
+      "examples": [
+        {
+          "zh": "夏天，市场对空调的需求量很大。",
+          "py": "Xiàtiān, shìchǎng duì kōngtiáo de xūqiúliàng hěn dà.",
+          "en": "In summer, market demand for air conditioners is very large."
+        },
+        {
+          "zh": "过年的时候，水果的需求量比平时大得多。",
+          "py": "Guònián de shíhou, shuǐguǒ de xūqiúliàng bǐ píngshí dà de duō.",
+          "en": "At New Year, demand for fruit is much larger than usual."
+        },
+        {
+          "zh": "我们用去年的数据估计今年的需求量。",
+          "py": "Wǒmen yòng qùnián de shùjù gūjì jīnnián de xūqiúliàng.",
+          "en": "We use last year's data to estimate this year's demand."
+        }
+      ]
+    }
+  ]
+}

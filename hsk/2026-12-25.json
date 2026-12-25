@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-25",
+ "total": 840,
+ "words": [
+  {
+   "n": 141,
+   "hanzi": "上去",
+   "pinyin": "shàngqù",
+   "en": "to go up",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我们从这儿上去吧。",
+     "py": "Wǒmen cóng zhèr shàngqù ba.",
+     "en": "Let's go up from here."
+    },
+    {
+     "zh": "电梯坏了，我们走上去。",
+     "py": "Diàntī huài le, wǒmen zǒu shàngqù.",
+     "en": "The elevator is broken, so let's walk up."
+    }
+   ]
+  },
+  {
+   "n": 142,
+   "hanzi": "时",
+   "pinyin": "shí",
+   "en": "time; when",
+   "pos": "noun, measure",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我上课时不看手机。",
+     "py": "Wǒ shàngkè shí bú kàn shǒujī.",
+     "en": "I don't look at my phone when I'm in class."
+    },
+    {
+     "zh": "他到家时已经十点了。",
+     "py": "Tā dào jiā shí yǐjīng shí diǎn le.",
+     "en": "It was already ten o'clock when he got home."
+    }
+   ]
+  },
+  {
+   "n": 143,
+   "hanzi": "手",
+   "pinyin": "shǒu",
+   "en": "hand",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "吃饭以前要洗手。",
+     "py": "Chīfàn yǐqián yào xǐ shǒu.",
+     "en": "You should wash your hands before eating."
+    },
+    {
+     "zh": "她手里拿着一本书。",
+     "py": "Tā shǒu li ná zhe yì běn shū.",
+     "en": "She is holding a book in her hand."
+    }
+   ]
+  },
+  {
+   "n": 144,
+   "hanzi": "书包",
+   "pinyin": "shūbāo",
+   "en": "schoolbag; satchel; bookbag",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我的书包里有很多书。",
+     "py": "Wǒ de shūbāo li yǒu hěn duō shū.",
+     "en": "There are many books in my schoolbag."
+    },
+    {
+     "zh": "这个书包是新买的。",
+     "py": "Zhège shūbāo shì xīn mǎi de.",
+     "en": "This schoolbag is newly bought."
+    }
+   ]
+  },
+  {
+   "n": 145,
+   "hanzi": "踢",
+   "pinyin": "tī",
+   "en": "to kick; to play (soccer)",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "他喜欢踢足球。",
+     "py": "Tā xǐhuan tī zúqiú.",
+     "en": "He likes playing soccer."
+    },
+    {
+     "zh": "别踢我的椅子。",
+     "py": "Bié tī wǒ de yǐzi.",
+     "en": "Don't kick my chair."
+    }
+   ]
+  },
+  {
+   "n": 146,
+   "hanzi": "头",
+   "pinyin": "tóu",
+   "en": "head",
+   "pos": "noun, measure, adj",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我今天头有点儿疼。",
+     "py": "Wǒ jīntiān tóu yǒudiǎnr téng.",
+     "en": "My head hurts a little today."
+    },
+    {
+     "zh": "他点了点头，没说话。",
+     "py": "Tā diǎn le diǎn tóu, méi shuōhuà.",
+     "en": "He nodded and didn't say anything."
+    }
+   ]
+  },
+  {
+   "n": 147,
+   "hanzi": "外国",
+   "pinyin": "wàiguó",
+   "en": "foreign country",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "他有很多外国朋友。",
+     "py": "Tā yǒu hěn duō wàiguó péngyou.",
+     "en": "He has many foreign friends."
+    },
+    {
+     "zh": "我想去外国旅游。",
+     "py": "Wǒ xiǎng qù wàiguó lǚyóu.",
+     "en": "I want to travel to a foreign country."
+    }
+   ]
+  },
+  {
+   "n": 148,
+   "hanzi": "外面",
+   "pinyin": "wàimiàn",
+   "en": "outside; surface; exterior",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "外面很冷，多穿点儿衣服。",
+     "py": "Wàimiàn hěn lěng, duō chuān diǎnr yīfu.",
+     "en": "It's cold outside, so wear more clothes."
+    },
+    {
+     "zh": "他在外面等了你半个小时。",
+     "py": "Tā zài wàimiàn děng le nǐ bàn gè xiǎoshí.",
+     "en": "He waited for you outside for half an hour."
+    }
+   ]
+  },
+  {
+   "n": 149,
+   "hanzi": "网上",
+   "pinyin": "wǎngshang",
+   "en": "online",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我常常在网上买东西。",
+     "py": "Wǒ chángcháng zài wǎngshang mǎi dōngxi.",
+     "en": "I often buy things online."
+    },
+    {
+     "zh": "你可以在网上查一下。",
+     "py": "Nǐ kěyǐ zài wǎngshang chá yíxià.",
+     "en": "You can look it up online."
+    }
+   ]
+  },
+  {
+   "n": 150,
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "en": "to forget; to overlook; to neglect",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我忘了他的名字。",
+     "py": "Wǒ wàng le tā de míngzi.",
+     "en": "I forgot his name."
+    },
+    {
+     "zh": "别忘了给我打电话。",
+     "py": "Bié wàng le gěi wǒ dǎ diànhuà.",
+     "en": "Don't forget to call me."
+    }
+   ]
+  },
+  {
+   "n": 151,
+   "hanzi": "下来",
+   "pinyin": "xiàlái",
+   "en": "to come down",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "请你从楼上下来。",
+     "py": "Qǐng nǐ cóng lóushàng xiàlái.",
+     "en": "Please come down from upstairs."
+    },
+    {
+     "zh": "天慢慢黑下来了。",
+     "py": "Tiān mànmàn hēi xiàlái le.",
+     "en": "It is slowly getting dark."
+    }
+   ]
+  },
+  {
+   "n": 152,
+   "hanzi": "下面",
+   "pinyin": "xiàmiàn",
+   "en": "under; below; next",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "椅子下面有一只猫。",
+     "py": "Yǐzi xiàmiàn yǒu yì zhī māo.",
+     "en": "There is a cat under the chair."
+    },
+    {
+     "zh": "请看下面的问题。",
+     "py": "Qǐng kàn xiàmiàn de wèntí.",
+     "en": "Please look at the question below."
+    }
+   ]
+  },
+  {
+   "n": 153,
+   "hanzi": "下去",
+   "pinyin": "xiàqù",
+   "en": "to go down; to continue; to descend",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我们走下去吧。",
+     "py": "Wǒmen zǒu xiàqù ba.",
+     "en": "Let's walk down."
+    },
+    {
+     "zh": "他从楼上跑下去了。",
+     "py": "Tā cóng lóushàng pǎo xiàqù le.",
+     "en": "He ran down from upstairs."
+    }
+   ]
+  },
+  {
+   "n": 154,
+   "hanzi": "小孩儿",
+   "pinyin": "xiǎoháir",
+   "en": "child",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "这个小孩儿真可爱。",
+     "py": "Zhège xiǎoháir zhēn kě'ài.",
+     "en": "This child is really cute."
+    },
+    {
+     "zh": "公园里有很多小孩儿。",
+     "py": "Gōngyuán li yǒu hěn duō xiǎoháir.",
+     "en": "There are many children in the park."
+    }
+   ]
+  },
+  {
+   "n": 155,
+   "hanzi": "小时候",
+   "pinyin": "xiǎoshíhou",
+   "en": "in one's childhood",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我小时候住在上海。",
+     "py": "Wǒ xiǎoshíhou zhù zài Shànghǎi.",
+     "en": "I lived in Shanghai when I was a child."
+    },
+    {
+     "zh": "小时候我很喜欢画画儿。",
+     "py": "Xiǎoshíhou wǒ hěn xǐhuan huà huàr.",
+     "en": "When I was little, I loved drawing."
+    }
+   ]
+  },
+  {
+   "n": 156,
+   "hanzi": "姓名",
+   "pinyin": "xìngmíng",
+   "en": "surname and given name; full name",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "请在这儿写上你的姓名。",
+     "py": "Qǐng zài zhèr xiě shàng nǐ de xìngmíng.",
+     "en": "Please write your full name here."
+    },
+    {
+     "zh": "我不知道他的姓名。",
+     "py": "Wǒ bù zhīdào tā de xìngmíng.",
+     "en": "I don't know his full name."
+    }
+   ]
+  },
+  {
+   "n": 157,
+   "hanzi": "药店",
+   "pinyin": "yàodiàn",
+   "en": "pharmacy; drugstore",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "医院旁边有一家药店。",
+     "py": "Yīyuàn pángbiān yǒu yì jiā yàodiàn.",
+     "en": "There is a pharmacy next to the hospital."
+    },
+    {
+     "zh": "我去药店买点儿药。",
+     "py": "Wǒ qù yàodiàn mǎi diǎnr yào.",
+     "en": "I'm going to the pharmacy to buy some medicine."
+    }
+   ]
+  },
+  {
+   "n": 158,
+   "hanzi": "游",
+   "pinyin": "yóu",
+   "en": "to swim; to travel",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "他游得比我快。",
+     "py": "Tā yóu de bǐ wǒ kuài.",
+     "en": "He swims faster than I do."
+    },
+    {
+     "zh": "我一次能游一千米。",
+     "py": "Wǒ yí cì néng yóu yì qiān mǐ.",
+     "en": "I can swim one thousand meters at a time."
+    }
+   ]
+  },
+  {
+   "n": 159,
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "en": "interesting; fun; meaningful",
+   "pos": "phrase",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "这本书很有意思。",
+     "py": "Zhè běn shū hěn yǒu yìsi.",
+     "en": "This book is very interesting."
+    },
+    {
+     "zh": "他说话非常有意思。",
+     "py": "Tā shuōhuà fēicháng yǒu yìsi.",
+     "en": "The way he talks is very interesting."
+    }
+   ]
+  },
+  {
+   "n": 160,
+   "hanzi": "有时",
+   "pinyin": "yǒushí",
+   "en": "sometimes; now and then",
+   "pos": "adv",
+   "level": "HSK 2",
+   "date": "2026-12-25",
+   "examples": [
+    {
+     "zh": "我有时坐公交车上班。",
+     "py": "Wǒ yǒushí zuò gōngjiāochē shàngbān.",
+     "en": "I sometimes take the bus to work."
+    },
+    {
+     "zh": "他有时在家吃饭，有时在外面吃。",
+     "py": "Tā yǒushí zài jiā chīfàn, yǒushí zài wàimiàn chī.",
+     "en": "He sometimes eats at home and sometimes eats out."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-25",
+  "category": "fintech",
+  "title_zh": "蚂蚁国际帮小商户做生意的工具，已经有超过1.9万家用户",
+  "title_en": "Ant International's tool that helps small merchants do business already has more than 19,000 users",
+  "paragraphs": [
+    {
+      "zh": "蚂蚁国际有一个帮助小商户做生意的工具，叫EPOS360。据移动支付网12月24日报道，在新加坡和马来西亚，已经有超过1.9万家商户在用它。",
+      "en": "Ant International has a tool called EPOS360 that helps small merchants do business. According to a December 24 report by Mpaypass, more than 19,000 merchants in Singapore and Malaysia are already using it."
+    },
+    {
+      "zh": "这个工具是蚂蚁国际的支付品牌Antom在2025年11月推出的。它先在新加坡使用，2026年年初又进入了马来西亚。在马来西亚，蚂蚁国际和当地的电子钱包公司TNG Digital合作。",
+      "en": "The tool was launched in November 2025 by Antom, Ant International's payment brand. It was used first in Singapore, and then entered Malaysia at the beginning of 2026. In Malaysia, Ant International works with the local e-wallet company TNG Digital."
+    },
+    {
+      "zh": "商户可以用EPOS360收款、开网上商店，还可以让顾客扫码点菜。它也有人工智能助手，能帮老板看生意情况、写广告。在马来西亚槟城，有一家卖鸡饭的老饭馆也在用它。老板拍一张菜单照片，它就能做好电子菜单。",
+      "en": "Merchants can use EPOS360 to collect payments and open online shops, and can also let customers scan a code to order food. It also has an artificial intelligence assistant that can help owners look at how business is going and write advertisements. In Penang, Malaysia, an old restaurant that sells chicken rice is using it too. The owner takes a photo of the menu, and it can make an electronic menu."
+    },
+    {
+      "zh": "Antom主要帮商家收款，在200多个国家和地区都能用。在泰国创立的支付公司2C2P，现在也使用Antom的品牌。",
+      "en": "Antom mainly helps businesses collect payments, and can be used in more than 200 countries and regions. 2C2P, a payment company founded in Thailand, now also uses the Antom brand."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/24172504.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "蚂蚁国际",
+      "pinyin": "Mǎyǐ Guójì",
+      "en": "Ant International",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "小商户",
+      "pinyin": "xiǎo shānghù",
+      "en": "small merchant",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "工具",
+      "pinyin": "gōngjù",
+      "en": "tool",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商户",
+      "pinyin": "shānghù",
+      "en": "merchant",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "品牌",
+      "pinyin": "pǐnpái",
+      "en": "brand",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "推出",
+      "pinyin": "tuīchū",
+      "en": "to launch; to roll out",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "年初",
+      "pinyin": "niánchū",
+      "en": "beginning of the year",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "进入",
+      "pinyin": "jìnrù",
+      "en": "to enter",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "当地",
+      "pinyin": "dāngdì",
+      "en": "local; that place",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "电子钱包",
+      "pinyin": "diànzǐ qiánbāo",
+      "en": "e-wallet",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "合作",
+      "pinyin": "hézuò",
+      "en": "to cooperate; cooperation",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "收款",
+      "pinyin": "shōukuǎn",
+      "en": "to collect payment; to receive money",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "扫码",
+      "pinyin": "sǎo mǎ",
+      "en": "to scan a (QR) code",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "人工智能",
+      "pinyin": "réngōng zhìnéng",
+      "en": "artificial intelligence",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "助手",
+      "pinyin": "zhùshǒu",
+      "en": "assistant",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "老板",
+      "pinyin": "lǎobǎn",
+      "en": "boss; shop owner",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "拍",
+      "pinyin": "pāi",
+      "en": "to take (a photo)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "菜单",
+      "pinyin": "càidān",
+      "en": "menu",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "电子",
+      "pinyin": "diànzǐ",
+      "en": "electronic; electronics",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商家",
+      "pinyin": "shāngjiā",
+      "en": "merchant; business",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "地区",
+      "pinyin": "dìqū",
+      "en": "region; area",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "创立",
+      "pinyin": "chuànglì",
+      "en": "to found; to set up",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "帮",
+      "py": "bāng",
+      "en": "to help"
+    },
+    {
+      "w": "做生意",
+      "py": "zuò shēngyi",
+      "en": "to do business"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "more than; to exceed"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and shops)"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "one; a"
+    },
+    {
+      "w": "帮助",
+      "py": "bāngzhù",
+      "en": "to help"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to be called"
+    },
+    {
+      "w": "移动支付网",
+      "py": "Yídòng Zhīfù Wǎng",
+      "en": "Mpaypass (a payments news website)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; (before a verb) be doing"
+    },
+    {
+      "w": "新加坡",
+      "py": "Xīnjiāpō",
+      "en": "Singapore"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "马来西亚",
+      "py": "Mǎláixīyà",
+      "en": "Malaysia"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    },
+    {
+      "w": "又",
+      "py": "yòu",
+      "en": "then also"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to open"
+    },
+    {
+      "w": "网上",
+      "py": "wǎngshang",
+      "en": "online"
+    },
+    {
+      "w": "商店",
+      "py": "shāngdiàn",
+      "en": "shop"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; in addition"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; to make"
+    },
+    {
+      "w": "顾客",
+      "py": "gùkè",
+      "en": "customer"
+    },
+    {
+      "w": "点菜",
+      "py": "diǎn cài",
+      "en": "to order dishes"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can; to be able to"
+    },
+    {
+      "w": "看",
+      "py": "kàn",
+      "en": "to look at; to check"
+    },
+    {
+      "w": "生意",
+      "py": "shēngyi",
+      "en": "business"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "写",
+      "py": "xiě",
+      "en": "to write"
+    },
+    {
+      "w": "广告",
+      "py": "guǎnggào",
+      "en": "advertisement"
+    },
+    {
+      "w": "槟城",
+      "py": "Bīnchéng",
+      "en": "Penang (state in Malaysia)"
+    },
+    {
+      "w": "一家",
+      "py": "yì jiā",
+      "en": "one; a (company, bank, shop)"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "鸡饭",
+      "py": "jīfàn",
+      "en": "chicken rice"
+    },
+    {
+      "w": "老",
+      "py": "lǎo",
+      "en": "old"
+    },
+    {
+      "w": "饭馆",
+      "py": "fànguǎn",
+      "en": "restaurant"
+    },
+    {
+      "w": "一张",
+      "py": "yì zhāng",
+      "en": "one (photo)"
+    },
+    {
+      "w": "照片",
+      "py": "zhàopiàn",
+      "en": "photo"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then; right away"
+    },
+    {
+      "w": "做好",
+      "py": "zuò hǎo",
+      "en": "to finish making"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly; main"
+    },
+    {
+      "w": "多个",
+      "py": "duō gè",
+      "en": "more than (a number of)"
+    },
+    {
+      "w": "国家",
+      "py": "guójiā",
+      "en": "country"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "泰国",
+      "py": "Tàiguó",
+      "en": "Thailand"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "商户",
+      "pinyin": "shānghù",
+      "pos": "noun",
+      "en": "merchant (a shop or business that accepts payments)",
+      "note": "Common: 小微商户 (small and micro merchants), 商户数量 (number of merchants), 服务商户 (serve merchants), 商户收款 (merchant payment collection).",
+      "examples": [
+        {
+          "zh": "这家支付公司今年增加了五千家新商户。",
+          "py": "Zhè jiā zhīfù gōngsī jīnnián zēngjiā le wǔqiān jiā xīn shānghù.",
+          "en": "This payment company added five thousand new merchants this year."
+        },
+        {
+          "zh": "这条街上的商户晚上十点才关门。",
+          "py": "Zhè tiáo jiē shang de shānghù wǎnshang shí diǎn cái guānmén.",
+          "en": "The merchants on this street don't close until ten at night."
+        },
+        {
+          "zh": "我每个星期都要分析商户的交易数据。",
+          "py": "Wǒ měi gè xīngqī dōu yào fēnxī shānghù de jiāoyì shùjù.",
+          "en": "I have to analyze merchants' transaction data every week."
+        }
+      ]
+    },
+    {
+      "hanzi": "收款",
+      "pinyin": "shōukuǎn",
+      "pos": "verb",
+      "en": "to collect payment; to receive money",
+      "note": "Common: 扫码收款 (collect payment by QR code), 收款码 (payment-receiving QR code), 收款账户 (receiving account). Opposite: 付款 (to pay).",
+      "examples": [
+        {
+          "zh": "有了这个平台，小商店也能用手机收款。",
+          "py": "Yǒu le zhège píngtái, xiǎo shāngdiàn yě néng yòng shǒujī shōukuǎn.",
+          "en": "With this platform, even small shops can collect payments by phone."
+        },
+        {
+          "zh": "卖水果的阿姨用微信收款，不用找零钱。",
+          "py": "Mài shuǐguǒ de āyí yòng Wēixìn shōukuǎn, bú yòng zhǎo língqián.",
+          "en": "The woman who sells fruit collects payments with WeChat, so she doesn't need to give change."
+        },
+        {
+          "zh": "报告说，周末的收款次数比平时多。",
+          "py": "Bàogào shuō, zhōumò de shōukuǎn cìshù bǐ píngshí duō.",
+          "en": "The report says the number of payments collected on weekends is higher than usual."
+        }
+      ]
+    }
+  ]
+}
