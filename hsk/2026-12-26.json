@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-26",
+ "total": 840,
+ "words": [
+  {
+   "n": 161,
+   "hanzi": "右",
+   "pinyin": "yòu",
+   "en": "right; right-hand side",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "请往右走。",
+     "py": "Qǐng wǎng yòu zǒu.",
+     "en": "Please go to the right."
+    },
+    {
+     "zh": "银行在路的右边。",
+     "py": "Yínháng zài lù de yòubian.",
+     "en": "The bank is on the right side of the road."
+    }
+   ]
+  },
+  {
+   "n": 162,
+   "hanzi": "这么",
+   "pinyin": "zhème",
+   "en": "so much; this way; this much",
+   "pos": "pron",
+   "level": "HSK 2",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "今天怎么这么热？",
+     "py": "Jīntiān zěnme zhème rè?",
+     "en": "Why is it so hot today?"
+    },
+    {
+     "zh": "这么多菜，我们吃不完。",
+     "py": "Zhème duō cài, wǒmen chī bu wán.",
+     "en": "There's so much food; we can't finish it."
+    }
+   ]
+  },
+  {
+   "n": 163,
+   "hanzi": "这样",
+   "pinyin": "zhèyàng",
+   "en": "like this; this kind of; this way",
+   "pos": "pron",
+   "level": "HSK 2",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "这个字这样写。",
+     "py": "Zhège zì zhèyàng xiě.",
+     "en": "This character is written like this."
+    },
+    {
+     "zh": "你不能这样做。",
+     "py": "Nǐ bù néng zhèyàng zuò.",
+     "en": "You can't do it like this."
+    }
+   ]
+  },
+  {
+   "n": 164,
+   "hanzi": "正",
+   "pinyin": "zhèng",
+   "en": "just (doing); in the process of",
+   "pos": "adv, adj",
+   "level": "HSK 2",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "我到的时候，他正吃饭呢。",
+     "py": "Wǒ dào de shíhou, tā zhèng chīfàn ne.",
+     "en": "When I arrived, he was just eating."
+    },
+    {
+     "zh": "他正在房间里看书。",
+     "py": "Tā zhèngzài fángjiān li kàn shū.",
+     "en": "He is reading in the room right now."
+    }
+   ]
+  },
+  {
+   "n": 165,
+   "hanzi": "周",
+   "pinyin": "zhōu",
+   "en": "week",
+   "pos": "noun, measure",
+   "level": "HSK 2",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "我下周去北京。",
+     "py": "Wǒ xià zhōu qù Běijīng.",
+     "en": "I'm going to Beijing next week."
+    },
+    {
+     "zh": "我们每周上五天课。",
+     "py": "Wǒmen měi zhōu shàng wǔ tiān kè.",
+     "en": "We have classes five days a week."
+    }
+   ]
+  },
+  {
+   "n": 166,
+   "hanzi": "走路",
+   "pinyin": "zǒulù",
+   "en": "to walk; to go on foot; to leave",
+   "pos": "verb",
+   "level": "HSK 2",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "我每天走路去学校。",
+     "py": "Wǒ měi tiān zǒulù qù xuéxiào.",
+     "en": "I walk to school every day."
+    },
+    {
+     "zh": "孩子一岁就会走路了。",
+     "py": "Háizi yí suì jiù huì zǒulù le.",
+     "en": "The child could walk at the age of one."
+    }
+   ]
+  },
+  {
+   "n": 167,
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "en": "soccer; football; a soccer ball",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "我弟弟很喜欢踢足球。",
+     "py": "Wǒ dìdi hěn xǐhuan tī zúqiú.",
+     "en": "My younger brother really likes playing football."
+    },
+    {
+     "zh": "昨天晚上的足球比赛你看了吗？",
+     "py": "Zuótiān wǎnshang de zúqiú bǐsài nǐ kàn le ma?",
+     "en": "Did you watch the football match last night?"
+    }
+   ]
+  },
+  {
+   "n": 168,
+   "hanzi": "左",
+   "pinyin": "zuǒ",
+   "en": "left; left-hand side",
+   "pos": "noun",
+   "level": "HSK 2",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "请往左走。",
+     "py": "Qǐng wǎng zuǒ zǒu.",
+     "en": "Please go to the left."
+    },
+    {
+     "zh": "我的左手有点儿疼。",
+     "py": "Wǒ de zuǒshǒu yǒudiǎnr téng.",
+     "en": "My left hand hurts a little."
+    }
+   ]
+  },
+  {
+   "n": 169,
+   "hanzi": "爱人",
+   "pinyin": "àiren",
+   "en": "spouse (PRC); lover (non-PRC)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "这是我爱人，她是老师。",
+     "py": "Zhè shì wǒ àiren, tā shì lǎoshī.",
+     "en": "This is my wife; she is a teacher."
+    },
+    {
+     "zh": "我爱人今天不在家。",
+     "py": "Wǒ àiren jīntiān bú zài jiā.",
+     "en": "My spouse is not at home today."
+    }
+   ]
+  },
+  {
+   "n": 170,
+   "hanzi": "班级",
+   "pinyin": "bānjí",
+   "en": "class (group of students); grade (in school)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "我们班级有三十个学生。",
+     "py": "Wǒmen bānjí yǒu sānshí gè xuésheng.",
+     "en": "Our class has thirty students."
+    },
+    {
+     "zh": "他是我们班级最高的人。",
+     "py": "Tā shì wǒmen bānjí zuì gāo de rén.",
+     "en": "He is the tallest person in our class."
+    }
+   ]
+  },
+  {
+   "n": 171,
+   "hanzi": "搬家",
+   "pinyin": "bānjiā",
+   "en": "to move house; to relocate; to remove (sth)",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "我下个星期要搬家。",
+     "py": "Wǒ xià gè xīngqī yào bānjiā.",
+     "en": "I'm moving house next week."
+    },
+    {
+     "zh": "搬家以后，我上班更方便了。",
+     "py": "Bānjiā yǐhòu, wǒ shàngbān gèng fāngbiàn le.",
+     "en": "After moving, it is more convenient for me to get to work."
+    }
+   ]
+  },
+  {
+   "n": 172,
+   "hanzi": "办",
+   "pinyin": "bàn",
+   "en": "to handle, to arrange, to organize; to set up, to run a business or organization",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "这件事我来办。",
+     "py": "Zhè jiàn shì wǒ lái bàn.",
+     "en": "I'll handle this matter."
+    },
+    {
+     "zh": "签证已经办好了。",
+     "py": "Qiānzhèng yǐjīng bàn hǎo le.",
+     "en": "The visa has already been arranged."
+    }
+   ]
+  },
+  {
+   "n": 173,
+   "hanzi": "半天",
+   "pinyin": "bàntiān",
+   "en": "a long time; quite a while; half of the day",
+   "pos": "num-measure",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "我等了你半天。",
+     "py": "Wǒ děng le nǐ bàntiān.",
+     "en": "I waited for you for a long time."
+    },
+    {
+     "zh": "他想了半天也没想出来。",
+     "py": "Tā xiǎng le bàntiān yě méi xiǎng chūlai.",
+     "en": "He thought for a long time but still couldn't come up with it."
+    }
+   ]
+  },
+  {
+   "n": 174,
+   "hanzi": "北",
+   "pinyin": "běi",
+   "en": "north",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "我家在学校的北边。",
+     "py": "Wǒ jiā zài xuéxiào de běibian.",
+     "en": "My home is to the north of the school."
+    },
+    {
+     "zh": "从这儿一直往北走。",
+     "py": "Cóng zhèr yìzhí wǎng běi zǒu.",
+     "en": "Go straight north from here."
+    }
+   ]
+  },
+  {
+   "n": 175,
+   "hanzi": "笔记",
+   "pinyin": "bǐjì",
+   "en": "notes",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "上课的时候要记笔记。",
+     "py": "Shàngkè de shíhou yào jì bǐjì.",
+     "en": "You should take notes in class."
+    },
+    {
+     "zh": "我可以看一下你的笔记吗？",
+     "py": "Wǒ kěyǐ kàn yíxià nǐ de bǐjì ma?",
+     "en": "May I have a look at your notes?"
+    }
+   ]
+  },
+  {
+   "n": 176,
+   "hanzi": "变",
+   "pinyin": "biàn",
+   "en": "to change; to become different; to transform",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "几年没见，你一点儿也没变。",
+     "py": "Jǐ nián méi jiàn, nǐ yìdiǎnr yě méi biàn.",
+     "en": "We haven't met for several years, and you haven't changed at all."
+    },
+    {
+     "zh": "天气变冷了。",
+     "py": "Tiānqì biàn lěng le.",
+     "en": "The weather has turned cold."
+    }
+   ]
+  },
+  {
+   "n": 177,
+   "hanzi": "变成",
+   "pinyin": "biànchéng",
+   "en": "to change into; to turn into; to become",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "水变成了冰。",
+     "py": "Shuǐ biànchéng le bīng.",
+     "en": "The water turned into ice."
+    },
+    {
+     "zh": "他们变成了好朋友。",
+     "py": "Tāmen biànchéng le hǎo péngyou.",
+     "en": "They became good friends."
+    }
+   ]
+  },
+  {
+   "n": 178,
+   "hanzi": "别的",
+   "pinyin": "biéde",
+   "en": "else; other",
+   "pos": "pron",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "你还要别的东西吗？",
+     "py": "Nǐ hái yào biéde dōngxi ma?",
+     "en": "Do you want anything else?"
+    },
+    {
+     "zh": "我没有别的问题了。",
+     "py": "Wǒ méiyǒu biéde wèntí le.",
+     "en": "I have no other questions."
+    }
+   ]
+  },
+  {
+   "n": 179,
+   "hanzi": "冰",
+   "pinyin": "bīng",
+   "en": "ice; (of an object or substance) to feel cold; to chill sth",
+   "pos": "noun, verb",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "水里有很多冰。",
+     "py": "Shuǐ li yǒu hěn duō bīng.",
+     "en": "There is a lot of ice in the water."
+    },
+    {
+     "zh": "我要一杯水，不要加冰。",
+     "py": "Wǒ yào yì bēi shuǐ, bú yào jiā bīng.",
+     "en": "I want a glass of water, no ice."
+    }
+   ]
+  },
+  {
+   "n": 180,
+   "hanzi": "冰激凌",
+   "pinyin": "bīngjīlíng",
+   "en": "ice cream",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-26",
+   "examples": [
+    {
+     "zh": "孩子们都爱吃冰激凌。",
+     "py": "Háizimen dōu ài chī bīngjīlíng.",
+     "en": "Children all love eating ice cream."
+    },
+    {
+     "zh": "我想买一个冰激凌。",
+     "py": "Wǒ xiǎng mǎi yí gè bīngjīlíng.",
+     "en": "I want to buy an ice cream."
+    }
+   ]
+  }
+ ]
+}

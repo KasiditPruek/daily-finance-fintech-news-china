@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-26",
+  "category": "fintech",
+  "title_zh": "央行公布预付卡新规定，一张卡最多可以存5000元",
+  "title_en": "Central bank publishes new prepaid card rules: a card can hold at most 5,000 yuan",
+  "paragraphs": [
+    {
+      "zh": "中国人民银行在12月25日公布了多用途预付卡的新规定，从2027年6月1日开始实行。今年7月，央行已经请大家提过意见。",
+      "en": "On December 25, the People's Bank of China published new rules for multi-purpose prepaid cards, which take effect on June 1, 2027. In July this year, the central bank had already asked the public for comments."
+    },
+    {
+      "zh": "预付卡是先存钱、后消费的卡。多用途预付卡由支付机构发行，可以在不同的商店使用，有的还能用来坐公共交通。只能在一家公司使用的卡，不在这个规定的范围内。",
+      "en": "A prepaid card is a card you put money on first and spend later. Multi-purpose prepaid cards are issued by payment institutions and can be used in different shops, and some can also be used on public transport. Cards that can only be used at one company are not covered by these rules."
+    },
+    {
+      "zh": "根据新规定，记名卡每张最多存5000元，不记名卡最多存1000元。用户不能用信用卡买预付卡。记名卡丢了可以挂失，也没有有效期。不记名卡不能挂失，有效期至少三年。",
+      "en": "Under the new rules, a registered card can hold at most 5,000 yuan and an unregistered card at most 1,000 yuan. Users cannot buy prepaid cards with a credit card. A lost registered card can be reported and blocked, and it has no expiry date. An unregistered card cannot be reported lost, and it is valid for at least three years."
+    },
+    {
+      "zh": "在一定条件下，支付机构也可以在网上做这种业务，但是必须做好风控。支付机构还要把使用规则说清楚，并且保护用户的信息。据第一财经报道，今年已经有15家支付机构注销了支付牌照，其中9家做的是预付卡业务。",
+      "en": "Under certain conditions, payment institutions can also do this business online, but they must do risk control well. They must also explain the rules of use clearly and protect users' information. According to Yicai, 15 payment institutions have already cancelled their payment licences this year, and 9 of them were in the prepaid card business."
+    }
+  ],
+  "source": {
+    "name": "新华社",
+    "name_en": "Xinhua",
+    "url": "https://www.news.cn/fortune/20261225/24fcb40b751949dfae0a91ccec04f974/c.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "央行",
+      "pinyin": "yāngháng",
+      "en": "central bank (short for 中央银行)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "预付卡",
+      "pinyin": "yùfùkǎ",
+      "en": "prepaid card",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "多用途",
+      "pinyin": "duō yòngtú",
+      "en": "multi-purpose",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "实行",
+      "pinyin": "shíxíng",
+      "en": "to put into effect; to carry out",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "消费",
+      "pinyin": "xiāofèi",
+      "en": "to spend; consumption",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支付机构",
+      "pinyin": "zhīfù jīgòu",
+      "en": "payment institution (a non-bank payment company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发行",
+      "pinyin": "fāxíng",
+      "en": "to issue",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "公共",
+      "pinyin": "gōnggòng",
+      "en": "public",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "范围",
+      "pinyin": "fànwéi",
+      "en": "scope; range",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "记名",
+      "pinyin": "jìmíng",
+      "en": "registered in a person's name",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "不记名",
+      "pinyin": "bú jìmíng",
+      "en": "unregistered; not linked to a name",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "挂失",
+      "pinyin": "guàshī",
+      "en": "to report a loss (so a card can be blocked)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "有效期",
+      "pinyin": "yǒuxiàoqī",
+      "en": "period of validity",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; line of work",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "风控",
+      "pinyin": "fēngkòng",
+      "en": "risk control (short for 风险控制)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "规则",
+      "pinyin": "guīzé",
+      "en": "rule; regulation",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "第一财经",
+      "pinyin": "Dì-yī Cáijīng",
+      "en": "Yicai (China Business Network)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "注销",
+      "pinyin": "zhùxiāo",
+      "en": "to cancel; to deregister",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "牌照",
+      "pinyin": "páizhào",
+      "en": "licence (business licence)",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "张",
+      "py": "zhāng",
+      "en": "(measure word for flat things)"
+    },
+    {
+      "w": "卡",
+      "py": "kǎ",
+      "en": "card"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "at most"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "存",
+      "py": "cún",
+      "en": "to deposit; to keep (money)"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; (before a verb) be doing"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "请",
+      "py": "qǐng",
+      "en": "to invite; to ask"
+    },
+    {
+      "w": "大家",
+      "py": "dàjiā",
+      "en": "everyone"
+    },
+    {
+      "w": "提",
+      "py": "tí",
+      "en": "to put forward; to raise"
+    },
+    {
+      "w": "过",
+      "py": "guo",
+      "en": "(particle for past experience)"
+    },
+    {
+      "w": "意见",
+      "py": "yìjiàn",
+      "en": "opinion; comment"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "后",
+      "py": "hòu",
+      "en": "after"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by (who provides)"
+    },
+    {
+      "w": "不同",
+      "py": "bùtóng",
+      "en": "different"
+    },
+    {
+      "w": "商店",
+      "py": "shāngdiàn",
+      "en": "shop"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    },
+    {
+      "w": "有的",
+      "py": "yǒude",
+      "en": "some"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; in addition"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can; to be able to"
+    },
+    {
+      "w": "用来",
+      "py": "yòng lái",
+      "en": "to be used for"
+    },
+    {
+      "w": "坐",
+      "py": "zuò",
+      "en": "to take (a bus, train, etc.)"
+    },
+    {
+      "w": "交通",
+      "py": "jiāotōng",
+      "en": "transport"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "内",
+      "py": "nèi",
+      "en": "within"
+    },
+    {
+      "w": "根据",
+      "py": "gēnjù",
+      "en": "according to"
+    },
+    {
+      "w": "每",
+      "py": "měi",
+      "en": "each; every"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "信用卡",
+      "py": "xìnyòngkǎ",
+      "en": "credit card"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "丢",
+      "py": "diū",
+      "en": "to lose"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not (yet); not have"
+    },
+    {
+      "w": "至少",
+      "py": "zhìshǎo",
+      "en": "at least"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "一定",
+      "py": "yídìng",
+      "en": "certain; particular"
+    },
+    {
+      "w": "条件",
+      "py": "tiáojiàn",
+      "en": "condition"
+    },
+    {
+      "w": "下",
+      "py": "xià",
+      "en": "under"
+    },
+    {
+      "w": "网上",
+      "py": "wǎngshang",
+      "en": "online"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "these; this"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "必须",
+      "py": "bìxū",
+      "en": "must"
+    },
+    {
+      "w": "好",
+      "py": "hǎo",
+      "en": "well; properly"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "must; need to"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(marks the object that is acted on)"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "清楚",
+      "py": "qīngchu",
+      "en": "clear"
+    },
+    {
+      "w": "并且",
+      "py": "bìngqiě",
+      "en": "and; moreover"
+    },
+    {
+      "w": "保护",
+      "py": "bǎohù",
+      "en": "to protect"
+    },
+    {
+      "w": "信息",
+      "py": "xìnxī",
+      "en": "information"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "预付卡",
+      "pinyin": "yùfùkǎ",
+      "pos": "noun",
+      "en": "prepaid card",
+      "note": "Common: 多用途预付卡 (multi-purpose prepaid card), 单用途预付卡 (single-purpose prepaid card), 办预付卡 (get a prepaid card), 预付卡余额 (prepaid card balance).",
+      "examples": [
+        {
+          "zh": "这家支付机构今年发行了十万张预付卡。",
+          "py": "Zhè jiā zhīfù jīgòu jīnnián fāxíng le shíwàn zhāng yùfùkǎ.",
+          "en": "This payment institution issued one hundred thousand prepaid cards this year."
+        },
+        {
+          "zh": "妈妈送给我一张超市的预付卡，里面有五百元。",
+          "py": "Māma sòng gěi wǒ yì zhāng chāoshì de yùfùkǎ, lǐmiàn yǒu wǔbǎi yuán.",
+          "en": "Mum gave me a supermarket prepaid card with 500 yuan on it."
+        },
+        {
+          "zh": "我们要分析用户多长时间用一次预付卡。",
+          "py": "Wǒmen yào fēnxī yònghù duō cháng shíjiān yòng yí cì yùfùkǎ.",
+          "en": "We need to analyse how often users use their prepaid cards."
+        }
+      ]
+    },
+    {
+      "hanzi": "风控",
+      "pinyin": "fēngkòng",
+      "pos": "noun",
+      "en": "risk control (short for 风险控制)",
+      "note": "Common: 风控系统 (risk control system), 风控模型 (risk control model), 风控团队 (risk control team), 做好风控 (do risk control well).",
+      "examples": [
+        {
+          "zh": "这个支付平台的风控系统发现了一笔奇怪的交易。",
+          "py": "Zhège zhīfù píngtái de fēngkòng xìtǒng fāxiàn le yì bǐ qíguài de jiāoyì.",
+          "en": "This payment platform's risk control system found a strange transaction."
+        },
+        {
+          "zh": "因为银行的风控，我在国外刷卡时没有成功。",
+          "py": "Yīnwèi yínháng de fēngkòng, wǒ zài guówài shuākǎ shí méiyǒu chénggōng.",
+          "en": "Because of the bank's risk control, my card payment abroad did not go through."
+        },
+        {
+          "zh": "风控团队每天早上都要看昨天的数据报告。",
+          "py": "Fēngkòng tuánduì měi tiān zǎoshang dōu yào kàn zuótiān de shùjù bàogào.",
+          "en": "The risk control team has to read the previous day's data report every morning."
+        }
+      ]
+    }
+  ]
+}

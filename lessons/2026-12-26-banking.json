@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-26",
+  "category": "banking",
+  "title_zh": "工行和农行一共拿到2600亿元新资金，大部分来自财政部",
+  "title_en": "ICBC and ABC receive 260 billion yuan of new funds in total, most of it from the Ministry of Finance",
+  "paragraphs": [
+    {
+      "zh": "12月24日晚上，中国工商银行和中国农业银行分别发布公告说，卖新股的钱已经全部到账。两家银行一共收到2600亿元。财政部买得最多，出了2000亿元。",
+      "en": "On the evening of December 24, Industrial and Commercial Bank of China and Agricultural Bank of China each issued an announcement saying that the money from selling new shares had all arrived. The two banks received 260 billion yuan in total. The Ministry of Finance bought the most, paying 200 billion yuan."
+    },
+    {
+      "zh": "工行收到1000亿元，每股卖9.48元。农行收到1600亿元，每股卖7.97元。这两个价格都比当天的收盘价高。中国烟草和一些地方的烟草公司也买了新股。所有买家五年内都不能卖这些股票。",
+      "en": "ICBC received 100 billion yuan, selling each share for 9.48 yuan. ABC received 160 billion yuan, selling each share for 7.97 yuan. Both prices were higher than that day's closing prices. China Tobacco and some local tobacco companies also bought new shares. None of the buyers can sell these shares within five years."
+    },
+    {
+      "zh": "这些钱会用来补充核心一级资本。核心一级资本主要是银行自己的钱，比如股东出的钱和以前留下来的利润。如果银行亏损，就先用这部分钱。",
+      "en": "The money will be used to top up core tier-1 capital. Core tier-1 capital is mainly the bank's own money, such as money paid in by shareholders and profits kept from earlier years. If a bank makes a loss, this money is used first."
+    },
+    {
+      "zh": "去年，交通银行、中国银行、邮储银行和建设银行也卖新股，增加了资本。那时，财政部一共出了5000亿元。到现在，六家国有大银行都完成了这件事。",
+      "en": "Last year, Bank of Communications, Bank of China, Postal Savings Bank of China and China Construction Bank also sold new shares to increase their capital. At that time, the Ministry of Finance paid a total of 500 billion yuan. By now, all six big state-owned banks have completed this."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103506425.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "工行",
+      "pinyin": "Gōngháng",
+      "en": "ICBC (short name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "农行",
+      "pinyin": "Nóngháng",
+      "en": "ABC (short name for Agricultural Bank of China)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "en": "funds; money",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "财政部",
+      "pinyin": "Cáizhèngbù",
+      "en": "Ministry of Finance",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国工商银行",
+      "pinyin": "Zhōngguó Gōngshāng Yínháng",
+      "en": "Industrial and Commercial Bank of China (ICBC)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国农业银行",
+      "pinyin": "Zhōngguó Nóngyè Yínháng",
+      "en": "Agricultural Bank of China (ABC)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分别",
+      "pinyin": "fēnbié",
+      "en": "separately; respectively",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "发布",
+      "pinyin": "fābù",
+      "en": "to release; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "en": "announcement; public notice",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "新股",
+      "pinyin": "xīngǔ",
+      "en": "new shares",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "到账",
+      "pinyin": "dàozhàng",
+      "en": "(of money) to arrive in an account",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股",
+      "pinyin": "gǔ",
+      "en": "share (of a company)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "当天",
+      "pinyin": "dàngtiān",
+      "en": "that day; the same day",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "收盘价",
+      "pinyin": "shōupánjià",
+      "en": "closing price",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国烟草",
+      "pinyin": "Zhōngguó Yāncǎo",
+      "en": "China Tobacco (the state-owned tobacco company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "烟草",
+      "pinyin": "yāncǎo",
+      "en": "tobacco",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "买家",
+      "pinyin": "mǎijiā",
+      "en": "buyer",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; share",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "补充",
+      "pinyin": "bǔchōng",
+      "en": "to add to; to top up; to supplement",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "核心一级资本",
+      "pinyin": "héxīn yījí zīběn",
+      "en": "core tier-1 capital (a bank's strongest type of capital)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股东",
+      "pinyin": "gǔdōng",
+      "en": "shareholder",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "利润",
+      "pinyin": "lìrùn",
+      "en": "profit",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亏损",
+      "pinyin": "kuīsǔn",
+      "en": "to make a loss; loss",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "交通银行",
+      "pinyin": "Jiāotōng Yínháng",
+      "en": "Bank of Communications (BoCom), a large state-owned bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "中国银行",
+      "pinyin": "Zhōngguó Yínháng",
+      "en": "Bank of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "邮储银行",
+      "pinyin": "Yóuchǔ Yínháng",
+      "en": "Postal Savings Bank of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "建设银行",
+      "pinyin": "Jiànshè Yínháng",
+      "en": "China Construction Bank (CCB)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "资本",
+      "pinyin": "zīběn",
+      "en": "capital",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "国有",
+      "pinyin": "guóyǒu",
+      "en": "state-owned",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether; in total"
+    },
+    {
+      "w": "拿到",
+      "py": "nádào",
+      "en": "to obtain; to get"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big; large"
+    },
+    {
+      "w": "部分",
+      "py": "bùfen",
+      "en": "part"
+    },
+    {
+      "w": "来自",
+      "py": "láizì",
+      "en": "to come from"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "全部",
+      "py": "quánbù",
+      "en": "all"
+    },
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for banks)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "收到",
+      "py": "shōudào",
+      "en": "to receive"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "得",
+      "py": "de",
+      "en": "(particle after a verb, showing degree)"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "the most"
+    },
+    {
+      "w": "出",
+      "py": "chū",
+      "en": "to pay; to contribute (money)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "每",
+      "py": "měi",
+      "en": "each; every"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "these; this"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "高",
+      "py": "gāo",
+      "en": "high; higher"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "地方",
+      "py": "dìfāng",
+      "en": "local; place"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "所有",
+      "py": "suǒyǒu",
+      "en": "all"
+    },
+    {
+      "w": "五",
+      "py": "wǔ",
+      "en": "five"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "内",
+      "py": "nèi",
+      "en": "within"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can; to be able to"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "用来",
+      "py": "yòng lái",
+      "en": "to be used for"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main; mainly"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "own; oneself"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before; in the past"
+    },
+    {
+      "w": "留",
+      "py": "liú",
+      "en": "to keep; to leave behind"
+    },
+    {
+      "w": "下来",
+      "py": "xiàlai",
+      "en": "(after a verb: remaining)"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then; (shows a result)"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to increase"
+    },
+    {
+      "w": "那时",
+      "py": "nàshí",
+      "en": "at that time; then"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "by; until"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "六",
+      "py": "liù",
+      "en": "six"
+    },
+    {
+      "w": "完成",
+      "py": "wánchéng",
+      "en": "to complete"
+    },
+    {
+      "w": "件",
+      "py": "jiàn",
+      "en": "(measure word for matters)"
+    },
+    {
+      "w": "事",
+      "py": "shì",
+      "en": "matter; thing"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "核心一级资本",
+      "pinyin": "héxīn yījí zīběn",
+      "pos": "noun",
+      "en": "core tier-1 capital (a bank's strongest type of capital)",
+      "note": "Common: 补充核心一级资本 (top up core tier-1 capital), 核心一级资本充足率 (core tier-1 capital adequacy ratio, CET1 ratio).",
+      "examples": [
+        {
+          "zh": "这家银行卖新股，是为了补充核心一级资本。",
+          "py": "Zhè jiā yínháng mài xīngǔ, shì wèile bǔchōng héxīn yījí zīběn.",
+          "en": "This bank is selling new shares in order to top up its core tier-1 capital."
+        },
+        {
+          "zh": "银行的核心一级资本越多，遇到困难时就越安全。",
+          "py": "Yínháng de héxīn yījí zīběn yuè duō, yùdào kùnnan shí jiù yuè ānquán.",
+          "en": "The more core tier-1 capital a bank has, the safer it is when it meets difficulties."
+        },
+        {
+          "zh": "为了准备银行的面试，我昨晚复习了“核心一级资本”这个词。",
+          "py": "Wèile zhǔnbèi yínháng de miànshì, wǒ zuówǎn fùxí le \"héxīn yījí zīběn\" zhège cí.",
+          "en": "To prepare for a bank interview, I reviewed the term \"core tier-1 capital\" last night."
+        }
+      ]
+    },
+    {
+      "hanzi": "利润",
+      "pinyin": "lìrùn",
+      "pos": "noun",
+      "en": "profit",
+      "note": "Common: 利润增长 (profit growth), 利润下降 (profit falls), 净利润 (net profit), 利润率 (profit margin).",
+      "examples": [
+        {
+          "zh": "这家银行上半年的利润比去年高了2%。",
+          "py": "Zhè jiā yínháng shàng bàn nián de lìrùn bǐ qùnián gāo le bǎi fēn zhī èr.",
+          "en": "This bank's profit in the first half of the year was 2% higher than last year."
+        },
+        {
+          "zh": "水果店的老板说，卖西瓜的利润很低。",
+          "py": "Shuǐguǒdiàn de lǎobǎn shuō, mài xīguā de lìrùn hěn dī.",
+          "en": "The fruit shop owner says the profit from selling watermelons is very low."
+        },
+        {
+          "zh": "经理想知道哪个产品带来的利润最多。",
+          "py": "Jīnglǐ xiǎng zhīdào nǎge chǎnpǐn dàilái de lìrùn zuì duō.",
+          "en": "The manager wants to know which product brings in the most profit."
+        }
+      ]
+    }
+  ]
+}

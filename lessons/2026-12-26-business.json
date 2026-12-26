@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-26",
+  "category": "business",
+  "title_zh": "娃哈哈打算让杭州下沙工厂重新开工，员工还没同意",
+  "title_en": "Wahaha plans to restart its Xiasha plant in Hangzhou, but workers have not agreed yet",
+  "paragraphs": [
+    {
+      "zh": "12月25日，饮料公司娃哈哈和杭州下沙基地的员工开了沟通会。公司负责人说，这个基地打算在12月28日恢复生产。但是员工没有同意，双方的意见还不一样。",
+      "en": "On December 25, the drinks company Wahaha held a meeting with workers from its Xiasha base in Hangzhou. The person in charge at the company said the base plans to resume production on December 28. But the workers did not agree, and the two sides still have different views."
+    },
+    {
+      "zh": "娃哈哈是中国有名的饮料企业，总部在杭州，主要卖水、牛奶饮料和茶。下沙基地里有四家生产企业。从11月13日起，这里就停工了。",
+      "en": "Wahaha is a well-known Chinese drinks company. Its headquarters are in Hangzhou, and it mainly sells water, milk drinks and tea. There are four production companies in the Xiasha base. Work there has been stopped since November 13."
+    },
+    {
+      "zh": "员工希望公司先解决停工和降薪的问题，再谈开工。公司表示，会在12月31日或者2027年1月4日正式回答员工的要求。",
+      "en": "The workers want the company to solve the problems of the work stoppage and pay cuts first, and then talk about restarting. The company said it will formally answer the workers' demands on December 31 or on January 4, 2027."
+    },
+    {
+      "zh": "12月24日，21世纪经济报道的消息说，杭州市钱塘区已经成立了工作组，处理停工和工资等问题。另外，公司负责人在12月23日说，大约两个星期以后会开董事会，决定一些重要的事情。",
+      "en": "According to a December 24 report by 21st Century Business Herald, Qiantang District in Hangzhou has already set up a working group to handle problems such as the work stoppage and wages. In addition, the person in charge at the company said on December 23 that a board meeting would be held in about two weeks to decide on some important matters."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103507570.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "工厂",
+      "pinyin": "gōngchǎng",
+      "en": "factory",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "开工",
+      "pinyin": "kāigōng",
+      "en": "to start work; to go into operation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "employee; staff",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基地",
+      "pinyin": "jīdì",
+      "en": "base (for production, training, etc.)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "沟通",
+      "pinyin": "gōutōng",
+      "en": "to communicate; communication",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "en": "person in charge",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "恢复",
+      "pinyin": "huīfù",
+      "en": "to resume; to recover",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "生产",
+      "pinyin": "shēngchǎn",
+      "en": "to produce; production",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "双方",
+      "pinyin": "shuāngfāng",
+      "en": "both sides",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "en": "headquarters",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "起",
+      "pinyin": "qǐ",
+      "en": "starting from (a time)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "停工",
+      "pinyin": "tínggōng",
+      "en": "to stop work; to shut down production",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "降薪",
+      "pinyin": "jiàngxīn",
+      "en": "to cut pay; pay cut",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "21世纪经济报道",
+      "pinyin": "Èrshíyī Shìjì Jīngjì Bàodào",
+      "en": "21st Century Business Herald (a Chinese business newspaper)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "en": "to be founded; to set up",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "工作组",
+      "pinyin": "gōngzuòzǔ",
+      "en": "working group",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔlǐ",
+      "en": "to handle; to deal with",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "董事会",
+      "pinyin": "dǒngshìhuì",
+      "en": "board of directors",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "娃哈哈",
+      "py": "Wāhāhā",
+      "en": "Wahaha (a Chinese drinks company)"
+    },
+    {
+      "w": "打算",
+      "py": "dǎsuàn",
+      "en": "to plan to"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to make; to let"
+    },
+    {
+      "w": "杭州",
+      "py": "Hángzhōu",
+      "en": "Hangzhou (capital city of Zhejiang)"
+    },
+    {
+      "w": "下沙",
+      "py": "Xiàshā",
+      "en": "Xiasha (an area of Hangzhou)"
+    },
+    {
+      "w": "重新",
+      "py": "chóngxīn",
+      "en": "again; anew"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "still; yet"
+    },
+    {
+      "w": "没",
+      "py": "méi",
+      "en": "not"
+    },
+    {
+      "w": "同意",
+      "py": "tóngyì",
+      "en": "to agree"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "饮料",
+      "py": "yǐnliào",
+      "en": "drink; beverage"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(possessive/attributive particle)"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (a meeting)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "meeting; will"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; (before a verb) be doing"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not (yet); not have"
+    },
+    {
+      "w": "意见",
+      "py": "yìjiàn",
+      "en": "opinion; comment"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "一样",
+      "py": "yíyàng",
+      "en": "the same"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "有名",
+      "py": "yǒumíng",
+      "en": "famous; well-known"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main; mainly"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "水",
+      "py": "shuǐ",
+      "en": "water"
+    },
+    {
+      "w": "牛奶",
+      "py": "niúnǎi",
+      "en": "milk"
+    },
+    {
+      "w": "茶",
+      "py": "chá",
+      "en": "tea"
+    },
+    {
+      "w": "里",
+      "py": "li",
+      "en": "in; inside"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "四",
+      "py": "sì",
+      "en": "four"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies)"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "这里",
+      "py": "zhèlǐ",
+      "en": "here"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then; (shows a result)"
+    },
+    {
+      "w": "希望",
+      "py": "xīwàng",
+      "en": "to hope"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "解决",
+      "py": "jiějué",
+      "en": "to solve"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then; after that"
+    },
+    {
+      "w": "谈",
+      "py": "tán",
+      "en": "to talk; to discuss"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "正式",
+      "py": "zhèngshì",
+      "en": "officially; formal"
+    },
+    {
+      "w": "回答",
+      "py": "huídá",
+      "en": "to answer"
+    },
+    {
+      "w": "要求",
+      "py": "yāoqiú",
+      "en": "demand; requirement"
+    },
+    {
+      "w": "消息",
+      "py": "xiāoxi",
+      "en": "news; report"
+    },
+    {
+      "w": "杭州市",
+      "py": "Hángzhōu Shì",
+      "en": "Hangzhou City"
+    },
+    {
+      "w": "钱塘区",
+      "py": "Qiántáng Qū",
+      "en": "Qiantang District (in Hangzhou)"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "工资",
+      "py": "gōngzī",
+      "en": "salary; wages"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "such as; and so on"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "星期",
+      "py": "xīngqī",
+      "en": "week"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "重要",
+      "py": "zhòngyào",
+      "en": "important"
+    },
+    {
+      "w": "事情",
+      "py": "shìqing",
+      "en": "matter; thing"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "沟通",
+      "pinyin": "gōutōng",
+      "pos": "verb, noun",
+      "en": "to communicate; communication",
+      "note": "Common: 跟…沟通 (communicate with…), 沟通会 (a meeting to exchange views), 沟通能力 (communication skills), 及时沟通 (communicate promptly).",
+      "examples": [
+        {
+          "zh": "公司应该早点儿跟员工沟通工资的变化。",
+          "py": "Gōngsī yīnggāi zǎo diǎnr gēn yuángōng gōutōng gōngzī de biànhuà.",
+          "en": "A company should communicate pay changes to its employees early."
+        },
+        {
+          "zh": "他常常和孩子沟通，所以关系很好。",
+          "py": "Tā chángcháng hé háizi gōutōng, suǒyǐ guānxi hěn hǎo.",
+          "en": "He often communicates with his child, so they have a good relationship."
+        },
+        {
+          "zh": "做数据分析的人也需要很好的沟通能力。",
+          "py": "Zuò shùjù fēnxī de rén yě xūyào hěn hǎo de gōutōng nénglì.",
+          "en": "People who do data analysis also need good communication skills."
+        }
+      ]
+    },
+    {
+      "hanzi": "董事会",
+      "pinyin": "dǒngshìhuì",
+      "pos": "noun",
+      "en": "board of directors; board meeting",
+      "note": "Common: 召开董事会 / 开董事会 (hold a board meeting), 董事会成员 (board member), 董事会同意 (the board approves).",
+      "examples": [
+        {
+          "zh": "董事会同意了公司买新工厂的计划。",
+          "py": "Dǒngshìhuì tóngyì le gōngsī mǎi xīn gōngchǎng de jìhuà.",
+          "en": "The board approved the company's plan to buy a new factory."
+        },
+        {
+          "zh": "爸爸明天要参加董事会，所以今天睡得很早。",
+          "py": "Bàba míngtiān yào cānjiā dǒngshìhuì, suǒyǐ jīntiān shuì de hěn zǎo.",
+          "en": "Dad has to attend a board meeting tomorrow, so he went to bed early today."
+        },
+        {
+          "zh": "我正在为下周的董事会准备一份数据报告。",
+          "py": "Wǒ zhèngzài wèi xià zhōu de dǒngshìhuì zhǔnbèi yí fèn shùjù bàogào.",
+          "en": "I'm preparing a data report for next week's board meeting."
+        }
+      ]
+    }
+  ]
+}
