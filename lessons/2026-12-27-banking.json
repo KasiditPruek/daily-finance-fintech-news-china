@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-27",
+  "category": "banking",
+  "title_zh": "网上有人说招行客户信息被卖，招行说没有泄露",
+  "title_en": "Online posts say CMB customer information is being sold; CMB says there was no leak",
+  "paragraphs": [
+    {
+      "zh": "最近，国外的一个网络平台上出现了一条消息，说有人在卖招商银行的客户信息。12月25日，招商银行发了声明，说没有发生客户信息泄露。",
+      "en": "Recently, a message appeared on an online platform outside China saying that someone was selling the customer information of China Merchants Bank. On December 25, China Merchants Bank issued a statement saying that no leak of customer information had happened."
+    },
+    {
+      "zh": "据21世纪经济报道报道，卖家说自己有2.3亿条记录，价格是780美元。卖家还说，里面有身份证号码、账户余额和交易记录。这些说法都没有得到证明。",
+      "en": "According to the 21st Century Business Herald, the seller claimed to have 230 million records, at a price of 780 US dollars. The seller also said they included ID card numbers, account balances and transaction records. None of these claims has been proven."
+    },
+    {
+      "zh": "招商银行检查以后说，网上的信息和银行真正的客户信息不一样。银行还表示，自己有严格的信息管理制度。如果有人违法，银行可以追究他们的法律责任。",
+      "en": "After checking, China Merchants Bank said that the information online is not the same as the bank's real customer information. The bank also said that it has a strict information management system. If anyone breaks the law, the bank can hold them legally responsible."
+    },
+    {
+      "zh": "招商银行常被叫做“招行”，总部在深圳，是中国一家大型的股份制银行。很多人用它的手机银行转账、付款和买理财产品。",
+      "en": "China Merchants Bank is often called \"Zhaohang\" (CMB). Its headquarters are in Shenzhen, and it is a large joint-stock bank in China. Many people use its mobile banking to transfer money, make payments and buy wealth-management products."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://m.21jingji.com/article/20261225/herald/59f440aeaf59a8c60f0035b7fbb2e3ba.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "招行",
+      "pinyin": "Zhāoháng",
+      "en": "CMB (short for 招商银行, China Merchants Bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "泄露",
+      "pinyin": "xièlòu",
+      "en": "to leak (information)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "国外",
+      "pinyin": "guówài",
+      "en": "abroad; overseas",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "网络",
+      "pinyin": "wǎngluò",
+      "en": "internet; network",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "平台",
+      "pinyin": "píngtái",
+      "en": "platform",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "招商银行",
+      "pinyin": "Zhāoshāng Yínháng",
+      "en": "China Merchants Bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "声明",
+      "pinyin": "shēngmíng",
+      "en": "statement; to declare",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "en": "according to",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "21世纪经济报道",
+      "pinyin": "Èrshíyī Shìjì Jīngjì Bàodào",
+      "en": "21st Century Business Herald (a Chinese business newspaper)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "卖家",
+      "pinyin": "màijiā",
+      "en": "seller",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jìlù",
+      "en": "record; to record",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "美元",
+      "pinyin": "měiyuán",
+      "en": "US dollar",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "身份证",
+      "pinyin": "shēnfènzhèng",
+      "en": "ID card",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "账户余额",
+      "pinyin": "zhànghù yú'é",
+      "en": "account balance",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "en": "transaction; deal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "说法",
+      "pinyin": "shuōfǎ",
+      "en": "claim; way of saying something",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "制度",
+      "pinyin": "zhìdù",
+      "en": "system; institution",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "违法",
+      "pinyin": "wéifǎ",
+      "en": "illegal; to break the law",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "追究",
+      "pinyin": "zhuījiū",
+      "en": "to look into and hold someone responsible",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "en": "headquarters",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "大型",
+      "pinyin": "dàxíng",
+      "en": "large; large-scale",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "股份制银行",
+      "pinyin": "gǔfènzhì yínháng",
+      "en": "joint-stock bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "手机银行",
+      "pinyin": "shǒujī yínháng",
+      "en": "mobile banking",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "en": "to transfer money",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "理财产品",
+      "pinyin": "lǐcái chǎnpǐn",
+      "en": "wealth-management product",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "网上",
+      "py": "wǎngshang",
+      "en": "online; on the internet"
+    },
+    {
+      "w": "有人",
+      "py": "yǒu rén",
+      "en": "someone"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "信息",
+      "py": "xìnxī",
+      "en": "information"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(marks the passive: by)"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not have; did not"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(particle linking a description or owner to a noun)"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "上",
+      "py": "shang",
+      "en": "on"
+    },
+    {
+      "w": "出现",
+      "py": "chūxiàn",
+      "en": "to appear"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "条",
+      "py": "tiáo",
+      "en": "(measure word for messages, records)"
+    },
+    {
+      "w": "消息",
+      "py": "xiāoxi",
+      "en": "news; message"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to send out; to issue"
+    },
+    {
+      "w": "发生",
+      "py": "fāshēng",
+      "en": "to happen"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; itself"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "里面",
+      "py": "lǐmiàn",
+      "en": "inside"
+    },
+    {
+      "w": "号码",
+      "py": "hàomǎ",
+      "en": "number"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "得到",
+      "py": "dédào",
+      "en": "to get"
+    },
+    {
+      "w": "证明",
+      "py": "zhèngmíng",
+      "en": "proof; to prove"
+    },
+    {
+      "w": "检查",
+      "py": "jiǎnchá",
+      "en": "to check"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; afterwards"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "真正",
+      "py": "zhēnzhèng",
+      "en": "real; genuine"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "一样",
+      "py": "yíyàng",
+      "en": "the same"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to state; to express"
+    },
+    {
+      "w": "严格",
+      "py": "yángé",
+      "en": "strict"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "management; to manage"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "他们",
+      "py": "tāmen",
+      "en": "they; them"
+    },
+    {
+      "w": "法律",
+      "py": "fǎlǜ",
+      "en": "law"
+    },
+    {
+      "w": "责任",
+      "py": "zérèn",
+      "en": "responsibility"
+    },
+    {
+      "w": "常",
+      "py": "cháng",
+      "en": "often"
+    },
+    {
+      "w": "叫做",
+      "py": "jiàozuò",
+      "en": "to be called"
+    },
+    {
+      "w": "深圳",
+      "py": "Shēnzhèn",
+      "en": "Shenzhen"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and banks)"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; people"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "账户余额",
+      "pinyin": "zhànghù yú'é",
+      "pos": "noun phrase",
+      "en": "account balance",
+      "note": "余额 means the amount left. Common collocations: 查询余额 (to check a balance), 余额不足 (insufficient balance), 贷款余额 (outstanding loans).",
+      "examples": [
+        {
+          "zh": "这家银行说，客户可以在手机上看账户余额。",
+          "py": "Zhè jiā yínháng shuō, kèhù kěyǐ zài shǒujī shang kàn zhànghù yú'é.",
+          "en": "This bank says customers can see their account balance on their phones."
+        },
+        {
+          "zh": "我的账户余额不够，不能买这台电脑。",
+          "py": "Wǒ de zhànghù yú'é bú gòu, bù néng mǎi zhè tái diànnǎo.",
+          "en": "My account balance is not enough, so I cannot buy this computer."
+        },
+        {
+          "zh": "我们按账户余额把用户分成三组，再比较他们的使用习惯。",
+          "py": "Wǒmen àn zhànghù yú'é bǎ yònghù fēn chéng sān zǔ, zài bǐjiào tāmen de shǐyòng xíguàn.",
+          "en": "We divide users into three groups by account balance and then compare their usage habits."
+        }
+      ]
+    },
+    {
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "pos": "verb",
+      "en": "to transfer money",
+      "note": "Common collocations: 给……转账 (to transfer money to someone), 手机转账 (mobile transfer), 跨行转账 (interbank transfer), 转账记录 (transfer record).",
+      "examples": [
+        {
+          "zh": "这家银行宣布，手机转账不收手续费。",
+          "py": "Zhè jiā yínháng xuānbù, shǒujī zhuǎnzhàng bù shōu shǒuxùfèi.",
+          "en": "This bank announced that it charges no fee for mobile transfers."
+        },
+        {
+          "zh": "昨天的饭钱是你付的，我现在给你转账。",
+          "py": "Zuótiān de fànqián shì nǐ fù de, wǒ xiànzài gěi nǐ zhuǎnzhàng.",
+          "en": "You paid for the meal yesterday, so I will transfer the money to you now."
+        },
+        {
+          "zh": "数据告诉我们，用户在发工资那天转账最多。",
+          "py": "Shùjù gàosu wǒmen, yònghù zài fā gōngzī nà tiān zhuǎnzhàng zuì duō.",
+          "en": "The data tells us that users make the most transfers on payday."
+        }
+      ]
+    }
+  ]
+}

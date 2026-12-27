@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-27",
+  "category": "fintech",
+  "title_zh": "平安付两家公司违规给用户开支付账户，一共被罚270多万元",
+  "title_en": "Two Ping An Pay companies penalised more than 2.7 million yuan for opening payment accounts against the rules",
+  "paragraphs": [
+    {
+      "zh": "12月25日，中国人民银行上海市分行公布了几张罚单。平安付科技和平安付支付都因为违规给用户开支付账户，受到了处罚。",
+      "en": "On December 25, the Shanghai branch of the People's Bank of China published several penalty notices. Ping An Pay Technology and Ping An Pay Electronic Payment were both punished for opening payment accounts for users against the rules."
+    },
+    {
+      "zh": "平安付科技的违法所得大约是75万元，这些钱被没收了，公司另外还要交大约183万元罚款。平安付支付的情况轻一些，罚款是10万元，被没收的钱大约是3万元。还有一位负责的员工被罚了15万元。",
+      "en": "The illegal gains of Ping An Pay Technology were about 750,000 yuan. This money was confiscated, and the company must also pay a fine of about 1.83 million yuan. The case of Ping An Pay Electronic Payment was less serious: the fine is 100,000 yuan, and about 30,000 yuan was confiscated. One employee who was responsible was also fined 150,000 yuan."
+    },
+    {
+      "zh": "罚款的多少和违法所得有关系。根据现在的规定，如果支付机构的违法所得到了50万元，罚款就是这个数字的一到五倍。如果不到50万元，罚款最多是100万元。",
+      "en": "The size of the fine is connected to the illegal gains. Under the current rules, if the illegal gains of a payment institution reach 500,000 yuan, the fine is one to five times that number. If they are below 500,000 yuan, the fine is at most 1 million yuan."
+    },
+    {
+      "zh": "这两家公司都属于平安壹钱包。2024年，央行同意它们合并，平安付科技的支付牌照也注销了。支付账户和银行账户不同，它是支付机构给用户开的，可以用来在网上买东西。",
+      "en": "Both companies belong to Ping An Yiqianbao. In 2024, the central bank agreed to let them merge, and Ping An Pay Technology's payment licence was also cancelled. A payment account is different from a bank account: it is opened for the user by a payment institution, and it can be used to buy things online."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/26213407.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "平安付",
+      "pinyin": "Píng'ānfù",
+      "en": "Ping An Pay (Ping An group's payment business)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "违规",
+      "pinyin": "wéiguī",
+      "en": "to break the rules",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支付账户",
+      "pinyin": "zhīfù zhànghù",
+      "en": "payment account (an account at a payment company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "罚",
+      "pinyin": "fá",
+      "en": "to fine; to punish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "中国人民银行",
+      "pinyin": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "分行",
+      "pinyin": "fēnháng",
+      "en": "branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "罚单",
+      "pinyin": "fádān",
+      "en": "penalty notice; ticket",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "平安付科技",
+      "pinyin": "Píng'ānfù Kējì",
+      "en": "Ping An Pay Technology (company name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "平安付支付",
+      "pinyin": "Píng'ānfù Zhīfù",
+      "en": "Ping An Pay Electronic Payment (company name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "处罚",
+      "pinyin": "chǔfá",
+      "en": "to punish; penalty",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "违法所得",
+      "pinyin": "wéifǎ suǒdé",
+      "en": "illegal gains; money earned by breaking the law",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "没收",
+      "pinyin": "mòshōu",
+      "en": "to confiscate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "罚款",
+      "pinyin": "fákuǎn",
+      "en": "fine; to fine",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "en": "employee; staff",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支付机构",
+      "pinyin": "zhīfù jīgòu",
+      "en": "payment institution (a non-bank payment company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "属于",
+      "pinyin": "shǔyú",
+      "en": "to belong to",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "平安壹钱包",
+      "pinyin": "Píng'ān Yīqiánbāo",
+      "en": "Ping An Yiqianbao (Ping An group's e-wallet)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "央行",
+      "pinyin": "yāngháng",
+      "en": "central bank (short for 中央银行)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "合并",
+      "pinyin": "hébìng",
+      "en": "to merge",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "牌照",
+      "pinyin": "páizhào",
+      "en": "licence (business licence)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "注销",
+      "pinyin": "zhùxiāo",
+      "en": "to cancel; to deregister",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "en": "account",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and banks)"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "for; to give"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (a meeting); to open"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(marks the passive: by)"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "many; much; more"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "上海市",
+      "py": "Shànghǎi Shì",
+      "en": "Shanghai (city)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "several"
+    },
+    {
+      "w": "张",
+      "py": "zhāng",
+      "en": "(measure word for paper items)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "受到",
+      "py": "shòudào",
+      "en": "to receive; to be subject to"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(particle linking a description or owner to a noun)"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "will; to be going to; must"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to hand over; to pay"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation; condition"
+    },
+    {
+      "w": "轻",
+      "py": "qīng",
+      "en": "light; not serious"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some; a bit"
+    },
+    {
+      "w": "还有",
+      "py": "hái yǒu",
+      "en": "there is also"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "位",
+      "py": "wèi",
+      "en": "(polite measure word for people)"
+    },
+    {
+      "w": "负责",
+      "py": "fùzé",
+      "en": "to be responsible"
+    },
+    {
+      "w": "多少",
+      "py": "duōshao",
+      "en": "how much"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "关系",
+      "py": "guānxi",
+      "en": "connection; relationship"
+    },
+    {
+      "w": "根据",
+      "py": "gēnjù",
+      "en": "according to"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now; current"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; to reach; to arrive"
+    },
+    {
+      "w": "就是",
+      "py": "jiùshì",
+      "en": "is exactly; means"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "number; figure"
+    },
+    {
+      "w": "五",
+      "py": "wǔ",
+      "en": "five"
+    },
+    {
+      "w": "倍",
+      "py": "bèi",
+      "en": "times (multiple)"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "at most"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "同意",
+      "py": "tóngyì",
+      "en": "to agree; to approve"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they; them (things)"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "不同",
+      "py": "bùtóng",
+      "en": "different"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "用来",
+      "py": "yòng lái",
+      "en": "to be used for"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "网上",
+      "py": "wǎngshang",
+      "en": "online; on the internet"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "东西",
+      "py": "dōngxi",
+      "en": "thing"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "支付账户",
+      "pinyin": "zhīfù zhànghù",
+      "pos": "noun phrase",
+      "en": "payment account",
+      "note": "An account at a payment company, not a bank. Common collocations: 开立支付账户 (to open a payment account, formal), 注销支付账户 (to close one), 支付账户余额 (its balance).",
+      "examples": [
+        {
+          "zh": "这家支付公司要求用户先证明身份，再开支付账户。",
+          "py": "Zhè jiā zhīfù gōngsī yāoqiú yònghù xiān zhèngmíng shēnfèn, zài kāi zhīfù zhànghù.",
+          "en": "This payment company requires users to prove their identity before opening a payment account."
+        },
+        {
+          "zh": "我妈妈的支付账户里只有几十块钱。",
+          "py": "Wǒ māma de zhīfù zhànghù li zhǐ yǒu jǐ shí kuài qián.",
+          "en": "There are only a few dozen yuan in my mum's payment account."
+        },
+        {
+          "zh": "我们想知道，有多少支付账户一个月没有使用过。",
+          "py": "Wǒmen xiǎng zhīdào, yǒu duōshao zhīfù zhànghù yí ge yuè méiyǒu shǐyòng guo.",
+          "en": "We want to know how many payment accounts have not been used for a month."
+        }
+      ]
+    },
+    {
+      "hanzi": "违规",
+      "pinyin": "wéiguī",
+      "pos": "verb / adjective",
+      "en": "to break the rules; against the rules",
+      "note": "Weaker than 违法 (to break the law). Common collocations: 违规行为 (rule-breaking behaviour), 违规操作 (improper operation), 因违规被罚 (to be fined for breaking rules).",
+      "examples": [
+        {
+          "zh": "因为违规使用客户信息，这家公司被罚了50万元。",
+          "py": "Yīnwèi wéiguī shǐyòng kèhù xìnxī, zhè jiā gōngsī bèi fá le wǔshí wàn yuán.",
+          "en": "This company was fined 500,000 yuan for using customer information against the rules."
+        },
+        {
+          "zh": "在这里停车是违规的，我们换个地方吧。",
+          "py": "Zài zhèlǐ tíng chē shì wéiguī de, wǒmen huàn ge dìfang ba.",
+          "en": "Parking here is against the rules. Let us go somewhere else."
+        },
+        {
+          "zh": "系统每天会自动找出违规的商户。",
+          "py": "Xìtǒng měi tiān huì zìdòng zhǎo chū wéiguī de shānghù.",
+          "en": "Every day the system automatically finds merchants that break the rules."
+        }
+      ]
+    }
+  ]
+}

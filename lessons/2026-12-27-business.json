@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-27",
+  "category": "business",
+  "title_zh": "中国今年的快递超过了2000亿件，第一次有这么多",
+  "title_en": "China's express parcels pass 200 billion this year, more than ever before",
+  "paragraphs": [
+    {
+      "zh": "国家邮政局的数据显示，到12月21日，中国今年的快递数量已经超过2000亿件，这是以前没有过的。去年全年的数量是1989.5亿件。",
+      "en": "Data from the State Post Bureau shows that by December 21, the number of express parcels in China this year had already passed 200 billion, which had never happened before. The number for the whole of last year was 198.95 billion."
+    },
+    {
+      "zh": "第2000亿件快递不是衣服，也不是零食，而是服务器。它从杭州出发，走了差不多1700公里，大约40个小时以后到了内蒙古的乌兰察布。",
+      "en": "Parcel number 200 billion was not clothes or snacks, but a server. It set out from Hangzhou, travelled almost 1,700 kilometres, and arrived in Ulanqab in Inner Mongolia about 40 hours later."
+    },
+    {
+      "zh": "服务器又大又贵，也很怕碰撞，所以快递公司专门为它做了包装，还安排了一辆专车。在路上，系统会检查温度和车辆的情况，如果有问题，马上就会报警。",
+      "en": "The server is big and expensive, and it is easily damaged by bumps, so the express company made special packaging for it and also arranged a dedicated vehicle. On the way, a system checks the temperature and the condition of the vehicle, and if there is a problem, it raises an alarm immediately."
+    },
+    {
+      "zh": "快递是物流行业的一部分。2021年，中国一年的快递第一次超过1000亿件。今年前11个月，快递行业的收入是1.44万亿元，比去年同期增加了6.3%。同一段时间里，中部和西部的快递占全国的比例也提高了。",
+      "en": "Express delivery is part of the logistics industry. In 2021, China's parcels in one year passed 100 billion for the first time. In the first 11 months of this year, the express industry's income was 1.44 trillion yuan, 6.3% more than in the same period last year. During the same time, the central and western regions' share of the country's parcels also rose."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道（转载自央视新闻）",
+    "name_en": "21st Century Business Herald (republished from CCTV News)",
+    "url": "https://m.21jingji.com/article/20261227/herald/0328ba67ef16d4133fb8159bcbb6f88f.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "快递",
+      "pinyin": "kuàidì",
+      "en": "express delivery; parcel",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "国家邮政局",
+      "pinyin": "Guójiā Yóuzhèngjú",
+      "en": "State Post Bureau",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "显示",
+      "pinyin": "xiǎnshì",
+      "en": "to show",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "全年",
+      "pinyin": "quánnián",
+      "en": "the whole year",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "零食",
+      "pinyin": "língshí",
+      "en": "snack",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "服务器",
+      "pinyin": "fúwùqì",
+      "en": "server (computer)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "内蒙古",
+      "pinyin": "Nèiměnggǔ",
+      "en": "Inner Mongolia",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "乌兰察布",
+      "pinyin": "Wūlánchábù",
+      "en": "Ulanqab (a city in Inner Mongolia)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "碰撞",
+      "pinyin": "pèngzhuàng",
+      "en": "to bump; to collide",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "包装",
+      "pinyin": "bāozhuāng",
+      "en": "packaging; to pack",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "专车",
+      "pinyin": "zhuānchē",
+      "en": "special vehicle; dedicated vehicle",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "车辆",
+      "pinyin": "chēliàng",
+      "en": "vehicle",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "报警",
+      "pinyin": "bàojǐng",
+      "en": "to raise an alarm; to call the police",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "物流",
+      "pinyin": "wùliú",
+      "en": "logistics; delivery",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "en": "industry; line of business",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "万亿",
+      "pinyin": "wànyì",
+      "en": "trillion",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "en": "the same period",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "中部",
+      "pinyin": "zhōngbù",
+      "en": "central region",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "西部",
+      "pinyin": "xībù",
+      "en": "western region",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "占",
+      "pinyin": "zhàn",
+      "en": "to make up; to account for",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "全国",
+      "pinyin": "quánguó",
+      "en": "nationwide; national",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "比例",
+      "pinyin": "bǐlì",
+      "en": "proportion; ratio",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(particle linking a description or owner to a noun)"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to exceed"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "件",
+      "py": "jiàn",
+      "en": "item (measure word for parcels)"
+    },
+    {
+      "w": "第一次",
+      "py": "dì-yī cì",
+      "en": "the first time"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "这么",
+      "py": "zhème",
+      "en": "so; this"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "many; much; more"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; to reach; to arrive"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "数量",
+      "py": "shùliàng",
+      "en": "quantity"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not have; did not"
+    },
+    {
+      "w": "过",
+      "py": "guo",
+      "en": "(particle for past experience)"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "第",
+      "py": "dì",
+      "en": "(prefix for order: number ...)"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "衣服",
+      "py": "yīfu",
+      "en": "clothes"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "而是",
+      "py": "ér shì",
+      "en": "but rather"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "杭州",
+      "py": "Hángzhōu",
+      "en": "Hangzhou"
+    },
+    {
+      "w": "出发",
+      "py": "chūfā",
+      "en": "to set out"
+    },
+    {
+      "w": "走",
+      "py": "zǒu",
+      "en": "to travel; to go"
+    },
+    {
+      "w": "差不多",
+      "py": "chàbuduō",
+      "en": "almost; about"
+    },
+    {
+      "w": "公里",
+      "py": "gōnglǐ",
+      "en": "kilometre"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "小时",
+      "py": "xiǎoshí",
+      "en": "hour"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; afterwards"
+    },
+    {
+      "w": "又",
+      "py": "yòu",
+      "en": "both ... and ...; again"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "贵",
+      "py": "guì",
+      "en": "expensive"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "怕",
+      "py": "pà",
+      "en": "to be easily harmed by; to fear"
+    },
+    {
+      "w": "所以",
+      "py": "suǒyǐ",
+      "en": "so"
+    },
+    {
+      "w": "快递公司",
+      "py": "kuàidì gōngsī",
+      "en": "express delivery company"
+    },
+    {
+      "w": "专门",
+      "py": "zhuānmén",
+      "en": "specially"
+    },
+    {
+      "w": "为",
+      "py": "wèi",
+      "en": "for"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to make; to do"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "安排",
+      "py": "ānpái",
+      "en": "to arrange"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "辆",
+      "py": "liàng",
+      "en": "(measure word for vehicles)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "路上",
+      "py": "lùshang",
+      "en": "on the way"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; to be likely to"
+    },
+    {
+      "w": "检查",
+      "py": "jiǎnchá",
+      "en": "to check"
+    },
+    {
+      "w": "温度",
+      "py": "wēndù",
+      "en": "temperature"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation; condition"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "马上",
+      "py": "mǎshàng",
+      "en": "immediately"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then; right away"
+    },
+    {
+      "w": "部分",
+      "py": "bùfen",
+      "en": "part"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "first; before"
+    },
+    {
+      "w": "收入",
+      "py": "shōurù",
+      "en": "income"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to increase"
+    },
+    {
+      "w": "同一",
+      "py": "tóngyī",
+      "en": "the same"
+    },
+    {
+      "w": "段",
+      "py": "duàn",
+      "en": "period; section (measure word)"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time"
+    },
+    {
+      "w": "里",
+      "py": "li",
+      "en": "in; inside"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise; to rise"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "物流",
+      "pinyin": "wùliú",
+      "pos": "noun",
+      "en": "logistics; delivery",
+      "note": "Common collocations: 物流公司 (logistics company), 物流行业 (logistics industry), 物流成本 (logistics costs), 查物流 (to track a delivery).",
+      "examples": [
+        {
+          "zh": "这家物流公司打算明年在泰国开新的仓库。",
+          "py": "Zhè jiā wùliú gōngsī dǎsuàn míngnián zài Tàiguó kāi xīn de cāngkù.",
+          "en": "This logistics company plans to open a new warehouse in Thailand next year."
+        },
+        {
+          "zh": "我查了物流，我的新鞋明天就能到。",
+          "py": "Wǒ chá le wùliú, wǒ de xīn xié míngtiān jiù néng dào.",
+          "en": "I tracked the delivery, and my new shoes will arrive tomorrow."
+        },
+        {
+          "zh": "我们用物流数据计算每个城市的送货时间。",
+          "py": "Wǒmen yòng wùliú shùjù jìsuàn měi ge chéngshì de sòng huò shíjiān.",
+          "en": "We use logistics data to calculate the delivery time for each city."
+        }
+      ]
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "pos": "noun",
+      "en": "industry; line of business",
+      "note": "Note the reading háng, not xíng. Common collocations: 服务行业 (service industry), 行业标准 (industry standard), 进入……行业 (to enter an industry).",
+      "examples": [
+        {
+          "zh": "今年，新能源汽车行业的竞争很激烈。",
+          "py": "Jīnnián, xīn néngyuán qìchē hángyè de jìngzhēng hěn jīliè.",
+          "en": "This year, competition in the new-energy vehicle industry is fierce."
+        },
+        {
+          "zh": "我哥哥在旅游行业工作了十年。",
+          "py": "Wǒ gēge zài lǚyóu hángyè gōngzuò le shí nián.",
+          "en": "My older brother has worked in the tourism industry for ten years."
+        },
+        {
+          "zh": "写报告以前，我先看了整个行业的平均数据。",
+          "py": "Xiě bàogào yǐqián, wǒ xiān kàn le zhěnggè hángyè de píngjūn shùjù.",
+          "en": "Before writing the report, I first looked at the average data for the whole industry."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-27",
+ "total": 840,
+ "words": [
+  {
+   "n": 181,
+   "hanzi": "病人",
+   "pinyin": "bìngrén",
+   "en": "sick person; patient; invalid",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "医生正在看病人。",
+     "py": "Yīshēng zhèngzài kàn bìngrén.",
+     "en": "The doctor is seeing a patient."
+    },
+    {
+     "zh": "病人需要多休息。",
+     "py": "Bìngrén xūyào duō xiūxi.",
+     "en": "The patient needs to rest more."
+    }
+   ]
+  },
+  {
+   "n": 182,
+   "hanzi": "不见",
+   "pinyin": "bújiàn",
+   "en": "to have disappeared; to be missing; not to see",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "我的手机不见了。",
+     "py": "Wǒ de shǒujī bújiàn le.",
+     "en": "My phone has disappeared."
+    },
+    {
+     "zh": "好久不见，你最近怎么样？",
+     "py": "Hǎojiǔ bújiàn, nǐ zuìjìn zěnmeyàng?",
+     "en": "Long time no see. How have you been lately?"
+    }
+   ]
+  },
+  {
+   "n": 183,
+   "hanzi": "不用",
+   "pinyin": "búyòng",
+   "en": "need not",
+   "pos": "adv",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "不用谢。",
+     "py": "Búyòng xiè.",
+     "en": "You're welcome. (No need to thank me.)"
+    },
+    {
+     "zh": "明天你不用来了。",
+     "py": "Míngtiān nǐ búyòng lái le.",
+     "en": "You don't need to come tomorrow."
+    }
+   ]
+  },
+  {
+   "n": 184,
+   "hanzi": "不同",
+   "pinyin": "bù tóng",
+   "en": "different; distinct; not the same",
+   "pos": "phrase",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "我们的想法不同。",
+     "py": "Wǒmen de xiǎngfǎ bù tóng.",
+     "en": "Our ideas are different."
+    },
+    {
+     "zh": "不同的地方有不同的习惯。",
+     "py": "Bù tóng de dìfang yǒu bù tóng de xíguàn.",
+     "en": "Different places have different customs."
+    }
+   ]
+  },
+  {
+   "n": 185,
+   "hanzi": "不久",
+   "pinyin": "bùjiǔ",
+   "en": "not long (after); soon after; before too long",
+   "pos": "adj",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "他不久前去了上海。",
+     "py": "Tā bùjiǔ qián qù le Shànghǎi.",
+     "en": "He went to Shanghai not long ago."
+    },
+    {
+     "zh": "不久以后，他们就结婚了。",
+     "py": "Bùjiǔ yǐhòu, tāmen jiù jiéhūn le.",
+     "en": "Not long after, they got married."
+    }
+   ]
+  },
+  {
+   "n": 186,
+   "hanzi": "不行",
+   "pinyin": "bùxíng",
+   "en": "won't do; be out of the question; not work",
+   "pos": "verb, adj",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "这样做不行。",
+     "py": "Zhèyàng zuò bùxíng.",
+     "en": "It won't do to do it this way."
+    },
+    {
+     "zh": "我今天不行，明天可以吗？",
+     "py": "Wǒ jīntiān bùxíng, míngtiān kěyǐ ma?",
+     "en": "I can't today. Is tomorrow OK?"
+    }
+   ]
+  },
+  {
+   "n": 187,
+   "hanzi": "草地",
+   "pinyin": "cǎodì",
+   "en": "lawn; meadow; sod",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "孩子们在草地上玩儿。",
+     "py": "Háizimen zài cǎodì shang wánr.",
+     "en": "The children are playing on the grass."
+    },
+    {
+     "zh": "公园里有一大片草地。",
+     "py": "Gōngyuán li yǒu yí dà piàn cǎodì.",
+     "en": "There is a large lawn in the park."
+    }
+   ]
+  },
+  {
+   "n": 188,
+   "hanzi": "查",
+   "pinyin": "chá",
+   "en": "to investigate; to look up (e.g. a word in a dictionary); to check",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "我上网查一下。",
+     "py": "Wǒ shàngwǎng chá yíxià.",
+     "en": "I'll look it up online."
+    },
+    {
+     "zh": "你帮我查查这个字怎么读。",
+     "py": "Nǐ bāng wǒ chácha zhège zì zěnme dú.",
+     "en": "Please help me look up how to read this character."
+    }
+   ]
+  },
+  {
+   "n": 189,
+   "hanzi": "常",
+   "pinyin": "cháng",
+   "en": "often; always; ever",
+   "pos": "adv",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "他常来我家玩儿。",
+     "py": "Tā cháng lái wǒ jiā wánr.",
+     "en": "He often comes to my home to hang out."
+    },
+    {
+     "zh": "我不常看电视。",
+     "py": "Wǒ bù cháng kàn diànshì.",
+     "en": "I don't often watch TV."
+    }
+   ]
+  },
+  {
+   "n": 190,
+   "hanzi": "常见",
+   "pinyin": "cháng jiàn",
+   "en": "commonly seen; common; to see sth frequently",
+   "pos": "phrase",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "这是一个很常见的问题。",
+     "py": "Zhè shì yí ge hěn cháng jiàn de wèntí.",
+     "en": "This is a very common problem."
+    },
+    {
+     "zh": "这种鸟在北方很常见。",
+     "py": "Zhè zhǒng niǎo zài běifāng hěn cháng jiàn.",
+     "en": "This kind of bird is common in the north."
+    }
+   ]
+  },
+  {
+   "n": 191,
+   "hanzi": "常用",
+   "pinyin": "cháng yòng",
+   "en": "in common usage",
+   "pos": "phrase",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "这是一个常用的词。",
+     "py": "Zhè shì yí ge cháng yòng de cí.",
+     "en": "This is a commonly used word."
+    },
+    {
+     "zh": "这些都是常用汉字。",
+     "py": "Zhèxiē dōu shì cháng yòng Hànzì.",
+     "en": "These are all commonly used Chinese characters."
+    }
+   ]
+  },
+  {
+   "n": 192,
+   "hanzi": "常常",
+   "pinyin": "chángcháng",
+   "en": "frequently; often",
+   "pos": "adv",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "我常常去图书馆看书。",
+     "py": "Wǒ chángcháng qù túshūguǎn kàn shū.",
+     "en": "I often go to the library to read."
+    },
+    {
+     "zh": "他常常忘记带钥匙。",
+     "py": "Tā chángcháng wàngjì dài yàoshi.",
+     "en": "He often forgets to bring his keys."
+    }
+   ]
+  },
+  {
+   "n": 193,
+   "hanzi": "出院",
+   "pinyin": "chūyuàn",
+   "en": "to leave hospital; to be discharged from hospital",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "他明天可以出院了。",
+     "py": "Tā míngtiān kěyǐ chūyuàn le.",
+     "en": "He can leave hospital tomorrow."
+    },
+    {
+     "zh": "出院以后要多休息。",
+     "py": "Chūyuàn yǐhòu yào duō xiūxi.",
+     "en": "After leaving hospital, you should rest more."
+    }
+   ]
+  },
+  {
+   "n": 194,
+   "hanzi": "初中",
+   "pinyin": "chūzhōng",
+   "en": "junior high school",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "我妹妹在上初中。",
+     "py": "Wǒ mèimei zài shàng chūzhōng.",
+     "en": "My younger sister is in junior high school."
+    },
+    {
+     "zh": "他是我的初中同学。",
+     "py": "Tā shì wǒ de chūzhōng tóngxué.",
+     "en": "He is my junior high school classmate."
+    }
+   ]
+  },
+  {
+   "n": 195,
+   "hanzi": "春天",
+   "pinyin": "chūntiān",
+   "en": "spring (season)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "春天来了，花都开了。",
+     "py": "Chūntiān lái le, huā dōu kāi le.",
+     "en": "Spring has come, and the flowers are all in bloom."
+    },
+    {
+     "zh": "我最喜欢春天。",
+     "py": "Wǒ zuì xǐhuan chūntiān.",
+     "en": "I like spring the most."
+    }
+   ]
+  },
+  {
+   "n": 196,
+   "hanzi": "大人",
+   "pinyin": "dàren",
+   "en": "adult; grown-up",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "大人说话，小孩儿别说话。",
+     "py": "Dàren shuōhuà, xiǎoháir bié shuōhuà.",
+     "en": "When adults are talking, children should not talk."
+    },
+    {
+     "zh": "这个电影大人和孩子都爱看。",
+     "py": "Zhège diànyǐng dàren hé háizi dōu ài kàn.",
+     "en": "Both adults and children love this film."
+    }
+   ]
+  },
+  {
+   "n": 197,
+   "hanzi": "大小",
+   "pinyin": "dàxiǎo",
+   "en": "size; large and small; adults and children",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "这双鞋大小正合适。",
+     "py": "Zhè shuāng xié dàxiǎo zhèng héshì.",
+     "en": "This pair of shoes is just the right size."
+    },
+    {
+     "zh": "这两个房间大小一样。",
+     "py": "Zhè liǎng ge fángjiān dàxiǎo yíyàng.",
+     "en": "These two rooms are the same size."
+    }
+   ]
+  },
+  {
+   "n": 198,
+   "hanzi": "大熊猫",
+   "pinyin": "dàxióngmāo",
+   "en": "giant panda",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "大熊猫非常可爱。",
+     "py": "Dàxióngmāo fēicháng kě'ài.",
+     "en": "Giant pandas are very cute."
+    },
+    {
+     "zh": "我在动物园看到了大熊猫。",
+     "py": "Wǒ zài dòngwùyuán kàndào le dàxióngmāo.",
+     "en": "I saw a giant panda at the zoo."
+    }
+   ]
+  },
+  {
+   "n": 199,
+   "hanzi": "大衣",
+   "pinyin": "dàyī",
+   "en": "overcoat; topcoat; cloak",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "外面很冷，穿上大衣吧。",
+     "py": "Wàimiàn hěn lěng, chuān shàng dàyī ba.",
+     "en": "It's cold outside. Put on your overcoat."
+    },
+    {
+     "zh": "她买了一件新大衣。",
+     "py": "Tā mǎi le yí jiàn xīn dàyī.",
+     "en": "She bought a new overcoat."
+    }
+   ]
+  },
+  {
+   "n": 200,
+   "hanzi": "得到",
+   "pinyin": "dédào",
+   "en": "to get; to obtain; to receive",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-27",
+   "examples": [
+    {
+     "zh": "他得到了老师的帮助。",
+     "py": "Tā dédào le lǎoshī de bāngzhù.",
+     "en": "He got help from the teacher."
+    },
+    {
+     "zh": "我终于得到了这个机会。",
+     "py": "Wǒ zhōngyú dédào le zhège jīhuì.",
+     "en": "I finally got this opportunity."
+    }
+   ]
+  }
+ ]
+}

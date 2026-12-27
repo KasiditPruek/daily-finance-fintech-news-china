@@ -1,0 +1,662 @@
+{
+  "date": "2026-12-27",
+  "category": "finance",
+  "title_zh": "财政部开会讨论工作，明年要花更多钱支持经济",
+  "title_en": "Finance Ministry meets to discuss its work: more spending next year to support the economy",
+  "paragraphs": [
+    {
+      "zh": "财政部在北京开了一次全国会议，时间是12月24日到25日。部长蓝佛安在会上总结了今年的工作，也介绍了2027年的计划。",
+      "en": "The Ministry of Finance held a national meeting in Beijing from December 24 to 25. At the meeting, Minister Lan Fo'an summed up this year's work and also explained the plan for 2027."
+    },
+    {
+      "zh": "财政就是国家怎么收钱和花钱。国家的收入主要来自税收，如果钱不够，还可以发行债券。花的钱比收的钱多出来的部分，就是财政赤字。今年计划的赤字是5.89万亿元，大约是GDP的4%。",
+      "en": "Public finance is how the state collects and spends money. The state's income comes mainly from taxes, and if there is not enough money, it can also issue bonds. The amount by which spending is greater than income is the fiscal deficit. This year's planned deficit is 5.89 trillion yuan, about 4% of GDP."
+    },
+    {
+      "zh": "会议提出，明年政府的支出会增加，而且要把钱用得更有效。明年一共有十个方面的重点工作，第一个是扩大内需，就是让国内的消费和投资多起来。以旧换新活动会继续，但是补贴的标准会调整。",
+      "en": "The meeting said that government spending will increase next year, and that the money must be used more effectively. There are ten priority areas of work next year. The first is to expand domestic demand, which means getting consumption and investment inside the country to grow. The trade-in programme will continue, but the subsidy standards will be adjusted."
+    },
+    {
+      "zh": "会议还谈到了老百姓的生活。明年，退休人员的基本养老金会适当提高，但是报道没有说具体提高多少。财政部还要求地方政府继续解决隐性债务的问题。",
+      "en": "The meeting also talked about ordinary people's lives. Next year, the basic pension for retired people will be raised by a suitable amount, but the report did not say exactly how much. The Ministry of Finance also asked local governments to keep working on the problem of hidden debt."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://m.21jingji.com/article/20261226/herald/b11c763e58efc8f809da9f5515683dc4.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "财政部",
+      "pinyin": "Cáizhèngbù",
+      "en": "Ministry of Finance",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "全国",
+      "pinyin": "quánguó",
+      "en": "nationwide; national",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "部长",
+      "pinyin": "bùzhǎng",
+      "en": "minister",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "蓝佛安",
+      "pinyin": "Lán Fó'ān",
+      "en": "Lan Fo'an (China's finance minister)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "财政",
+      "pinyin": "cáizhèng",
+      "en": "public finance; fiscal",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "税收",
+      "pinyin": "shuìshōu",
+      "en": "tax revenue; taxation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "发行",
+      "pinyin": "fāxíng",
+      "en": "to issue",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "债券",
+      "pinyin": "zhàiquàn",
+      "en": "bond",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "赤字",
+      "pinyin": "chìzì",
+      "en": "deficit",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "万亿",
+      "pinyin": "wànyì",
+      "en": "trillion",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "GDP",
+      "pinyin": "GDP",
+      "en": "gross domestic product",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "提出",
+      "pinyin": "tíchū",
+      "en": "to put forward; to raise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "en": "government",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支出",
+      "pinyin": "zhīchū",
+      "en": "spending; expenditure",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "有效",
+      "pinyin": "yǒuxiào",
+      "en": "effective; valid",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "扩大",
+      "pinyin": "kuòdà",
+      "en": "to expand",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "内需",
+      "pinyin": "nèixū",
+      "en": "domestic demand",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "国内",
+      "pinyin": "guónèi",
+      "en": "domestic; in the country",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "消费",
+      "pinyin": "xiāofèi",
+      "en": "to spend; consumption",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "en": "to invest; investment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "以旧换新",
+      "pinyin": "yǐ jiù huàn xīn",
+      "en": "to trade in old for new",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "补贴",
+      "pinyin": "bǔtiē",
+      "en": "allowance; subsidy",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "en": "to adjust; adjustment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "老百姓",
+      "pinyin": "lǎobǎixìng",
+      "en": "ordinary people",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "退休",
+      "pinyin": "tuìxiū",
+      "en": "to retire",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "人员",
+      "pinyin": "rényuán",
+      "en": "staff; personnel",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "基本",
+      "pinyin": "jīběn",
+      "en": "basic; basically",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "养老金",
+      "pinyin": "yǎnglǎojīn",
+      "en": "pension; pension fund",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "适当",
+      "pinyin": "shìdàng",
+      "en": "suitable; to a proper degree",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "en": "to report; news report",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "具体",
+      "pinyin": "jùtǐ",
+      "en": "specific; exact",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "要求",
+      "pinyin": "yāoqiú",
+      "en": "to require; to demand",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "地方政府",
+      "pinyin": "dìfāng zhèngfǔ",
+      "en": "local government",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "隐性债务",
+      "pinyin": "yǐnxìng zhàiwù",
+      "en": "hidden debt (local government debt not on the official books)",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "开会",
+      "py": "kāi huì",
+      "en": "to hold a meeting"
+    },
+    {
+      "w": "讨论",
+      "py": "tǎolùn",
+      "en": "to discuss"
+    },
+    {
+      "w": "工作",
+      "py": "gōngzuò",
+      "en": "work"
+    },
+    {
+      "w": "明年",
+      "py": "míngnián",
+      "en": "next year"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "will; to be going to; must"
+    },
+    {
+      "w": "花",
+      "py": "huā",
+      "en": "to spend"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "many; much; more"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "支持",
+      "py": "zhīchí",
+      "en": "to support"
+    },
+    {
+      "w": "经济",
+      "py": "jīngjì",
+      "en": "economy"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "北京",
+      "py": "Běijīng",
+      "en": "Beijing"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (a meeting); to open"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(particle: completed action or change)"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "次",
+      "py": "cì",
+      "en": "time (measure word)"
+    },
+    {
+      "w": "会议",
+      "py": "huìyì",
+      "en": "meeting"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; to reach; to arrive"
+    },
+    {
+      "w": "会上",
+      "py": "huì shang",
+      "en": "at the meeting"
+    },
+    {
+      "w": "总结",
+      "py": "zǒngjié",
+      "en": "to sum up"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(particle linking a description or owner to a noun)"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "介绍",
+      "py": "jièshào",
+      "en": "to introduce; to explain"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan; to plan"
+    },
+    {
+      "w": "就是",
+      "py": "jiùshì",
+      "en": "is exactly; means"
+    },
+    {
+      "w": "国家",
+      "py": "guójiā",
+      "en": "country; the state"
+    },
+    {
+      "w": "怎么",
+      "py": "zěnme",
+      "en": "how"
+    },
+    {
+      "w": "收",
+      "py": "shōu",
+      "en": "to collect; to receive"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "收入",
+      "py": "shōurù",
+      "en": "income"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "mainly"
+    },
+    {
+      "w": "来自",
+      "py": "láizì",
+      "en": "to come from"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "不够",
+      "py": "bú gòu",
+      "en": "not enough"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "出来",
+      "py": "chūlái",
+      "en": "(after a verb) out; extra"
+    },
+    {
+      "w": "部分",
+      "py": "bùfen",
+      "en": "part"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will; to be likely to"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to increase"
+    },
+    {
+      "w": "而且",
+      "py": "érqiě",
+      "en": "and also"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(particle placing the object before the verb)"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "得",
+      "py": "de",
+      "en": "(particle linking a verb and its description)"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "altogether"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "十",
+      "py": "shí",
+      "en": "ten"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "方面",
+      "py": "fāngmiàn",
+      "en": "aspect; area"
+    },
+    {
+      "w": "重点",
+      "py": "zhòngdiǎn",
+      "en": "key point; priority"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; to make"
+    },
+    {
+      "w": "起来",
+      "py": "qǐlái",
+      "en": "(after a word) begin to and keep going"
+    },
+    {
+      "w": "活动",
+      "py": "huódòng",
+      "en": "activity; programme"
+    },
+    {
+      "w": "继续",
+      "py": "jìxù",
+      "en": "to continue"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "标准",
+      "py": "biāozhǔn",
+      "en": "standard"
+    },
+    {
+      "w": "谈",
+      "py": "tán",
+      "en": "to talk"
+    },
+    {
+      "w": "生活",
+      "py": "shēnghuó",
+      "en": "life"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise; to rise"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not have; did not"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "多少",
+      "py": "duōshao",
+      "en": "how much"
+    },
+    {
+      "w": "解决",
+      "py": "jiějué",
+      "en": "to solve"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "财政",
+      "pinyin": "cáizhèng",
+      "pos": "noun",
+      "en": "public finance; fiscal",
+      "note": "Often used before another noun: 财政政策 (fiscal policy), 财政收入 (fiscal revenue), 财政支出 (fiscal spending).",
+      "examples": [
+        {
+          "zh": "今年上半年，这个城市的财政收入增加了3%。",
+          "py": "Jīnnián shàng bànnián, zhège chéngshì de cáizhèng shōurù zēngjiā le bǎi fēn zhī sān.",
+          "en": "In the first half of this year, this city's fiscal revenue rose by 3%."
+        },
+        {
+          "zh": "修这条路的钱来自地方财政。",
+          "py": "Xiū zhè tiáo lù de qián láizì dìfāng cáizhèng.",
+          "en": "The money for building this road comes from the local government budget."
+        },
+        {
+          "zh": "我每个月都会看财政部公布的数据，然后写一份报告。",
+          "py": "Wǒ měi ge yuè dōu huì kàn Cáizhèngbù gōngbù de shùjù, ránhòu xiě yí fèn bàogào.",
+          "en": "Every month I look at the data published by the Ministry of Finance and then write a report."
+        }
+      ]
+    },
+    {
+      "hanzi": "赤字",
+      "pinyin": "chìzì",
+      "pos": "noun",
+      "en": "deficit",
+      "note": "Common collocations: 财政赤字 (fiscal deficit), 贸易赤字 (trade deficit), 赤字率 (deficit ratio), 出现赤字 (to run a deficit).",
+      "examples": [
+        {
+          "zh": "去年，这个国家的贸易赤字比前年小。",
+          "py": "Qùnián, zhège guójiā de màoyì chìzì bǐ qiánnián xiǎo.",
+          "en": "Last year, this country's trade deficit was smaller than the year before."
+        },
+        {
+          "zh": "这个月我买了新电脑，家里出现了赤字。",
+          "py": "Zhège yuè wǒ mǎi le xīn diànnǎo, jiā li chūxiàn le chìzì.",
+          "en": "I bought a new computer this month, so our household budget went into deficit."
+        },
+        {
+          "zh": "经理让我用表格说明赤字是从哪个月开始的。",
+          "py": "Jīnglǐ ràng wǒ yòng biǎogé shuōmíng chìzì shì cóng nǎge yuè kāishǐ de.",
+          "en": "The manager asked me to use a table to show which month the deficit started."
+        }
+      ]
+    }
+  ]
+}
