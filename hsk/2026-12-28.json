@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-28",
+ "total": 840,
+ "words": [
+  {
+   "n": 201,
+   "hanzi": "得分",
+   "pinyin": "défēn",
+   "en": "to score; score",
+   "pos": "verb, noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "这次比赛他得分最高。",
+     "py": "Zhè cì bǐsài tā défēn zuì gāo.",
+     "en": "He had the highest score in this match."
+    },
+    {
+     "zh": "我们队又得分了。",
+     "py": "Wǒmen duì yòu défēn le.",
+     "en": "Our team scored again."
+    }
+   ]
+  },
+  {
+   "n": 202,
+   "hanzi": "的话",
+   "pinyin": "dehuà",
+   "en": "if (coming after a conditional clause)",
+   "pos": "particle",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "明天下雨的话，我就不去了。",
+     "py": "Míngtiān xià yǔ dehuà, wǒ jiù bú qù le.",
+     "en": "If it rains tomorrow, I won't go."
+    },
+    {
+     "zh": "你有时间的话，来我家玩儿吧。",
+     "py": "Nǐ yǒu shíjiān dehuà, lái wǒ jiā wánr ba.",
+     "en": "If you have time, come over to my place."
+    }
+   ]
+  },
+  {
+   "n": 203,
+   "hanzi": "电",
+   "pinyin": "diàn",
+   "en": "electric (bound form); electricity; lightning",
+   "pos": "noun, verb",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "今天家里没有电。",
+     "py": "Jīntiān jiā li méiyǒu diàn.",
+     "en": "There is no electricity at home today."
+    },
+    {
+     "zh": "手机快没电了。",
+     "py": "Shǒujī kuài méi diàn le.",
+     "en": "The phone is almost out of battery."
+    }
+   ]
+  },
+  {
+   "n": 204,
+   "hanzi": "电子书",
+   "pinyin": "diànzǐshū",
+   "en": "electronic book; e-book; e-book reader",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "我喜欢在手机上看电子书。",
+     "py": "Wǒ xǐhuan zài shǒujī shang kàn diànzǐshū.",
+     "en": "I like reading e-books on my phone."
+    },
+    {
+     "zh": "电子书比纸书便宜。",
+     "py": "Diànzǐshū bǐ zhǐshū piányi.",
+     "en": "E-books are cheaper than paper books."
+    }
+   ]
+  },
+  {
+   "n": 205,
+   "hanzi": "东北",
+   "pinyin": "dōngběi",
+   "en": "northeast",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "他是东北人。",
+     "py": "Tā shì Dōngběi rén.",
+     "en": "He is from the Northeast."
+    },
+    {
+     "zh": "中国东北的冬天非常冷。",
+     "py": "Zhōngguó Dōngběi de dōngtiān fēicháng lěng.",
+     "en": "Winters in Northeast China are extremely cold."
+    }
+   ]
+  },
+  {
+   "n": 206,
+   "hanzi": "东方",
+   "pinyin": "dōngfāng",
+   "en": "east; the East; the Orient",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "太阳从东方出来。",
+     "py": "Tàiyáng cóng dōngfāng chūlái.",
+     "en": "The sun comes up in the east."
+    },
+    {
+     "zh": "很多西方人对东方文化感兴趣。",
+     "py": "Hěn duō xīfāng rén duì dōngfāng wénhuà gǎn xìngqù.",
+     "en": "Many Westerners are interested in Eastern culture."
+    }
+   ]
+  },
+  {
+   "n": 207,
+   "hanzi": "东南",
+   "pinyin": "dōngnán",
+   "en": "southeast",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "我家在城市的东南边。",
+     "py": "Wǒ jiā zài chéngshì de dōngnánbian.",
+     "en": "My home is in the southeast of the city."
+    },
+    {
+     "zh": "这个城市在中国的东南部。",
+     "py": "Zhège chéngshì zài Zhōngguó de dōngnánbù.",
+     "en": "This city is in the southeast of China."
+    }
+   ]
+  },
+  {
+   "n": 208,
+   "hanzi": "冬天",
+   "pinyin": "dōngtiān",
+   "en": "winter",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "这儿的冬天很冷。",
+     "py": "Zhèr de dōngtiān hěn lěng.",
+     "en": "Winters here are cold."
+    },
+    {
+     "zh": "冬天我喜欢在家看书。",
+     "py": "Dōngtiān wǒ xǐhuan zài jiā kàn shū.",
+     "en": "In winter I like to read at home."
+    }
+   ]
+  },
+  {
+   "n": 209,
+   "hanzi": "懂得",
+   "pinyin": "dǒngde",
+   "en": "to understand; to know; to comprehend",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "他懂得怎么照顾自己。",
+     "py": "Tā dǒngde zěnme zhàogù zìjǐ.",
+     "en": "He knows how to take care of himself."
+    },
+    {
+     "zh": "孩子长大了，懂得关心别人了。",
+     "py": "Háizi zhǎngdà le, dǒngde guānxīn biérén le.",
+     "en": "The child has grown up and now knows to care about others."
+    }
+   ]
+  },
+  {
+   "n": 210,
+   "hanzi": "动物园",
+   "pinyin": "dòngwùyuán",
+   "en": "zoo",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "星期天我带孩子去动物园。",
+     "py": "Xīngqītiān wǒ dài háizi qù dòngwùyuán.",
+     "en": "On Sunday I'm taking the children to the zoo."
+    },
+    {
+     "zh": "动物园里有很多动物。",
+     "py": "Dòngwùyuán li yǒu hěn duō dòngwù.",
+     "en": "There are many animals in the zoo."
+    }
+   ]
+  },
+  {
+   "n": 211,
+   "hanzi": "短裤",
+   "pinyin": "duǎnkù",
+   "en": "short pants; shorts",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "夏天他总是穿短裤。",
+     "py": "Xiàtiān tā zǒngshì chuān duǎnkù.",
+     "en": "He always wears shorts in summer."
+    },
+    {
+     "zh": "我想买一条短裤。",
+     "py": "Wǒ xiǎng mǎi yì tiáo duǎnkù.",
+     "en": "I want to buy a pair of shorts."
+    }
+   ]
+  },
+  {
+   "n": 212,
+   "hanzi": "耳机",
+   "pinyin": "ěrjī",
+   "en": "headphones; earphones; telephone receiver",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "我的耳机坏了。",
+     "py": "Wǒ de ěrjī huài le.",
+     "en": "My headphones are broken."
+    },
+    {
+     "zh": "他戴着耳机听音乐。",
+     "py": "Tā dàizhe ěrjī tīng yīnyuè.",
+     "en": "He is listening to music with headphones on."
+    }
+   ]
+  },
+  {
+   "n": 213,
+   "hanzi": "方便面",
+   "pinyin": "fāngbiànmiàn",
+   "en": "instant noodles",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "我中午吃的是方便面。",
+     "py": "Wǒ zhōngwǔ chī de shì fāngbiànmiàn.",
+     "en": "I had instant noodles for lunch."
+    },
+    {
+     "zh": "常吃方便面对身体不好。",
+     "py": "Cháng chī fāngbiànmiàn duì shēntǐ bù hǎo.",
+     "en": "Eating instant noodles often is bad for your health."
+    }
+   ]
+  },
+  {
+   "n": 214,
+   "hanzi": "房子",
+   "pinyin": "fángzi",
+   "en": "house; apartment; building (single- or two-story)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "他们买了一个新房子。",
+     "py": "Tāmen mǎi le yí ge xīn fángzi.",
+     "en": "They bought a new house."
+    },
+    {
+     "zh": "这个房子离地铁站很近。",
+     "py": "Zhège fángzi lí dìtiězhàn hěn jìn.",
+     "en": "This house is close to the metro station."
+    }
+   ]
+  },
+  {
+   "n": 215,
+   "hanzi": "放假",
+   "pinyin": "fàngjià",
+   "en": "to have a holiday or vacation",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "我们明天开始放假。",
+     "py": "Wǒmen míngtiān kāishǐ fàngjià.",
+     "en": "Our holiday starts tomorrow."
+    },
+    {
+     "zh": "放假的时候你打算去哪儿？",
+     "py": "Fàngjià de shíhou nǐ dǎsuàn qù nǎr?",
+     "en": "Where do you plan to go during the holiday?"
+    }
+   ]
+  },
+  {
+   "n": 216,
+   "hanzi": "放学",
+   "pinyin": "fàngxué",
+   "en": "to dismiss students at the end of the school day",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "孩子们下午四点放学。",
+     "py": "Háizimen xiàwǔ sì diǎn fàngxué.",
+     "en": "The children finish school at four in the afternoon."
+    },
+    {
+     "zh": "放学以后我去打篮球。",
+     "py": "Fàngxué yǐhòu wǒ qù dǎ lánqiú.",
+     "en": "After school I go to play basketball."
+    }
+   ]
+  },
+  {
+   "n": 217,
+   "hanzi": "分开",
+   "pinyin": "fēnkāi",
+   "en": "to separate; to part",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "他们已经分开三年了。",
+     "py": "Tāmen yǐjīng fēnkāi sān nián le.",
+     "en": "They have been apart for three years."
+    },
+    {
+     "zh": "请把这两个东西分开放。",
+     "py": "Qǐng bǎ zhè liǎng ge dōngxi fēnkāi fàng.",
+     "en": "Please put these two things in separate places."
+    }
+   ]
+  },
+  {
+   "n": 218,
+   "hanzi": "风",
+   "pinyin": "fēng",
+   "en": "wind",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "今天的风很大。",
+     "py": "Jīntiān de fēng hěn dà.",
+     "en": "The wind is strong today."
+    },
+    {
+     "zh": "外面刮风了。",
+     "py": "Wàimiàn guā fēng le.",
+     "en": "It's windy outside."
+    }
+   ]
+  },
+  {
+   "n": 219,
+   "hanzi": "封",
+   "pinyin": "fēng",
+   "en": "(measure word for letters); to seal",
+   "pos": "measure, verb",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "我给他写了一封信。",
+     "py": "Wǒ gěi tā xiě le yì fēng xìn.",
+     "en": "I wrote him a letter."
+    },
+    {
+     "zh": "我今天收到了三封邮件。",
+     "py": "Wǒ jīntiān shōudào le sān fēng yóujiàn.",
+     "en": "I received three emails today."
+    }
+   ]
+  },
+  {
+   "n": 220,
+   "hanzi": "夫妻",
+   "pinyin": "fūqī",
+   "en": "husband and wife; married couple",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-28",
+   "examples": [
+    {
+     "zh": "他们夫妻都是医生。",
+     "py": "Tāmen fūqī dōu shì yīshēng.",
+     "en": "The husband and wife are both doctors."
+    },
+    {
+     "zh": "这对夫妻结婚十年了。",
+     "py": "Zhè duì fūqī jiéhūn shí nián le.",
+     "en": "This couple has been married for ten years."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,613 @@
+{
+  "date": "2026-12-28",
+  "category": "business",
+  "title_zh": "比亚迪给300多万车主升级辅助驾驶，以后也不收钱",
+  "title_en": "BYD upgrades driver assistance for more than 3 million car owners, and will not charge for it later either",
+  "paragraphs": [
+    {
+      "zh": "12月27日晚上，比亚迪在合肥开了一场发布会，介绍了“天神之眼C”的新功能“城市领航”。天神之眼是比亚迪的辅助驾驶系统。公司承诺，C版的软件和功能终身免费。",
+      "en": "On the evening of December 27, BYD held a launch event in Hefei and introduced \"City Navigation\", a new function of \"God's Eye C\". God's Eye is BYD's driver-assistance system. The company promised that the software and functions of version C will be free for life."
+    },
+    {
+      "zh": "有了这个功能，汽车在城市里可以自己过路口、换车道，看到行人也会让路。它靠摄像头看路，不用激光雷达。不过，这还是L2级辅助驾驶，司机的手不能离开方向盘。",
+      "en": "With this function, the car can go through junctions and change lanes in the city by itself, and it gives way when it sees pedestrians. It relies on cameras to see the road and does not use lidar. However, this is still Level 2 driver assistance, and the driver's hands cannot leave the steering wheel."
+    },
+    {
+      "zh": "车主会分三批收到更新。第一批有5款车，12月27日已经开始了。第二批有13款车，时间是2027年1月底。最后一批有16款车，要等到2月底。比亚迪说，公司以前没有做过这么大规模的更新。",
+      "en": "Car owners will receive the update in three batches. The first batch has 5 models and already started on December 27. The second batch has 13 models, and the time is the end of January 2027. The last batch has 16 models and has to wait until the end of February. BYD said the company has never done an update on such a large scale before."
+    },
+    {
+      "zh": "这种更新叫OTA，也就是通过网络给汽车换上新软件，车主不用去店里。从2027年第二季度开始，天神之眼A和B也会有新功能。",
+      "en": "This kind of update is called OTA. It means putting new software in the car through the internet, so owners do not need to go to a shop. From the second quarter of 2027, God's Eye A and B will also get new functions."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103508559.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "比亚迪",
+      "pinyin": "Bǐyàdí",
+      "en": "BYD (Chinese carmaker)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "车主",
+      "pinyin": "chēzhǔ",
+      "en": "car owner",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "升级",
+      "pinyin": "shēngjí",
+      "en": "to upgrade",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "级",
+      "pinyin": "jí",
+      "en": "level",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "辅助驾驶",
+      "pinyin": "fǔzhù jiàshǐ",
+      "en": "driver assistance; assisted driving",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "合肥",
+      "pinyin": "Héféi",
+      "en": "Hefei (capital of Anhui province)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发布会",
+      "pinyin": "fābùhuì",
+      "en": "launch event; press conference",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "天神之眼",
+      "pinyin": "Tiānshén zhī Yǎn",
+      "en": "God's Eye (BYD's driver-assistance system)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "功能",
+      "pinyin": "gōngnéng",
+      "en": "function; feature",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "领航",
+      "pinyin": "lǐngháng",
+      "en": "to navigate; to pilot",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "承诺",
+      "pinyin": "chéngnuò",
+      "en": "to promise; commitment",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "版",
+      "pinyin": "bǎn",
+      "en": "version; edition",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "软件",
+      "pinyin": "ruǎnjiàn",
+      "en": "software",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "终身",
+      "pinyin": "zhōngshēn",
+      "en": "lifelong; for life",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "路口",
+      "pinyin": "lùkǒu",
+      "en": "junction; crossing",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "车道",
+      "pinyin": "chēdào",
+      "en": "lane (on a road)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "行人",
+      "pinyin": "xíngrén",
+      "en": "pedestrian",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "让路",
+      "pinyin": "ràng lù",
+      "en": "to give way",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "靠",
+      "pinyin": "kào",
+      "en": "to rely on",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "摄像头",
+      "pinyin": "shèxiàngtóu",
+      "en": "camera (small digital camera)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "激光雷达",
+      "pinyin": "jīguāng léidá",
+      "en": "lidar (laser radar)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "方向盘",
+      "pinyin": "fāngxiàngpán",
+      "en": "steering wheel",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "批",
+      "pinyin": "pī",
+      "en": "batch; group (measure word)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "更新",
+      "pinyin": "gēngxīn",
+      "en": "update; to update",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "款",
+      "pinyin": "kuǎn",
+      "en": "model; style (measure word)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "规模",
+      "pinyin": "guīmó",
+      "en": "scale; size",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "也就是",
+      "pinyin": "yě jiù shì",
+      "en": "that is; in other words",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "网络",
+      "pinyin": "wǎngluò",
+      "en": "network; the internet",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "en": "quarter (of a year)",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "for; to"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more than"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "later; afterwards"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "不收钱",
+      "py": "bù shōu qián",
+      "en": "not to charge money"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to hold (an event)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "一场",
+      "py": "yì chǎng",
+      "en": "one (event)"
+    },
+    {
+      "w": "介绍",
+      "py": "jièshào",
+      "en": "to introduce"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "城市",
+      "py": "chéngshì",
+      "en": "city"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "免费",
+      "py": "miǎnfèi",
+      "en": "free of charge"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "汽车",
+      "py": "qìchē",
+      "en": "car"
+    },
+    {
+      "w": "里",
+      "py": "li",
+      "en": "in"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "by itself"
+    },
+    {
+      "w": "过",
+      "py": "guò",
+      "en": "to pass; to go through"
+    },
+    {
+      "w": "换",
+      "py": "huàn",
+      "en": "to change"
+    },
+    {
+      "w": "看到",
+      "py": "kàn dào",
+      "en": "to see"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "看",
+      "py": "kàn",
+      "en": "to look at"
+    },
+    {
+      "w": "路",
+      "py": "lù",
+      "en": "road"
+    },
+    {
+      "w": "不用",
+      "py": "búyòng",
+      "en": "not to use; no need to"
+    },
+    {
+      "w": "不过",
+      "py": "búguò",
+      "en": "however"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "还是",
+      "py": "háishi",
+      "en": "still"
+    },
+    {
+      "w": "司机",
+      "py": "sījī",
+      "en": "driver"
+    },
+    {
+      "w": "手",
+      "py": "shǒu",
+      "en": "hand"
+    },
+    {
+      "w": "不能",
+      "py": "bù néng",
+      "en": "cannot"
+    },
+    {
+      "w": "离开",
+      "py": "líkāi",
+      "en": "to leave"
+    },
+    {
+      "w": "分",
+      "py": "fēn",
+      "en": "to divide into"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "收到",
+      "py": "shōudào",
+      "en": "to receive"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "车",
+      "py": "chē",
+      "en": "car"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "第二",
+      "py": "dì-èr",
+      "en": "second"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "底",
+      "py": "dǐ",
+      "en": "end (of a month or year)"
+    },
+    {
+      "w": "最后",
+      "py": "zuìhòu",
+      "en": "last"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to have to"
+    },
+    {
+      "w": "等到",
+      "py": "děng dào",
+      "en": "to wait until"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "have not"
+    },
+    {
+      "w": "做过",
+      "py": "zuò guo",
+      "en": "to have done"
+    },
+    {
+      "w": "这么",
+      "py": "zhème",
+      "en": "so; such"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "这种",
+      "py": "zhè zhǒng",
+      "en": "this kind of"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to be called"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "through; by means of"
+    },
+    {
+      "w": "换上",
+      "py": "huàn shàng",
+      "en": "to replace with"
+    },
+    {
+      "w": "去",
+      "py": "qù",
+      "en": "to go"
+    },
+    {
+      "w": "店",
+      "py": "diàn",
+      "en": "shop"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "升级",
+      "pinyin": "shēngjí",
+      "pos": "verb / noun",
+      "en": "to upgrade; upgrade",
+      "note": "Used for software, products, services and whole industries. Common collocations: 系统升级 (system upgrade), 产品升级 (product upgrade), 免费升级 (free upgrade), 消费升级 (consumers buying better things).",
+      "examples": [
+        {
+          "zh": "这家空调公司花了两亿元升级自己的工厂。",
+          "py": "Zhè jiā kōngtiáo gōngsī huā le liǎng yì yuán shēngjí zìjǐ de gōngchǎng.",
+          "en": "This air-conditioner company spent 200 million yuan upgrading its factory."
+        },
+        {
+          "zh": "我的手机昨天晚上升级了，现在速度更快。",
+          "py": "Wǒ de shǒujī zuótiān wǎnshang shēngjí le, xiànzài sùdù gèng kuài.",
+          "en": "My phone upgraded last night, and now it is faster."
+        },
+        {
+          "zh": "系统升级以后，每天打开App的人多了10%。",
+          "py": "Xìtǒng shēngjí yǐhòu, měi tiān dǎkāi App de rén duō le bǎi fēn zhī shí.",
+          "en": "After the system upgrade, 10% more people opened the app every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "辅助驾驶",
+      "pinyin": "fǔzhù jiàshǐ",
+      "pos": "noun phrase",
+      "en": "driver assistance; assisted driving",
+      "note": "辅助 (to assist) + 驾驶 (to drive). The person is still responsible for driving, unlike 自动驾驶 (autonomous driving). Common collocations: 辅助驾驶系统 (system), 辅助驾驶功能 (function), 打开辅助驾驶 (turn it on).",
+      "examples": [
+        {
+          "zh": "现在很多便宜的新车也有辅助驾驶功能。",
+          "py": "Xiànzài hěn duō piányi de xīn chē yě yǒu fǔzhù jiàshǐ gōngnéng.",
+          "en": "Many cheap new cars now have driver-assistance functions too."
+        },
+        {
+          "zh": "爸爸不相信辅助驾驶，他喜欢自己开。",
+          "py": "Bàba bù xiāngxìn fǔzhù jiàshǐ, tā xǐhuan zìjǐ kāi.",
+          "en": "Dad does not trust driver assistance. He likes to drive himself."
+        },
+        {
+          "zh": "这份报告比较了五家公司的辅助驾驶系统。",
+          "py": "Zhè fèn bàogào bǐjiào le wǔ jiā gōngsī de fǔzhù jiàshǐ xìtǒng.",
+          "en": "This report compares the driver-assistance systems of five companies."
+        }
+      ]
+    }
+  ]
+}

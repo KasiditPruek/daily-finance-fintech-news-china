@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-28",
+  "category": "finance",
+  "title_zh": "今年前11个月，中国工业企业赚的钱多了14.8%",
+  "title_en": "Chinese industrial companies earned 14.8% more in the first 11 months of this year",
+  "paragraphs": [
+    {
+      "zh": "12月27日，国家统计局公布了一组新数据。今年前11个月，全国规模以上工业企业一共赚了大约7.45万亿元，比去年同期多14.8%。",
+      "en": "On December 27, the National Bureau of Statistics published a new set of data. In the first 11 months of this year, China's industrial enterprises above the designated size earned about 7.45 trillion yuan in total, 14.8% more than in the same period last year."
+    },
+    {
+      "zh": "如果只看11月，利润比去年11月多了4.9%。10月的这个数字是20.1%，所以11月利润增长的速度比10月慢。",
+      "en": "Looking only at November, profits were 4.9% higher than in November last year. In October this number was 20.1%, so profits grew more slowly in November than in October."
+    },
+    {
+      "zh": "不同行业的情况很不一样。生产电脑、手机等电子设备的企业，利润是去年的两倍多。煤炭行业的利润也多了61%。但是，汽车制造业的利润少了28.5%，电力和热力企业的利润也少了21.7%。",
+      "en": "The situation was very different from industry to industry. Companies that make electronic equipment such as computers and phones earned more than twice as much as last year. Profits in the coal industry also rose by 61%. However, profits in car manufacturing fell by 28.5%, and profits of electricity and heating companies also fell by 21.7%."
+    },
+    {
+      "zh": "前11个月，这些企业的营业收入增加了6.6%。平均每100元收入里，有5.68元是利润。“规模以上”说的是比较大的企业，它们一年的主要业务收入至少有2000万元。",
+      "en": "In the first 11 months, the operating revenue of these companies increased by 6.6%. On average, 5.68 yuan of every 100 yuan of revenue was profit. \"Above the designated size\" refers to larger companies, whose main business revenue is at least 20 million yuan a year."
+    }
+  ],
+  "source": {
+    "name": "国家统计局",
+    "name_en": "National Bureau of Statistics of China",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "工业",
+      "pinyin": "gōngyè",
+      "en": "industry (making and producing goods)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "国家统计局",
+      "pinyin": "Guójiā Tǒngjìjú",
+      "en": "National Bureau of Statistics (NBS)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to publish; to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "组",
+      "pinyin": "zǔ",
+      "en": "set; group (measure word)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "全国",
+      "pinyin": "quánguó",
+      "en": "the whole country",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "规模以上",
+      "pinyin": "guīmó yǐshàng",
+      "en": "above the designated size (statistics term for larger companies)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "万亿元",
+      "pinyin": "wànyì yuán",
+      "en": "trillion yuan",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "en": "the same period",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "利润",
+      "pinyin": "lìrùn",
+      "en": "profit",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "增长",
+      "pinyin": "zēngzhǎng",
+      "en": "to grow; growth",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "en": "industry; line of business",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "生产",
+      "pinyin": "shēngchǎn",
+      "en": "to produce; to make",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "电子",
+      "pinyin": "diànzǐ",
+      "en": "electronic",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "设备",
+      "pinyin": "shèbèi",
+      "en": "equipment",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "煤炭",
+      "pinyin": "méitàn",
+      "en": "coal",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "制造业",
+      "pinyin": "zhìzàoyè",
+      "en": "manufacturing industry",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "电力",
+      "pinyin": "diànlì",
+      "en": "electric power",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "热力",
+      "pinyin": "rèlì",
+      "en": "heating power; heat",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "营业收入",
+      "pinyin": "yíngyè shōurù",
+      "en": "operating revenue",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "平均",
+      "pinyin": "píngjūn",
+      "en": "average; on average",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "en": "main",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; business activity",
+      "hsk": "HSK 6"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "前",
+      "py": "qián",
+      "en": "first (before a number)"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "赚",
+      "py": "zhuàn",
+      "en": "to earn"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; over"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "看",
+      "py": "kàn",
+      "en": "to look at"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "number"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "所以",
+      "py": "suǒyǐ",
+      "en": "so"
+    },
+    {
+      "w": "速度",
+      "py": "sùdù",
+      "en": "speed"
+    },
+    {
+      "w": "慢",
+      "py": "màn",
+      "en": "slow"
+    },
+    {
+      "w": "不同",
+      "py": "bùtóng",
+      "en": "different"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "不一样",
+      "py": "bù yíyàng",
+      "en": "not the same"
+    },
+    {
+      "w": "电脑",
+      "py": "diànnǎo",
+      "en": "computer"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on"
+    },
+    {
+      "w": "两倍",
+      "py": "liǎng bèi",
+      "en": "two times; twice"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "汽车",
+      "py": "qìchē",
+      "en": "car"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "less; fewer"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to increase"
+    },
+    {
+      "w": "每",
+      "py": "měi",
+      "en": "every"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan"
+    },
+    {
+      "w": "收入",
+      "py": "shōurù",
+      "en": "income; revenue"
+    },
+    {
+      "w": "里",
+      "py": "li",
+      "en": "in"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "说的是",
+      "py": "shuō de shì",
+      "en": "refers to"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "relatively"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they (things)"
+    },
+    {
+      "w": "一年",
+      "py": "yì nián",
+      "en": "one year"
+    },
+    {
+      "w": "至少",
+      "py": "zhìshǎo",
+      "en": "at least"
+    },
+    {
+      "w": "万元",
+      "py": "wàn yuán",
+      "en": "ten thousand yuan"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "营业收入",
+      "pinyin": "yíngyè shōurù",
+      "pos": "noun phrase",
+      "en": "operating revenue; income from business",
+      "note": "The money a company takes in before costs; often shortened to 营收. Common collocations: 营业收入增长 (revenue grows), 年营业收入 (yearly revenue), 营业收入下降 (revenue falls).",
+      "examples": [
+        {
+          "zh": "这家手机公司去年的营业收入增长了10%。",
+          "py": "Zhè jiā shǒujī gōngsī qùnián de yíngyè shōurù zēngzhǎng le bǎi fēn zhī shí.",
+          "en": "This phone company's operating revenue grew by 10% last year."
+        },
+        {
+          "zh": "我朋友开了一家咖啡店，每个月的营业收入有5万元。",
+          "py": "Wǒ péngyou kāi le yì jiā kāfēidiàn, měi ge yuè de yíngyè shōurù yǒu wǔ wàn yuán.",
+          "en": "My friend runs a coffee shop with a revenue of 50,000 yuan a month."
+        },
+        {
+          "zh": "请把每个城市的营业收入放在这张表格里。",
+          "py": "Qǐng bǎ měi ge chéngshì de yíngyè shōurù fàng zài zhè zhāng biǎogé li.",
+          "en": "Please put the operating revenue of each city in this table."
+        }
+      ]
+    },
+    {
+      "hanzi": "制造业",
+      "pinyin": "zhìzàoyè",
+      "pos": "noun",
+      "en": "manufacturing industry",
+      "note": "制造 (to make) + 业 (industry). Common collocations: 汽车制造业 (car manufacturing), 制造业企业 (manufacturing company), 高端制造业 (high-end manufacturing).",
+      "examples": [
+        {
+          "zh": "银行今年给制造业提供了更多贷款。",
+          "py": "Yínháng jīnnián gěi zhìzàoyè tígōng le gèng duō dàikuǎn.",
+          "en": "Banks have provided more loans to manufacturing this year."
+        },
+        {
+          "zh": "我哥哥在制造业工作，他们工厂做空调。",
+          "py": "Wǒ gēge zài zhìzàoyè gōngzuò, tāmen gōngchǎng zuò kōngtiáo.",
+          "en": "My older brother works in manufacturing. His factory makes air conditioners."
+        },
+        {
+          "zh": "我们比较了制造业客户和餐厅客户的付款习惯。",
+          "py": "Wǒmen bǐjiào le zhìzàoyè kèhù hé cāntīng kèhù de fùkuǎn xíguàn.",
+          "en": "We compared the payment habits of manufacturing customers and restaurant customers."
+        }
+      ]
+    }
+  ]
+}
