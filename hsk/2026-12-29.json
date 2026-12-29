@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-29",
+ "total": 840,
+ "words": [
+  {
+   "n": 221,
+   "hanzi": "服务",
+   "pinyin": "fúwù",
+   "en": "to serve; service",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "这家饭馆的服务很好。",
+     "py": "Zhè jiā fànguǎn de fúwù hěn hǎo.",
+     "en": "The service at this restaurant is very good."
+    },
+    {
+     "zh": "我们为客人服务。",
+     "py": "Wǒmen wèi kèrén fúwù.",
+     "en": "We serve the guests."
+    }
+   ]
+  },
+  {
+   "n": 222,
+   "hanzi": "该",
+   "pinyin": "gāi",
+   "en": "to be one's turn; should",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "该你了。",
+     "py": "Gāi nǐ le.",
+     "en": "It's your turn."
+    },
+    {
+     "zh": "现在该我们回答问题了。",
+     "py": "Xiànzài gāi wǒmen huídá wèntí le.",
+     "en": "Now it's our turn to answer questions."
+    }
+   ]
+  },
+  {
+   "n": 223,
+   "hanzi": "感到",
+   "pinyin": "gǎndào",
+   "en": "to feel; to sense; to perceive",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "我感到很高兴。",
+     "py": "Wǒ gǎndào hěn gāoxìng.",
+     "en": "I feel very happy."
+    },
+    {
+     "zh": "他感到有点儿累。",
+     "py": "Tā gǎndào yǒudiǎnr lèi.",
+     "en": "He feels a little tired."
+    }
+   ]
+  },
+  {
+   "n": 224,
+   "hanzi": "刚刚",
+   "pinyin": "gānggāng",
+   "en": "just recently; just a moment ago",
+   "pos": "adv",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "他刚刚离开。",
+     "py": "Tā gānggāng líkāi.",
+     "en": "He just left."
+    },
+    {
+     "zh": "我刚刚吃完饭。",
+     "py": "Wǒ gānggāng chī wán fàn.",
+     "en": "I just finished eating."
+    }
+   ]
+  },
+  {
+   "n": 225,
+   "hanzi": "高铁",
+   "pinyin": "gāotiě",
+   "en": "high speed rail",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "我坐高铁去上海。",
+     "py": "Wǒ zuò gāotiě qù Shànghǎi.",
+     "en": "I'm taking the high-speed train to Shanghai."
+    },
+    {
+     "zh": "高铁比火车快多了。",
+     "py": "Gāotiě bǐ huǒchē kuài duō le.",
+     "en": "High-speed rail is much faster than ordinary trains."
+    }
+   ]
+  },
+  {
+   "n": 226,
+   "hanzi": "工作日",
+   "pinyin": "gōngzuòrì",
+   "en": "workday; working day; weekday",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "工作日路上车很多。",
+     "py": "Gōngzuòrì lùshang chē hěn duō.",
+     "en": "There are many cars on the road on workdays."
+    },
+    {
+     "zh": "银行工作日才开门。",
+     "py": "Yínháng gōngzuòrì cái kāimén.",
+     "en": "The bank is only open on workdays."
+    }
+   ]
+  },
+  {
+   "n": 227,
+   "hanzi": "刮",
+   "pinyin": "guā",
+   "en": "to scrape; to blow; to shave",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "今天刮大风。",
+     "py": "Jīntiān guā dàfēng.",
+     "en": "It's very windy today."
+    },
+    {
+     "zh": "他每天早上刮胡子。",
+     "py": "Tā měi tiān zǎoshang guā húzi.",
+     "en": "He shaves every morning."
+    }
+   ]
+  },
+  {
+   "n": 228,
+   "hanzi": "关机",
+   "pinyin": "guānjī",
+   "en": "to turn off (a device)",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "上飞机后请关机。",
+     "py": "Shàng fēijī hòu qǐng guānjī.",
+     "en": "Please turn off your phone after boarding the plane."
+    },
+    {
+     "zh": "他的手机关机了。",
+     "py": "Tā de shǒujī guānjī le.",
+     "en": "His phone is turned off."
+    }
+   ]
+  },
+  {
+   "n": 229,
+   "hanzi": "关注",
+   "pinyin": "guānzhù",
+   "en": "to pay attention to; to follow sth closely; to follow (on social media)",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "大家都很关注这件事。",
+     "py": "Dàjiā dōu hěn guānzhù zhè jiàn shì.",
+     "en": "Everyone is following this matter closely."
+    },
+    {
+     "zh": "谢谢你的关注。",
+     "py": "Xièxie nǐ de guānzhù.",
+     "en": "Thank you for your attention."
+    }
+   ]
+  },
+  {
+   "n": 230,
+   "hanzi": "过节",
+   "pinyin": "guòjié",
+   "en": "to celebrate a festival",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "过节的时候我们全家一起吃饭。",
+     "py": "Guòjié de shíhou wǒmen quánjiā yìqǐ chīfàn.",
+     "en": "Our whole family eats together during festivals."
+    },
+    {
+     "zh": "明天过节，商店里人很多。",
+     "py": "Míngtiān guòjié, shāngdiàn li rén hěn duō.",
+     "en": "Tomorrow is a festival, so there are many people in the shops."
+    }
+   ]
+  },
+  {
+   "n": 231,
+   "hanzi": "海",
+   "pinyin": "hǎi",
+   "en": "sea; ocean",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "我想去看海。",
+     "py": "Wǒ xiǎng qù kàn hǎi.",
+     "en": "I want to go and see the sea."
+    },
+    {
+     "zh": "我们在海里游泳。",
+     "py": "Wǒmen zài hǎi li yóuyǒng.",
+     "en": "We swim in the sea."
+    }
+   ]
+  },
+  {
+   "n": 232,
+   "hanzi": "好多",
+   "pinyin": "hǎoduō",
+   "en": "many; quite a lot; much better",
+   "pos": "num",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "我有好多话想对你说。",
+     "py": "Wǒ yǒu hǎoduō huà xiǎng duì nǐ shuō.",
+     "en": "I have a lot I want to say to you."
+    },
+    {
+     "zh": "公园里有好多人。",
+     "py": "Gōngyuán li yǒu hǎoduō rén.",
+     "en": "There are a lot of people in the park."
+    }
+   ]
+  },
+  {
+   "n": 233,
+   "hanzi": "好久",
+   "pinyin": "hǎojiǔ",
+   "en": "quite a while",
+   "pos": "adj",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "我好久没看电影了。",
+     "py": "Wǒ hǎojiǔ méi kàn diànyǐng le.",
+     "en": "I haven't seen a film for a long time."
+    },
+    {
+     "zh": "我们好久没见面了。",
+     "py": "Wǒmen hǎojiǔ méi jiànmiàn le.",
+     "en": "We haven't met for a long time."
+    }
+   ]
+  },
+  {
+   "n": 234,
+   "hanzi": "河",
+   "pinyin": "hé",
+   "en": "river",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "我家旁边有一条河。",
+     "py": "Wǒ jiā pángbiān yǒu yì tiáo hé.",
+     "en": "There is a river beside my home."
+    },
+    {
+     "zh": "河里有很多鱼。",
+     "py": "Hé li yǒu hěn duō yú.",
+     "en": "There are many fish in the river."
+    }
+   ]
+  },
+  {
+   "n": 235,
+   "hanzi": "红绿灯",
+   "pinyin": "hóng-lǜdēng",
+   "en": "traffic light; traffic signal",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "前面的红绿灯往左走。",
+     "py": "Qiánmiàn de hóng-lǜdēng wǎng zuǒ zǒu.",
+     "en": "Turn left at the traffic light ahead."
+    },
+    {
+     "zh": "过马路要看红绿灯。",
+     "py": "Guò mǎlù yào kàn hóng-lǜdēng.",
+     "en": "Watch the traffic lights when you cross the road."
+    }
+   ]
+  },
+  {
+   "n": 236,
+   "hanzi": "后年",
+   "pinyin": "hòunián",
+   "en": "the year after next",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "我后年大学毕业。",
+     "py": "Wǒ hòunián dàxué bìyè.",
+     "en": "I will graduate from university the year after next."
+    },
+    {
+     "zh": "他们打算后年结婚。",
+     "py": "Tāmen dǎsuàn hòunián jiéhūn.",
+     "en": "They plan to get married the year after next."
+    }
+   ]
+  },
+  {
+   "n": 237,
+   "hanzi": "后天",
+   "pinyin": "hòutiān",
+   "en": "the day after tomorrow",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "后天是我的生日。",
+     "py": "Hòutiān shì wǒ de shēngrì.",
+     "en": "The day after tomorrow is my birthday."
+    },
+    {
+     "zh": "我后天回国。",
+     "py": "Wǒ hòutiān huí guó.",
+     "en": "I'm going back to my country the day after tomorrow."
+    }
+   ]
+  },
+  {
+   "n": 238,
+   "hanzi": "花园",
+   "pinyin": "huāyuán",
+   "en": "garden",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "他家有一个小花园。",
+     "py": "Tā jiā yǒu yí gè xiǎo huāyuán.",
+     "en": "His home has a small garden."
+    },
+    {
+     "zh": "我们在花园里喝茶。",
+     "py": "Wǒmen zài huāyuán li hē chá.",
+     "en": "We drink tea in the garden."
+    }
+   ]
+  },
+  {
+   "n": 239,
+   "hanzi": "画家",
+   "pinyin": "huàjiā",
+   "en": "painter",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "他是一位有名的画家。",
+     "py": "Tā shì yí wèi yǒumíng de huàjiā.",
+     "en": "He is a famous painter."
+    },
+    {
+     "zh": "我小时候想当画家。",
+     "py": "Wǒ xiǎoshíhou xiǎng dāng huàjiā.",
+     "en": "I wanted to be a painter when I was little."
+    }
+   ]
+  },
+  {
+   "n": 240,
+   "hanzi": "黄色",
+   "pinyin": "huángsè",
+   "en": "yellow",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-29",
+   "examples": [
+    {
+     "zh": "我喜欢那件黄色的衬衫。",
+     "py": "Wǒ xǐhuan nà jiàn huángsè de chènshān.",
+     "en": "I like that yellow shirt."
+    },
+    {
+     "zh": "秋天树叶变成了黄色。",
+     "py": "Qiūtiān shùyè biànchéng le huángsè.",
+     "en": "The leaves turned yellow in autumn."
+    }
+   ]
+  }
+ ]
+}

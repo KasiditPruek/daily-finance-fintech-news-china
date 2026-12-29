@@ -1,0 +1,494 @@
+{
+  "date": "2026-12-29",
+  "category": "business",
+  "title_zh": "万科想把国内的债券问题放在一起解决",
+  "title_en": "Vanke wants to solve its domestic bond problems all together",
+  "paragraphs": [
+    {
+      "zh": "12月28日晚上，房地产公司万科发了一个公告。公告说，公司正在研究一个办法，想一起处理在国内发的债券。具体的计划还没有决定。如果决定要做，万科会请债券持有人开会讨论。",
+      "en": "On the evening of December 28, the property company Vanke published an announcement. It said the company is studying a way to deal with the bonds it issued in China all together. The specific plan has not been decided yet. If it decides to go ahead, Vanke will ask bondholders to meet and discuss it."
+    },
+    {
+      "zh": "债券是公司向投资者借钱的一种方式。到期的时候，公司要还本金和利息。万科是中国有名的房地产公司，总部在深圳。",
+      "en": "A bond is one way for a company to borrow money from investors. When it falls due, the company has to pay back the principal and interest. Vanke is a well-known property company in China, with its headquarters in Shenzhen."
+    },
+    {
+      "zh": "从去年12月开始，万科已经和投资者讨论，把10只债券的付款时间推迟了。这些债券的本金大约是181亿元。",
+      "en": "Since December last year, Vanke has held talks with investors and postponed the payment dates of 10 bonds. The principal of these bonds is about 18.1 billion yuan."
+    },
+    {
+      "zh": "现在，万科想第二次推迟其中两只债券，它们剩下的本金一共大约34.17亿元。万科的计划是先还5%，剩下的三年以后再还，每年的利息是3%。到目前为止，这个计划还没有通过。",
+      "en": "Now Vanke wants to postpone two bonds for a second time. Their remaining principal is about 3.417 billion yuan in total. Vanke's plan is to pay back 5% first and the rest three years later, with interest of 3% a year. So far, this plan has not been approved."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103510202.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "万科",
+      "pinyin": "Wànkē",
+      "en": "Vanke (a large Chinese property developer)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "国内",
+      "pinyin": "guónèi",
+      "en": "domestic; in the country",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "债券",
+      "pinyin": "zhàiquàn",
+      "en": "bond",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "房地产",
+      "pinyin": "fángdìchǎn",
+      "en": "real estate; property",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "en": "announcement; public notice",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔlǐ",
+      "en": "to handle; to deal with",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "具体",
+      "pinyin": "jùtǐ",
+      "en": "specific; exact",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "持有人",
+      "pinyin": "chíyǒurén",
+      "en": "holder (here: of bonds)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "投资者",
+      "pinyin": "tóuzīzhě",
+      "en": "investor",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāngshì",
+      "en": "way; method",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "到期",
+      "pinyin": "dàoqī",
+      "en": "to become due; to expire",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "本金",
+      "pinyin": "běnjīn",
+      "en": "principal (the original amount borrowed)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "利息",
+      "pinyin": "lìxī",
+      "en": "interest (on money)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "en": "headquarters",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "亿元",
+      "pinyin": "yì yuán",
+      "en": "hundred million yuan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "到目前为止",
+      "pinyin": "dào mùqián wéizhǐ",
+      "en": "up to now; so far",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "想",
+      "py": "xiǎng",
+      "en": "to want to"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(puts the object before the verb)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "放在",
+      "py": "fàng zài",
+      "en": "to put in"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    },
+    {
+      "w": "解决",
+      "py": "jiějué",
+      "en": "to solve"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to send out; to publish"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "one; a"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "正在",
+      "py": "zhèngzài",
+      "en": "to be doing (right now)"
+    },
+    {
+      "w": "研究",
+      "py": "yánjiū",
+      "en": "to study; to look into"
+    },
+    {
+      "w": "办法",
+      "py": "bànfǎ",
+      "en": "way; method"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan"
+    },
+    {
+      "w": "还",
+      "py": "hái / huán",
+      "en": "still, yet (hái); to pay back (huán)"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not have; did not"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to need to; have to"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do; to make"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "请",
+      "py": "qǐng",
+      "en": "to ask; to invite"
+    },
+    {
+      "w": "开会",
+      "py": "kāihuì",
+      "en": "to hold a meeting"
+    },
+    {
+      "w": "讨论",
+      "py": "tǎolùn",
+      "en": "to discuss"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "from; towards"
+    },
+    {
+      "w": "借钱",
+      "py": "jiè qián",
+      "en": "to borrow money"
+    },
+    {
+      "w": "一种",
+      "py": "yì zhǒng",
+      "en": "a kind of"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "有名",
+      "py": "yǒumíng",
+      "en": "famous"
+    },
+    {
+      "w": "深圳",
+      "py": "Shēnzhèn",
+      "en": "Shenzhen (city)"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "只",
+      "py": "zhī",
+      "en": "(measure word for bonds and stocks)"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time"
+    },
+    {
+      "w": "推迟",
+      "py": "tuīchí",
+      "en": "to delay; to postpone"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "第二次",
+      "py": "dì-èr cì",
+      "en": "the second time"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they; them (things)"
+    },
+    {
+      "w": "剩下",
+      "py": "shèngxià",
+      "en": "to be left; to remain"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "三年",
+      "py": "sān nián",
+      "en": "three years"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then (and not before)"
+    },
+    {
+      "w": "每年",
+      "py": "měi nián",
+      "en": "every year"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "to pass"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "债券",
+      "pinyin": "zhàiquàn",
+      "pos": "noun",
+      "en": "bond",
+      "note": "The measure word is 只 or 笔. Common collocations: 发行债券 (issue bonds), 购买债券 (buy bonds), 公司债券 (corporate bond), 债券到期 (a bond matures).",
+      "examples": [
+        {
+          "zh": "这家公司发行了十亿元债券。",
+          "py": "Zhè jiā gōngsī fāxíng le shí yì yuán zhàiquàn.",
+          "en": "This company issued one billion yuan of bonds."
+        },
+        {
+          "zh": "爸爸觉得股票太危险，所以只买债券。",
+          "py": "Bàba juéde gǔpiào tài wēixiǎn, suǒyǐ zhǐ mǎi zhàiquàn.",
+          "en": "Dad thinks stocks are too risky, so he only buys bonds."
+        },
+        {
+          "zh": "请把明年到期的债券都列在表格里。",
+          "py": "Qǐng bǎ míngnián dàoqī de zhàiquàn dōu liè zài biǎogé li.",
+          "en": "Please list all the bonds that mature next year in the table."
+        }
+      ]
+    },
+    {
+      "hanzi": "本金",
+      "pinyin": "běnjīn",
+      "pos": "noun",
+      "en": "principal",
+      "note": "The original amount borrowed or invested, without interest. Common collocations: 还本金 (repay the principal), 本金和利息 (principal and interest), 剩余本金 (remaining principal).",
+      "examples": [
+        {
+          "zh": "公司先还利息，明年再还本金。",
+          "py": "Gōngsī xiān huán lìxī, míngnián zài huán běnjīn.",
+          "en": "The company pays the interest first and will repay the principal next year."
+        },
+        {
+          "zh": "我存了一万元本金，一年的利息不到一百元。",
+          "py": "Wǒ cún le yí wàn yuán běnjīn, yì nián de lìxī bú dào yìbǎi yuán.",
+          "en": "I deposited 10,000 yuan of principal, and a year of interest is less than 100 yuan."
+        },
+        {
+          "zh": "这个数字只是本金，没有算利息。",
+          "py": "Zhège shùzì zhǐ shì běnjīn, méiyǒu suàn lìxī.",
+          "en": "This number is only the principal; it does not include interest."
+        }
+      ]
+    }
+  ]
+}

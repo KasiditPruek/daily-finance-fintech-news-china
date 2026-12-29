@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-29",
+  "category": "finance",
+  "title_zh": "中国明年继续对900多种进口商品少收税",
+  "title_en": "China will keep charging lower import tax on more than 900 kinds of goods next year",
+  "paragraphs": [
+    {
+      "zh": "12月28日，中国公布了明年的关税计划，做这个决定的是国务院关税税则委员会。从2027年1月1日开始，936项进口商品可以用比较低的“暂定税率”，数量比2026年多一项。",
+      "en": "On December 28, China published next year's tariff plan. The body that made this decision is the Customs Tariff Commission of the State Council. From January 1, 2027, 936 items of imported goods can use a lower “provisional rate”, one item more than in 2026."
+    },
+    {
+      "zh": "关税是国家对进出口商品收的税。暂定税率是暂时使用的，一般比“最惠国税率”低。中国对世界贸易组织成员的商品，常用的是最惠国税率。",
+      "en": "A tariff is a tax that a country charges on imported and exported goods. Provisional rates are used temporarily and are usually lower than the “most-favoured-nation rate”. The most-favoured-nation rate is the one China often uses for goods from World Trade Organization members."
+    },
+    {
+      "zh": "有些医疗用品的关税比较低。比如，眼科手术用的人工晶状体，最惠国税率是4%，明年的暂定税率是2%。有一种燃料电池零件，这两个税率是17%和5%。",
+      "en": "Tariffs on some medical supplies are fairly low. For example, for the artificial lenses used in eye surgery, the most-favoured-nation rate is 4%, and next year's provisional rate is 2%. For one kind of fuel cell part, the two rates are 17% and 5%."
+    },
+    {
+      "zh": "另外，液晶玻璃基板等几种商品明年不再用暂定税率，因为国内的这些行业已经很成熟。中国还会继续对42个最不发达国家的所有商品不收关税，这些国家都和中国有外交关系。",
+      "en": "In addition, a few kinds of goods, such as LCD glass substrates, will no longer use provisional rates next year, because these industries are already mature in China. China will also continue to charge no tariffs on all goods from 42 least developed countries, all of which have diplomatic relations with China."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103510135.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "进口",
+      "pinyin": "jìnkǒu",
+      "en": "to import; import",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商品",
+      "pinyin": "shāngpǐn",
+      "en": "goods; product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "税",
+      "pinyin": "shuì",
+      "en": "tax",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to publish; to announce",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "关税",
+      "pinyin": "guānshuì",
+      "en": "tariff; customs duty",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "国务院",
+      "pinyin": "Guówùyuàn",
+      "en": "State Council (China's cabinet)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "关税税则委员会",
+      "pinyin": "Guānshuì Shuìzé Wěiyuánhuì",
+      "en": "Customs Tariff Commission",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "项",
+      "pinyin": "xiàng",
+      "en": "(measure word for items)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "暂定",
+      "pinyin": "zàndìng",
+      "en": "provisional; temporary",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "税率",
+      "pinyin": "shuìlǜ",
+      "en": "tax rate",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "进出口",
+      "pinyin": "jìn-chūkǒu",
+      "en": "import and export",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "最惠国",
+      "pinyin": "zuìhuìguó",
+      "en": "most-favoured nation (a trade status)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "世界贸易组织",
+      "pinyin": "Shìjiè Màoyì Zǔzhī",
+      "en": "World Trade Organization (WTO)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "成员",
+      "pinyin": "chéngyuán",
+      "en": "member",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "医疗用品",
+      "pinyin": "yīliáo yòngpǐn",
+      "en": "medical supplies",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "眼科",
+      "pinyin": "yǎnkē",
+      "en": "ophthalmology; eye department",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "手术",
+      "pinyin": "shǒushù",
+      "en": "surgery; operation",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "人工晶状体",
+      "pinyin": "réngōng jīngzhuàngtǐ",
+      "en": "artificial lens (put in the eye)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "燃料电池",
+      "pinyin": "ránliào diànchí",
+      "en": "fuel cell",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "零件",
+      "pinyin": "língjiàn",
+      "en": "part; component",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "液晶玻璃基板",
+      "pinyin": "yèjīng bōli jībǎn",
+      "en": "LCD glass substrate (glass base for screens)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "不再",
+      "pinyin": "búzài",
+      "en": "no longer",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "国内",
+      "pinyin": "guónèi",
+      "en": "domestic; in the country",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "en": "industry; sector",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "成熟",
+      "pinyin": "chéngshú",
+      "en": "mature; well developed",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "最不发达国家",
+      "pinyin": "zuì bù fādá guójiā",
+      "en": "least developed countries",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "外交",
+      "pinyin": "wàijiāo",
+      "en": "diplomacy; diplomatic",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "明年",
+      "py": "míngnián",
+      "en": "next year"
+    },
+    {
+      "w": "继续",
+      "py": "jìxù",
+      "en": "to continue"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "on; for; towards"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; more than"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "less"
+    },
+    {
+      "w": "收",
+      "py": "shōu",
+      "en": "to charge; to collect"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "计划",
+      "py": "jìhuà",
+      "en": "plan"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do; to make"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "fairly; relatively"
+    },
+    {
+      "w": "低",
+      "py": "dī",
+      "en": "low"
+    },
+    {
+      "w": "数量",
+      "py": "shùliàng",
+      "en": "number; quantity"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "compared with"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "国家",
+      "py": "guójiā",
+      "en": "country; the state"
+    },
+    {
+      "w": "暂时",
+      "py": "zànshí",
+      "en": "temporarily"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    },
+    {
+      "w": "一般",
+      "py": "yìbān",
+      "en": "usually"
+    },
+    {
+      "w": "常",
+      "py": "cháng",
+      "en": "often"
+    },
+    {
+      "w": "有些",
+      "py": "yǒuxiē",
+      "en": "some"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "一种",
+      "py": "yì zhǒng",
+      "en": "a kind of"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this; these"
+    },
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and so on"
+    },
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "a few"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "所有",
+      "py": "suǒyǒu",
+      "en": "all"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "关系",
+      "py": "guānxi",
+      "en": "relations"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "关税",
+      "pinyin": "guānshuì",
+      "pos": "noun",
+      "en": "tariff; customs duty",
+      "note": "Tax on goods crossing a border. Common collocations: 降低关税 (lower tariffs), 提高关税 (raise tariffs), 零关税 (zero tariff), 进口关税 (import tariff).",
+      "examples": [
+        {
+          "zh": "两个国家决定降低汽车的关税。",
+          "py": "Liǎng gè guójiā juédìng jiàngdī qìchē de guānshuì.",
+          "en": "The two countries decided to lower tariffs on cars."
+        },
+        {
+          "zh": "我从国外买了一个包，还要付关税。",
+          "py": "Wǒ cóng guówài mǎi le yí gè bāo, hái yào fù guānshuì.",
+          "en": "I bought a bag from abroad and also have to pay customs duty."
+        },
+        {
+          "zh": "这张表格里有每种水果的进口关税。",
+          "py": "Zhè zhāng biǎogé li yǒu měi zhǒng shuǐguǒ de jìnkǒu guānshuì.",
+          "en": "This table has the import tariff for each kind of fruit."
+        }
+      ]
+    },
+    {
+      "hanzi": "税率",
+      "pinyin": "shuìlǜ",
+      "pos": "noun",
+      "en": "tax rate",
+      "note": "The percentage used to work out a tax. Compare 利率 (interest rate) and 汇率 (exchange rate). Common collocations: 降低税率 (lower the rate), 税率是…% (the rate is …%).",
+      "examples": [
+        {
+          "zh": "今年小公司的税率没有变化。",
+          "py": "Jīnnián xiǎo gōngsī de shuìlǜ méiyǒu biànhuà.",
+          "en": "The tax rate for small companies has not changed this year."
+        },
+        {
+          "zh": "他的工资高了，所以税率也高了。",
+          "py": "Tā de gōngzī gāo le, suǒyǐ shuìlǜ yě gāo le.",
+          "en": "His salary went up, so his tax rate went up too."
+        },
+        {
+          "zh": "我们先查税率，再算这个商品的价格。",
+          "py": "Wǒmen xiān chá shuìlǜ, zài suàn zhège shāngpǐn de jiàgé.",
+          "en": "We check the tax rate first, and then work out the price of this product."
+        }
+      ]
+    }
+  ]
+}
