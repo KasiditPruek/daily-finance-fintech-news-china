@@ -1,0 +1,545 @@
+{
+  "date": "2026-12-30",
+  "category": "fintech",
+  "title_zh": "澳门和内地互相转账更方便，两周有2.4万多笔",
+  "title_en": "Transferring money between Macao and the mainland is more convenient: over 24,000 transfers in two weeks",
+  "paragraphs": [
+    {
+      "zh": "12月29日，澳门金融管理局公布了“跨境支付通”的最新数据。这个服务12月14日才开始使用。到28日，用户已经转了2.4万多笔钱，加起来超过6200万元人民币。",
+      "en": "On December 29, the Monetary Authority of Macao published the latest data on “Payment Connect”. The service only came into use on December 14. By the 28th, users had already made more than 24,000 transfers, adding up to over 62 million yuan."
+    },
+    {
+      "zh": "从澳门转到内地的比较多，大约有1.8万笔。从内地转到澳门的少一些，大约有6000笔。现在，澳门有12家银行参加，内地有10家。",
+      "en": "There were more transfers from Macao to the mainland, about 18,000. There were fewer from the mainland to Macao, about 6,000. At present, 12 banks in Macao and 10 on the mainland take part."
+    },
+    {
+      "zh": "这个服务把两个地方的快速支付系统连在一起，所以钱马上就能到账。如果是个人转给个人，不用付手续费。",
+      "en": "The service connects the fast payment systems of the two places, so the money arrives right away. If one individual transfers to another, there is no service fee."
+    },
+    {
+      "zh": "转账的钱数有限制。从澳门转到内地，每天24小时都可以办理，一个用户在一家银行每天最多转1万元，每年最多转20万元。从内地转到澳门，只能在早上7点到晚上11点办理，每年的额度是5万美元。明年，澳门金融管理局还打算增加港元转账。",
+      "en": "There are limits on the amount transferred. From Macao to the mainland, transfers can be made 24 hours a day, and one user can transfer at most 10,000 yuan a day at one bank, and at most 200,000 yuan a year. From the mainland to Macao, transfers can only be made from 7 a.m. to 11 p.m., and the yearly quota is 50,000 US dollars. Next year, the Monetary Authority of Macao also plans to add Hong Kong dollar transfers."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/29172450.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "内地",
+      "pinyin": "nèidì",
+      "en": "mainland (China); inland",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "en": "to transfer money",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "en": "(measure word for sums of money); pen",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "澳门金融管理局",
+      "pinyin": "Àomén Jīnróng Guǎnlǐjú",
+      "en": "Monetary Authority of Macao",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "跨境支付通",
+      "pinyin": "Kuàjìng Zhīfù Tōng",
+      "en": "Cross-boundary Payment Connect (links fast payment systems across borders)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "最新",
+      "pinyin": "zuìxīn",
+      "en": "latest",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "en": "data",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "en": "to serve; service",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi; Chinese yuan",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "快速",
+      "pinyin": "kuàisù",
+      "en": "fast; high-speed",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "en": "system",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "到账",
+      "pinyin": "dàozhàng",
+      "en": "(of money) to arrive in an account",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "手续费",
+      "pinyin": "shǒuxùfèi",
+      "en": "service fee; handling fee",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "限制",
+      "pinyin": "xiànzhì",
+      "en": "limit; to limit",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "办理",
+      "pinyin": "bànlǐ",
+      "en": "to handle; to go through (procedures)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "额度",
+      "pinyin": "édù",
+      "en": "quota; limit (amount)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "美元",
+      "pinyin": "měiyuán",
+      "en": "US dollar",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "港元",
+      "pinyin": "Gǎngyuán",
+      "en": "Hong Kong dollar",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "澳门",
+      "py": "Àomén",
+      "en": "Macao"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "互相",
+      "py": "hùxiāng",
+      "en": "each other"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "方便",
+      "py": "fāngbiàn",
+      "en": "convenient"
+    },
+    {
+      "w": "两周",
+      "py": "liǎng zhōu",
+      "en": "two weeks"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "万",
+      "py": "wàn",
+      "en": "ten thousand"
+    },
+    {
+      "w": "多",
+      "py": "duō",
+      "en": "more; many"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "才",
+      "py": "cái",
+      "en": "only (then); not until"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "使用",
+      "py": "shǐyòng",
+      "en": "to use"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; up to; to arrive at"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "转",
+      "py": "zhuǎn",
+      "en": "to transfer"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "加",
+      "py": "jiā",
+      "en": "to add"
+    },
+    {
+      "w": "起来",
+      "py": "qǐlái",
+      "en": "(after a verb) up; together"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to exceed"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese currency unit)"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "转到",
+      "py": "zhuǎn dào",
+      "en": "to transfer to"
+    },
+    {
+      "w": "比较",
+      "py": "bǐjiào",
+      "en": "relatively; comparatively"
+    },
+    {
+      "w": "大约",
+      "py": "dàyuē",
+      "en": "about; approximately"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "less; fewer"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and banks)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "参加",
+      "py": "cānjiā",
+      "en": "to take part"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(puts the object before the verb)"
+    },
+    {
+      "w": "两个",
+      "py": "liǎng gè",
+      "en": "two"
+    },
+    {
+      "w": "地方",
+      "py": "dìfang",
+      "en": "local; place"
+    },
+    {
+      "w": "连在一起",
+      "py": "lián zài yìqǐ",
+      "en": "to connect together"
+    },
+    {
+      "w": "所以",
+      "py": "suǒyǐ",
+      "en": "so"
+    },
+    {
+      "w": "马上",
+      "py": "mǎshàng",
+      "en": "right away"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "转给",
+      "py": "zhuǎn gěi",
+      "en": "to transfer to (someone)"
+    },
+    {
+      "w": "不用",
+      "py": "búyòng",
+      "en": "no need to"
+    },
+    {
+      "w": "付",
+      "py": "fù",
+      "en": "to pay"
+    },
+    {
+      "w": "钱数",
+      "py": "qiánshù",
+      "en": "amount of money"
+    },
+    {
+      "w": "每天",
+      "py": "měi tiān",
+      "en": "every day"
+    },
+    {
+      "w": "小时",
+      "py": "xiǎoshí",
+      "en": "hour"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "一个",
+      "py": "yí gè",
+      "en": "one; a"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "最多",
+      "py": "zuì duō",
+      "en": "at most"
+    },
+    {
+      "w": "每年",
+      "py": "měi nián",
+      "en": "every year"
+    },
+    {
+      "w": "只能",
+      "py": "zhǐ néng",
+      "en": "can only"
+    },
+    {
+      "w": "早上",
+      "py": "zǎoshang",
+      "en": "morning"
+    },
+    {
+      "w": "点",
+      "py": "diǎn",
+      "en": "o'clock"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "明年",
+      "py": "míngnián",
+      "en": "next year"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also; still"
+    },
+    {
+      "w": "打算",
+      "py": "dǎsuàn",
+      "en": "to plan to"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to add; to increase"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "pos": "verb / noun",
+      "en": "to transfer money; transfer",
+      "note": "Moving money from one account to another. Common collocations: 跨境转账 (cross-border transfer), 手机转账 (mobile transfer), 给…转账 (transfer money to someone), 一笔转账 (one transfer).",
+      "examples": [
+        {
+          "zh": "现在用手机转账，几秒钟就能到账。",
+          "py": "Xiànzài yòng shǒujī zhuǎnzhàng, jǐ miǎo zhōng jiù néng dàozhàng.",
+          "en": "Now when you transfer money by phone, it arrives in a few seconds."
+        },
+        {
+          "zh": "我忘了带钱包，晚上给你转账，好吗？",
+          "py": "Wǒ wàng le dài qiánbāo, wǎnshang gěi nǐ zhuǎnzhàng, hǎo ma?",
+          "en": "I forgot my wallet. Can I transfer you the money tonight?"
+        },
+        {
+          "zh": "数据显示，周五的转账数量最多。",
+          "py": "Shùjù xiǎnshì, zhōuwǔ de zhuǎnzhàng shùliàng zuì duō.",
+          "en": "The data shows that Friday has the highest number of transfers."
+        }
+      ]
+    },
+    {
+      "hanzi": "手续费",
+      "pinyin": "shǒuxùfèi",
+      "pos": "noun",
+      "en": "service fee; handling fee",
+      "note": "The fee charged for handling a payment, transfer or trade. Common collocations: 收手续费 (charge a fee), 付手续费 (pay a fee), 免手续费 (no fee), 降低手续费 (lower the fee).",
+      "examples": [
+        {
+          "zh": "这家支付公司降低了小商户的手续费。",
+          "py": "Zhè jiā zhīfù gōngsī jiàngdī le xiǎo shānghù de shǒuxùfèi.",
+          "en": "This payment company lowered the fees for small merchants."
+        },
+        {
+          "zh": "在国外取钱要付手续费，所以我常常刷卡。",
+          "py": "Zài guówài qǔ qián yào fù shǒuxùfèi, suǒyǐ wǒ chángcháng shuākǎ.",
+          "en": "You have to pay a fee to withdraw money abroad, so I often pay by card."
+        },
+        {
+          "zh": "手续费降低以后，我们的平台多了很多新用户。",
+          "py": "Shǒuxùfèi jiàngdī yǐhòu, wǒmen de píngtái duō le hěn duō xīn yònghù.",
+          "en": "After the fee was lowered, our platform gained many new users."
+        }
+      ]
+    }
+  ]
+}

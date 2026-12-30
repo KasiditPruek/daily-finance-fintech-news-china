@@ -5040,6 +5040,426 @@
      "en": "The leaves turned yellow in autumn."
     }
    ]
+  },
+  {
+   "n": 241,
+   "hanzi": "或",
+   "pinyin": "huò",
+   "en": "or; maybe; perhaps",
+   "pos": "conj, adv",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "你可以今天或明天来。",
+     "py": "Nǐ kěyǐ jīntiān huò míngtiān lái.",
+     "en": "You can come today or tomorrow."
+    },
+    {
+     "zh": "请用铅笔或黑色的笔写。",
+     "py": "Qǐng yòng qiānbǐ huò hēisè de bǐ xiě.",
+     "en": "Please write with a pencil or a black pen."
+    }
+   ]
+  },
+  {
+   "n": 242,
+   "hanzi": "鸡",
+   "pinyin": "jī",
+   "en": "chicken",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "他家有十只鸡。",
+     "py": "Tā jiā yǒu shí zhī jī.",
+     "en": "His family has ten chickens."
+    },
+    {
+     "zh": "我喜欢吃鸡。",
+     "py": "Wǒ xǐhuan chī jī.",
+     "en": "I like eating chicken."
+    }
+   ]
+  },
+  {
+   "n": 243,
+   "hanzi": "急",
+   "pinyin": "jí",
+   "en": "worried; hurried; rapid",
+   "pos": "adj, verb",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "别急，我们还有时间。",
+     "py": "Bié jí, wǒmen hái yǒu shíjiān.",
+     "en": "Don't worry, we still have time."
+    },
+    {
+     "zh": "他很急，一直看手表。",
+     "py": "Tā hěn jí, yìzhí kàn shǒubiǎo.",
+     "en": "He is in a hurry and keeps looking at his watch."
+    }
+   ]
+  },
+  {
+   "n": 244,
+   "hanzi": "记",
+   "pinyin": "jì",
+   "en": "to record; to remember; to memorize",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "请记一下我的电话号码。",
+     "py": "Qǐng jì yíxià wǒ de diànhuà hàomǎ.",
+     "en": "Please note down my phone number."
+    },
+    {
+     "zh": "我记不住这么多词。",
+     "py": "Wǒ jì bu zhù zhème duō cí.",
+     "en": "I can't remember so many words."
+    }
+   ]
+  },
+  {
+   "n": 245,
+   "hanzi": "季",
+   "pinyin": "jì",
+   "en": "season",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "一年有四季，我最喜欢春季。",
+     "py": "Yì nián yǒu sì jì, wǒ zuì xǐhuan chūnjì.",
+     "en": "There are four seasons in a year, and I like spring best."
+    },
+    {
+     "zh": "现在是雨季，天天下雨。",
+     "py": "Xiànzài shì yǔjì, tiāntiān xià yǔ.",
+     "en": "It is the rainy season now, and it rains every day."
+    }
+   ]
+  },
+  {
+   "n": 246,
+   "hanzi": "加",
+   "pinyin": "jiā",
+   "en": "to add; (math.) plus; to increase",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "请在茶里加点儿糖。",
+     "py": "Qǐng zài chá lǐ jiā diǎnr táng.",
+     "en": "Please add a little sugar to the tea."
+    },
+    {
+     "zh": "二加三是五。",
+     "py": "Èr jiā sān shì wǔ.",
+     "en": "Two plus three is five."
+    }
+   ]
+  },
+  {
+   "n": 247,
+   "hanzi": "假期",
+   "pinyin": "jiàqī",
+   "en": "vacation",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "这个假期你打算做什么？",
+     "py": "Zhège jiàqī nǐ dǎsuàn zuò shénme?",
+     "en": "What do you plan to do this vacation?"
+    },
+    {
+     "zh": "假期我想去旅游。",
+     "py": "Jiàqī wǒ xiǎng qù lǚyóu.",
+     "en": "I want to go travelling during the vacation."
+    }
+   ]
+  },
+  {
+   "n": 248,
+   "hanzi": "检票",
+   "pinyin": "jiǎnpiào",
+   "en": "to check tickets",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "请大家排队检票。",
+     "py": "Qǐng dàjiā páiduì jiǎnpiào.",
+     "en": "Everyone, please line up to have your tickets checked."
+    },
+    {
+     "zh": "火车开车前十五分钟开始检票。",
+     "py": "Huǒchē kāichē qián shíwǔ fēnzhōng kāishǐ jiǎnpiào.",
+     "en": "Ticket checking starts fifteen minutes before the train leaves."
+    }
+   ]
+  },
+  {
+   "n": 249,
+   "hanzi": "街",
+   "pinyin": "jiē",
+   "en": "street",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "这条街上有很多商店。",
+     "py": "Zhè tiáo jiē shang yǒu hěn duō shāngdiàn.",
+     "en": "There are many shops on this street."
+    },
+    {
+     "zh": "我们上街买东西吧。",
+     "py": "Wǒmen shàng jiē mǎi dōngxi ba.",
+     "en": "Let's go out shopping."
+    }
+   ]
+  },
+  {
+   "n": 250,
+   "hanzi": "姐妹",
+   "pinyin": "jiěmèi",
+   "en": "sisters; siblings; sister (school, city etc)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "她们姐妹长得很像。",
+     "py": "Tāmen jiěmèi zhǎng de hěn xiàng.",
+     "en": "The sisters look very alike."
+    },
+    {
+     "zh": "我们是好姐妹。",
+     "py": "Wǒmen shì hǎo jiěmèi.",
+     "en": "We are as close as sisters."
+    }
+   ]
+  },
+  {
+   "n": 251,
+   "hanzi": "斤",
+   "pinyin": "jīn",
+   "en": "jin (unit of weight, 500 g)",
+   "pos": "measure",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "苹果多少钱一斤？",
+     "py": "Píngguǒ duōshao qián yì jīn?",
+     "en": "How much are the apples per jin?"
+    },
+    {
+     "zh": "我买了两斤鸡蛋。",
+     "py": "Wǒ mǎi le liǎng jīn jīdàn.",
+     "en": "I bought two jin of eggs."
+    }
+   ]
+  },
+  {
+   "n": 252,
+   "hanzi": "酒",
+   "pinyin": "jiǔ",
+   "en": "alcoholic beverage; liquor; wine (esp. rice wine)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "我不会喝酒。",
+     "py": "Wǒ bú huì hē jiǔ.",
+     "en": "I don't drink alcohol."
+    },
+    {
+     "zh": "开车以前不能喝酒。",
+     "py": "Kāichē yǐqián bù néng hē jiǔ.",
+     "en": "You must not drink alcohol before driving."
+    }
+   ]
+  },
+  {
+   "n": 253,
+   "hanzi": "句",
+   "pinyin": "jù",
+   "en": "sentence; (measure word for sentences)",
+   "pos": "measure",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "这句话是什么意思？",
+     "py": "Zhè jù huà shì shénme yìsi?",
+     "en": "What does this sentence mean?"
+    },
+    {
+     "zh": "请用这个词说一句话。",
+     "py": "Qǐng yòng zhège cí shuō yí jù huà.",
+     "en": "Please say a sentence using this word."
+    }
+   ]
+  },
+  {
+   "n": 254,
+   "hanzi": "卡",
+   "pinyin": "kǎ",
+   "en": "card",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "我可以刷卡吗？",
+     "py": "Wǒ kěyǐ shuākǎ ma?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "zh": "我的卡找不到了。",
+     "py": "Wǒ de kǎ zhǎo bu dào le.",
+     "en": "I can't find my card."
+    }
+   ]
+  },
+  {
+   "n": 255,
+   "hanzi": "开花",
+   "pinyin": "kāihuā",
+   "en": "to bloom; to blossom; to flower",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "院子里的树开花了。",
+     "py": "Yuànzi lǐ de shù kāihuā le.",
+     "en": "The trees in the yard have blossomed."
+    },
+    {
+     "zh": "这种树春天开花。",
+     "py": "Zhè zhǒng shù chūntiān kāihuā.",
+     "en": "This kind of tree blossoms in spring."
+    }
+   ]
+  },
+  {
+   "n": 256,
+   "hanzi": "开会",
+   "pinyin": "kāihuì",
+   "en": "to have a meeting",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "经理正在开会。",
+     "py": "Jīnglǐ zhèngzài kāihuì.",
+     "en": "The manager is in a meeting."
+    },
+    {
+     "zh": "我们明天上午九点开会。",
+     "py": "Wǒmen míngtiān shàngwǔ jiǔ diǎn kāihuì.",
+     "en": "We have a meeting at nine tomorrow morning."
+    }
+   ]
+  },
+  {
+   "n": 257,
+   "hanzi": "开机",
+   "pinyin": "kāijī",
+   "en": "to turn on (a device)",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "他的手机没开机。",
+     "py": "Tā de shǒujī méi kāijī.",
+     "en": "His phone is not turned on."
+    },
+    {
+     "zh": "电脑开机很慢。",
+     "py": "Diànnǎo kāijī hěn màn.",
+     "en": "The computer is slow to start up."
+    }
+   ]
+  },
+  {
+   "n": 258,
+   "hanzi": "看来",
+   "pinyin": "kànlái",
+   "en": "apparently; it seems that",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "看来今天要下雨。",
+     "py": "Kànlái jīntiān yào xià yǔ.",
+     "en": "It looks like it will rain today."
+    },
+    {
+     "zh": "看来他不会来了。",
+     "py": "Kànlái tā bú huì lái le.",
+     "en": "It seems he won't come."
+    }
+   ]
+  },
+  {
+   "n": 259,
+   "hanzi": "可",
+   "pinyin": "kě",
+   "en": "but; however; (prefix) can",
+   "pos": "conj, adv",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "我很想去，可没有时间。",
+     "py": "Wǒ hěn xiǎng qù, kě méiyǒu shíjiān.",
+     "en": "I really want to go, but I don't have time."
+    },
+    {
+     "zh": "这件衣服很好看，可太贵了。",
+     "py": "Zhè jiàn yīfu hěn hǎokàn, kě tài guì le.",
+     "en": "This piece of clothing looks nice, but it's too expensive."
+    }
+   ]
+  },
+  {
+   "n": 260,
+   "hanzi": "课本",
+   "pinyin": "kèběn",
+   "en": "textbook",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-30",
+   "examples": [
+    {
+     "zh": "请打开课本。",
+     "py": "Qǐng dǎkāi kèběn.",
+     "en": "Please open your textbook."
+    },
+    {
+     "zh": "我忘了带课本。",
+     "py": "Wǒ wàng le dài kèběn.",
+     "en": "I forgot to bring my textbook."
+    }
+   ]
   }
  ]
 }
