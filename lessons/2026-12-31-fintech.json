@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-31",
+  "category": "fintech",
+  "title_zh": "付款页面不符合规定，11个应用被协会点名",
+  "title_en": "An industry association names 11 apps whose payment pages break the rules",
+  "paragraphs": [
+    {
+      "zh": "中国互联网金融协会12月30日公布了一份名单。名单上有11个手机应用和小程序，它们的付款页面都有问题。网易严选、转转、当当和华住会都在里面。",
+      "en": "On December 30, the National Internet Finance Association of China published a list. On it are 11 mobile apps and mini-programs whose payment pages all have problems. NetEase Yanxuan, Zhuanzhuan, Dangdang and H World’s Huazhu Club are all on it."
+    },
+    {
+      "zh": "现在，很多购物应用让用户先借钱买东西，以后再还。按照规定，平台要把这种信贷产品和一般的支付工具分开，还要写清楚服务是哪家公司提供的。如果用户没有开通，付款的时候就不应该看到这种产品。",
+      "en": "Nowadays, many shopping apps let users borrow money to buy things first and pay it back later. According to the rules, platforms must keep this kind of credit product separate from ordinary payment tools, and must also state clearly which company provides the service. If a user has not activated it, they should not see this kind of product when paying."
+    },
+    {
+      "zh": "协会发现，网易严选等四个应用没有把两种东西分开，荣耀商城等五个没有把信贷产品介绍清楚。另外两个应用让没开通的用户也看到了信贷产品。",
+      "en": "The association found that four apps, including NetEase Yanxuan, did not keep the two things separate, and five, including the Honor Store, did not explain the credit products clearly. Two other apps let users who had not activated credit products see them too."
+    },
+    {
+      "zh": "这些公司有15个工作日来改正，改好以后要告诉协会。如果到时候还没改好，协会会把情况交给管理部门。",
+      "en": "These companies have 15 working days to correct the problems, and must tell the association once they have done so. If the problems are still not fixed by then, the association will pass the matter to the authorities."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/30181250.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "页面",
+      "pinyin": "yèmiàn",
+      "en": "page (on a screen)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "应用",
+      "pinyin": "yìngyòng",
+      "en": "app; application",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "协会",
+      "pinyin": "xiéhuì",
+      "en": "association",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "点名",
+      "pinyin": "diǎnmíng",
+      "en": "to name (publicly); to call the roll",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "中国互联网金融协会",
+      "pinyin": "Zhōngguó Hùliánwǎng Jīnróng Xiéhuì",
+      "en": "National Internet Finance Association of China",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "名单",
+      "pinyin": "míngdān",
+      "en": "list of names",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "小程序",
+      "pinyin": "xiǎochéngxù",
+      "en": "mini-program (small app inside a super-app)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "平台",
+      "pinyin": "píngtái",
+      "en": "platform",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "信贷",
+      "pinyin": "xìndài",
+      "en": "credit; lending",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "工具",
+      "pinyin": "gōngjù",
+      "en": "tool",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "分开",
+      "pinyin": "fēnkāi",
+      "en": "to separate; to keep apart",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "开通",
+      "pinyin": "kāitōng",
+      "en": "to activate; to open (a service)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "工作日",
+      "pinyin": "gōngzuòrì",
+      "en": "working day",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "改正",
+      "pinyin": "gǎizhèng",
+      "en": "to correct",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department; authority",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "符合",
+      "py": "fúhé",
+      "en": "to meet; to be in line with"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "by (passive marker)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "份",
+      "py": "fèn",
+      "en": "(measure word for documents)"
+    },
+    {
+      "w": "上",
+      "py": "shang",
+      "en": "on"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they; them (things)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "问题",
+      "py": "wèntí",
+      "en": "problem"
+    },
+    {
+      "w": "网易严选",
+      "py": "Wǎngyì Yánxuǎn",
+      "en": "NetEase Yanxuan (online shop)"
+    },
+    {
+      "w": "转转",
+      "py": "Zhuǎnzhuǎn",
+      "en": "Zhuanzhuan (second-hand goods app)"
+    },
+    {
+      "w": "当当",
+      "py": "Dāngdāng",
+      "en": "Dangdang (online bookshop)"
+    },
+    {
+      "w": "华住会",
+      "py": "Huázhùhuì",
+      "en": "Huazhu Club (hotel booking app)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "里面",
+      "py": "lǐmiàn",
+      "en": "inside"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "购物",
+      "py": "gòuwù",
+      "en": "shopping"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; to have"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "借钱",
+      "py": "jiè qián",
+      "en": "to borrow money"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "东西",
+      "py": "dōngxi",
+      "en": "things"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then (after that)"
+    },
+    {
+      "w": "还",
+      "py": "huán / hái",
+      "en": "huán: to pay back (以后再还); hái: still (还没)"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to need to; have to"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(puts the object before the verb)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this; these"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "一般",
+      "py": "yìbān",
+      "en": "ordinary"
+    },
+    {
+      "w": "还要",
+      "py": "hái yào",
+      "en": "must also"
+    },
+    {
+      "w": "写",
+      "py": "xiě",
+      "en": "to write"
+    },
+    {
+      "w": "清楚",
+      "py": "qīngchu",
+      "en": "clear"
+    },
+    {
+      "w": "服务",
+      "py": "fúwù",
+      "en": "service"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "哪",
+      "py": "nǎ",
+      "en": "which"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and banks)"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "提供",
+      "py": "tígōng",
+      "en": "to provide"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "there is no; not have"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then (in that case)"
+    },
+    {
+      "w": "应该",
+      "py": "yīnggāi",
+      "en": "should"
+    },
+    {
+      "w": "看到",
+      "py": "kàn dào",
+      "en": "to see"
+    },
+    {
+      "w": "发现",
+      "py": "fāxiàn",
+      "en": "to discover; to find"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "and others; such as"
+    },
+    {
+      "w": "四个",
+      "py": "sì gè",
+      "en": "four"
+    },
+    {
+      "w": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "w": "荣耀商城",
+      "py": "Róngyào Shāngchéng",
+      "en": "Honor Store (phone maker’s online shop)"
+    },
+    {
+      "w": "五个",
+      "py": "wǔ gè",
+      "en": "five"
+    },
+    {
+      "w": "介绍",
+      "py": "jièshào",
+      "en": "to introduce; to explain"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "两个",
+      "py": "liǎng gè",
+      "en": "two"
+    },
+    {
+      "w": "没",
+      "py": "méi",
+      "en": "not"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "这些",
+      "py": "zhèxiē",
+      "en": "these"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "to; in order to"
+    },
+    {
+      "w": "改",
+      "py": "gǎi",
+      "en": "to change; to fix"
+    },
+    {
+      "w": "好",
+      "py": "hǎo",
+      "en": "well; good"
+    },
+    {
+      "w": "告诉",
+      "py": "gàosu",
+      "en": "to tell"
+    },
+    {
+      "w": "到时候",
+      "py": "dào shíhou",
+      "en": "when the time comes"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "交给",
+      "py": "jiāo gěi",
+      "en": "to hand over to"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "信贷",
+      "pinyin": "xìndài",
+      "pos": "noun",
+      "en": "credit; lending",
+      "note": "The general word for lending business; a single loan is 贷款. Common collocations: 信贷产品 (credit product), 消费信贷 (consumer credit), 信贷业务 (lending business), 信贷风险 (credit risk).",
+      "examples": [
+        {
+          "zh": "这家互联网银行的信贷业务增长很快。",
+          "py": "Zhè jiā hùliánwǎng yínháng de xìndài yèwù zēngzhǎng hěn kuài.",
+          "en": "This internet bank’s lending business is growing quickly."
+        },
+        {
+          "zh": "买手机的时候，店员给我介绍了一种信贷产品。",
+          "py": "Mǎi shǒujī de shíhou, diànyuán gěi wǒ jièshào le yì zhǒng xìndài chǎnpǐn.",
+          "en": "When I was buying a phone, the shop assistant told me about a credit product."
+        },
+        {
+          "zh": "我们每周都要看一次信贷数据。",
+          "py": "Wǒmen měi zhōu dōu yào kàn yí cì xìndài shùjù.",
+          "en": "We have to look at the credit data once a week."
+        }
+      ]
+    },
+    {
+      "hanzi": "开通",
+      "pinyin": "kāitōng",
+      "pos": "verb",
+      "en": "to activate; to open (a service)",
+      "note": "Used for services, accounts and also new roads or routes. Common collocations: 开通账户 (open an account), 开通服务 (activate a service), 开通率 (activation rate).",
+      "examples": [
+        {
+          "zh": "这个支付平台上个月在泰国开通了扫码付款服务。",
+          "py": "Zhè ge zhīfù píngtái shàng gè yuè zài Tàiguó kāitōng le sǎomǎ fùkuǎn fúwù.",
+          "en": "This payment platform launched a scan-to-pay service in Thailand last month."
+        },
+        {
+          "zh": "我家附近新开通了一条地铁线。",
+          "py": "Wǒ jiā fùjìn xīn kāitōng le yì tiáo dìtiě xiàn.",
+          "en": "A new subway line has opened near my home."
+        },
+        {
+          "zh": "经理想知道，有多少新用户开通了手机银行。",
+          "py": "Jīnglǐ xiǎng zhīdào, yǒu duōshao xīn yònghù kāitōng le shǒujī yínháng.",
+          "en": "The manager wants to know how many new users have activated mobile banking."
+        }
+      ]
+    }
+  ]
+}

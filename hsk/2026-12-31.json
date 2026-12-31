@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-31",
+ "total": 840,
+ "words": [
+  {
+   "n": 261,
+   "hanzi": "课文",
+   "pinyin": "kèwén",
+   "en": "text",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "请读一下这篇课文。",
+     "py": "Qǐng dú yíxià zhè piān kèwén.",
+     "en": "Please read this text."
+    },
+    {
+     "zh": "今天的课文很有意思。",
+     "py": "Jīntiān de kèwén hěn yǒu yìsi.",
+     "en": "Today's text is very interesting."
+    }
+   ]
+  },
+  {
+   "n": 262,
+   "hanzi": "老人",
+   "pinyin": "lǎorén",
+   "en": "old person; the elderly",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "我们应该照顾老人。",
+     "py": "Wǒmen yīnggāi zhàogù lǎorén.",
+     "en": "We should take care of old people."
+    },
+    {
+     "zh": "公园里有很多老人在锻炼。",
+     "py": "Gōngyuán lǐ yǒu hěn duō lǎorén zài duànliàn.",
+     "en": "Many old people are exercising in the park."
+    }
+   ]
+  },
+  {
+   "n": 263,
+   "hanzi": "练",
+   "pinyin": "liàn",
+   "en": "to practice; to train; exercise",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "我每天练一个小时汉字。",
+     "py": "Wǒ měi tiān liàn yí gè xiǎoshí Hànzì.",
+     "en": "I practise Chinese characters for an hour every day."
+    },
+    {
+     "zh": "他正在练唱歌。",
+     "py": "Tā zhèngzài liàn chànggē.",
+     "en": "He is practising singing."
+    }
+   ]
+  },
+  {
+   "n": 264,
+   "hanzi": "聊",
+   "pinyin": "liáo",
+   "en": "(coll.) to chat; (literary) temporarily; for a while",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "我们聊了一个晚上。",
+     "py": "Wǒmen liáo le yí gè wǎnshang.",
+     "en": "We chatted for a whole evening."
+    },
+    {
+     "zh": "有空儿我们聊聊吧。",
+     "py": "Yǒu kòngr wǒmen liáoliao ba.",
+     "en": "Let's have a chat when we have time."
+    }
+   ]
+  },
+  {
+   "n": 265,
+   "hanzi": "留学生",
+   "pinyin": "liúxuéshēng",
+   "en": "international student",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "我们班有很多留学生。",
+     "py": "Wǒmen bān yǒu hěn duō liúxuéshēng.",
+     "en": "There are many international students in our class."
+    },
+    {
+     "zh": "他是从泰国来的留学生。",
+     "py": "Tā shì cóng Tàiguó lái de liúxuéshēng.",
+     "en": "He is an international student from Thailand."
+    }
+   ]
+  },
+  {
+   "n": 266,
+   "hanzi": "楼梯",
+   "pinyin": "lóutī",
+   "en": "stair; staircase",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "电梯坏了，我们走楼梯吧。",
+     "py": "Diàntī huài le, wǒmen zǒu lóutī ba.",
+     "en": "The lift is broken, let's take the stairs."
+    },
+    {
+     "zh": "上下楼梯要小心。",
+     "py": "Shàng xià lóutī yào xiǎoxīn.",
+     "en": "Be careful when going up and down the stairs."
+    }
+   ]
+  },
+  {
+   "n": 267,
+   "hanzi": "路边",
+   "pinyin": "lùbiān",
+   "en": "curb; roadside; wayside",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "路边有很多小吃店。",
+     "py": "Lùbiān yǒu hěn duō xiǎochī diàn.",
+     "en": "There are many snack shops by the roadside."
+    },
+    {
+     "zh": "他把车停在路边。",
+     "py": "Tā bǎ chē tíng zài lùbiān.",
+     "en": "He parked the car at the side of the road."
+    }
+   ]
+  },
+  {
+   "n": 268,
+   "hanzi": "路口",
+   "pinyin": "lùkǒu",
+   "en": "crossing; intersection (of roads)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "前面的路口往右走。",
+     "py": "Qiánmiàn de lùkǒu wǎng yòu zǒu.",
+     "en": "Turn right at the intersection ahead."
+    },
+    {
+     "zh": "我在路口等你。",
+     "py": "Wǒ zài lùkǒu děng nǐ.",
+     "en": "I'll wait for you at the intersection."
+    }
+   ]
+  },
+  {
+   "n": 269,
+   "hanzi": "马路",
+   "pinyin": "mǎlù",
+   "en": "street; road",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "过马路要小心。",
+     "py": "Guò mǎlù yào xiǎoxīn.",
+     "en": "Be careful when crossing the road."
+    },
+    {
+     "zh": "马路对面有一家银行。",
+     "py": "Mǎlù duìmiàn yǒu yì jiā yínháng.",
+     "en": "There is a bank across the road."
+    }
+   ]
+  },
+  {
+   "n": 270,
+   "hanzi": "面前",
+   "pinyin": "miànqián",
+   "en": "in front of; facing; (in the) presence (of)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "他站在我面前。",
+     "py": "Tā zhàn zài wǒ miànqián.",
+     "en": "He is standing in front of me."
+    },
+    {
+     "zh": "在困难面前，我们不要害怕。",
+     "py": "Zài kùnnan miànqián, wǒmen búyào hàipà.",
+     "en": "We should not be afraid in the face of difficulties."
+    }
+   ]
+  },
+  {
+   "n": 271,
+   "hanzi": "名单",
+   "pinyin": "míngdān",
+   "en": "list of names",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "名单上没有我的名字。",
+     "py": "Míngdān shang méiyǒu wǒ de míngzi.",
+     "en": "My name is not on the list."
+    },
+    {
+     "zh": "请把参加比赛的名单给我。",
+     "py": "Qǐng bǎ cānjiā bǐsài de míngdān gěi wǒ.",
+     "en": "Please give me the list of people taking part in the competition."
+    }
+   ]
+  },
+  {
+   "n": 272,
+   "hanzi": "名人",
+   "pinyin": "míngrén",
+   "en": "personage; celebrity",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "他是我们城市的名人。",
+     "py": "Tā shì wǒmen chéngshì de míngrén.",
+     "en": "He is a celebrity in our city."
+    },
+    {
+     "zh": "很多名人都来过这家饭馆。",
+     "py": "Hěn duō míngrén dōu láiguo zhè jiā fànguǎn.",
+     "en": "Many famous people have been to this restaurant."
+    }
+   ]
+  },
+  {
+   "n": 273,
+   "hanzi": "南方",
+   "pinyin": "nánfāng",
+   "en": "south; southern China",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "我是南方人。",
+     "py": "Wǒ shì nánfāng rén.",
+     "en": "I am from the south."
+    },
+    {
+     "zh": "南方的冬天不太冷。",
+     "py": "Nánfāng de dōngtiān bú tài lěng.",
+     "en": "Winter in the south is not too cold."
+    }
+   ]
+  },
+  {
+   "n": 274,
+   "hanzi": "难看",
+   "pinyin": "nánkàn",
+   "en": "ugly; unsightly",
+   "pos": "adj",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "这件衣服真难看。",
+     "py": "Zhè jiàn yīfu zhēn nánkàn.",
+     "en": "This piece of clothing is really ugly."
+    },
+    {
+     "zh": "他的脸色很难看。",
+     "py": "Tā de liǎnsè hěn nánkàn.",
+     "en": "He looks unwell (his face looks terrible)."
+    }
+   ]
+  },
+  {
+   "n": 275,
+   "hanzi": "男人",
+   "pinyin": "nánrén",
+   "en": "a man; a male; men",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "那个男人是谁？",
+     "py": "Nàge nánrén shì shéi?",
+     "en": "Who is that man?"
+    },
+    {
+     "zh": "这是一家男人的衣服店。",
+     "py": "Zhè shì yì jiā nánrén de yīfu diàn.",
+     "en": "This is a men's clothing shop."
+    }
+   ]
+  },
+  {
+   "n": 276,
+   "hanzi": "男生",
+   "pinyin": "nánshēng",
+   "en": "guy (young adult male); male student; boy",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "我们班男生比女生多。",
+     "py": "Wǒmen bān nánshēng bǐ nǚshēng duō.",
+     "en": "There are more boys than girls in our class."
+    },
+    {
+     "zh": "那个男生篮球打得很好。",
+     "py": "Nàge nánshēng lánqiú dǎ de hěn hǎo.",
+     "en": "That boy plays basketball very well."
+    }
+   ]
+  },
+  {
+   "n": 277,
+   "hanzi": "难题",
+   "pinyin": "nántí",
+   "en": "difficult problem",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "这是一个大难题。",
+     "py": "Zhè shì yí gè dà nántí.",
+     "en": "This is a big problem."
+    },
+    {
+     "zh": "他帮我解决了一个难题。",
+     "py": "Tā bāng wǒ jiějué le yí gè nántí.",
+     "en": "He helped me solve a difficult problem."
+    }
+   ]
+  },
+  {
+   "n": 278,
+   "hanzi": "难听",
+   "pinyin": "nántīng",
+   "en": "offensive; unpleasant to hear; coarse",
+   "pos": "adj",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "这个歌真难听。",
+     "py": "Zhège gē zhēn nántīng.",
+     "en": "This song sounds really awful."
+    },
+    {
+     "zh": "别说这么难听的话。",
+     "py": "Bié shuō zhème nántīng de huà.",
+     "en": "Don't say such unpleasant things."
+    }
+   ]
+  },
+  {
+   "n": 279,
+   "hanzi": "牛",
+   "pinyin": "niú",
+   "en": "cow; ox",
+   "pos": "noun, adj",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "草地上有很多牛。",
+     "py": "Cǎodì shang yǒu hěn duō niú.",
+     "en": "There are many cows on the grass."
+    },
+    {
+     "zh": "他属牛。",
+     "py": "Tā shǔ niú.",
+     "en": "He was born in the Year of the Ox."
+    }
+   ]
+  },
+  {
+   "n": 280,
+   "hanzi": "女人",
+   "pinyin": "nǚrén",
+   "en": "woman",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2026-12-31",
+   "examples": [
+    {
+     "zh": "那个女人是我的老师。",
+     "py": "Nàge nǚrén shì wǒ de lǎoshī.",
+     "en": "That woman is my teacher."
+    },
+    {
+     "zh": "这本书是写给女人看的。",
+     "py": "Zhè běn shū shì xiě gěi nǚrén kàn de.",
+     "en": "This book is written for women."
+    }
+   ]
+  }
+ ]
+}

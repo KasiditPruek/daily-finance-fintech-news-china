@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-31",
+  "category": "banking",
+  "title_zh": "一年的最后一天，不少银行会暂停一些业务",
+  "title_en": "On the last day of the year, many banks will pause some services",
+  "paragraphs": [
+    {
+      "zh": "每年12月31日，中国的银行都要把这一年的账算清楚，这叫“年终决算”。最近，不少银行因为这件事发了公告，告诉客户有些业务会停一段时间。",
+      "en": "Every year on December 31, banks in China have to settle their accounts for the whole year. This is called the “year-end closing of accounts”. Recently, many banks have put out announcements because of this, telling customers that some services will stop for a while."
+    },
+    {
+      "zh": "比如，长沙银行的几种贷款产品，从31日晚上6点起不能借钱，也不能还款，第二天上午9点恢复。兴业银行的客户从31日下午5点起不能换外币，也不能往国外汇款，要等到1月1日早上7点。",
+      "en": "For example, with several loan products from Bank of Changsha, customers cannot borrow or repay from 6 p.m. on the 31st, and service resumes at 9 a.m. the next day. Customers of Industrial Bank cannot exchange foreign currency or send money abroad from 5 p.m. on the 31st, and must wait until 7 a.m. on January 1."
+    },
+    {
+      "zh": "一些村镇银行31日下午会早一点儿关门，晚上手机银行和取款机也不能用。",
+      "en": "Some village banks will close a little early on the afternoon of the 31st, and in the evening their mobile banking and cash machines will not work either."
+    },
+    {
+      "zh": "如果想给别的银行的账户汇一大笔钱，最好不要选31日晚上6点到1月3日这段时间。平时的小额转账和手机支付基本没有影响。多家银行还提醒客户：如果31日要还贷款，应该早点儿把钱存好。",
+      "en": "If you want to send a large sum of money to an account at another bank, it is best not to choose the period from 6 p.m. on the 31st to January 3. Everyday small transfers and mobile payments are basically not affected. Several banks also reminded customers: if you have to repay a loan on the 31st, you should deposit the money early."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道",
+    "name_en": "21st Century Business Herald",
+    "url": "https://www.21jingji.com/article/20261230/herald/36714d6e934e39f1d0c0af075d3a8e75.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "暂停",
+      "pinyin": "zàntíng",
+      "en": "to suspend; to pause",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "service; business",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "账",
+      "pinyin": "zhàng",
+      "en": "account; accounts (records of money)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "年终决算",
+      "pinyin": "niánzhōng juésuàn",
+      "en": "year-end closing of accounts",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "en": "announcement; public notice",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "en": "loan; to lend",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "en": "product",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "还款",
+      "pinyin": "huánkuǎn",
+      "en": "to repay a loan; repayment",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "恢复",
+      "pinyin": "huīfù",
+      "en": "to resume; to recover",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "外币",
+      "pinyin": "wàibì",
+      "en": "foreign currency",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "汇款",
+      "pinyin": "huìkuǎn",
+      "en": "to send money; remittance",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "村镇银行",
+      "pinyin": "cūnzhèn yínháng",
+      "en": "village bank (a small bank serving towns and villages)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "手机银行",
+      "pinyin": "shǒujī yínháng",
+      "en": "mobile banking",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "取款机",
+      "pinyin": "qǔkuǎnjī",
+      "en": "cash machine; ATM",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "en": "account",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "汇",
+      "pinyin": "huì",
+      "en": "to send (money); to remit",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "en": "(measure word for sums of money)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "小额",
+      "pinyin": "xiǎo'é",
+      "en": "small-amount",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "en": "transfer; to transfer money",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "基本",
+      "pinyin": "jīběn",
+      "en": "basic; basically",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "多家",
+      "pinyin": "duō jiā",
+      "en": "several (companies, banks)",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "一年",
+      "py": "yì nián",
+      "en": "one year"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "最后",
+      "py": "zuìhòu",
+      "en": "last"
+    },
+    {
+      "w": "一天",
+      "py": "yì tiān",
+      "en": "day; one day"
+    },
+    {
+      "w": "不少",
+      "py": "bùshǎo",
+      "en": "quite a few"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "每年",
+      "py": "měi nián",
+      "en": "every year"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to need to; have to"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(puts the object before the verb)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this"
+    },
+    {
+      "w": "算",
+      "py": "suàn",
+      "en": "to calculate"
+    },
+    {
+      "w": "清楚",
+      "py": "qīngchu",
+      "en": "clear"
+    },
+    {
+      "w": "叫",
+      "py": "jiào",
+      "en": "to call; to be called"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "因为",
+      "py": "yīnwèi",
+      "en": "because"
+    },
+    {
+      "w": "件",
+      "py": "jiàn",
+      "en": "(measure word for matters)"
+    },
+    {
+      "w": "事",
+      "py": "shì",
+      "en": "matter; thing"
+    },
+    {
+      "w": "发",
+      "py": "fā",
+      "en": "to send out; to publish"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "告诉",
+      "py": "gàosu",
+      "en": "to tell"
+    },
+    {
+      "w": "有些",
+      "py": "yǒuxiē",
+      "en": "some"
+    },
+    {
+      "w": "停",
+      "py": "tíng",
+      "en": "to stop"
+    },
+    {
+      "w": "一段时间",
+      "py": "yí duàn shíjiān",
+      "en": "a period of time"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "长沙银行",
+      "py": "Chángshā Yínháng",
+      "en": "Bank of Changsha"
+    },
+    {
+      "w": "几种",
+      "py": "jǐ zhǒng",
+      "en": "several kinds of"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "晚上",
+      "py": "wǎnshang",
+      "en": "evening"
+    },
+    {
+      "w": "点",
+      "py": "diǎn",
+      "en": "o'clock"
+    },
+    {
+      "w": "起",
+      "py": "qǐ",
+      "en": "starting from"
+    },
+    {
+      "w": "不能",
+      "py": "bù néng",
+      "en": "cannot"
+    },
+    {
+      "w": "借钱",
+      "py": "jiè qián",
+      "en": "to borrow money"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "第二天",
+      "py": "dì-èr tiān",
+      "en": "the next day"
+    },
+    {
+      "w": "上午",
+      "py": "shàngwǔ",
+      "en": "morning (before noon)"
+    },
+    {
+      "w": "兴业银行",
+      "py": "Xīngyè Yínháng",
+      "en": "Industrial Bank (a national bank)"
+    },
+    {
+      "w": "下午",
+      "py": "xiàwǔ",
+      "en": "afternoon"
+    },
+    {
+      "w": "换",
+      "py": "huàn",
+      "en": "to exchange"
+    },
+    {
+      "w": "往",
+      "py": "wǎng",
+      "en": "to; towards"
+    },
+    {
+      "w": "国外",
+      "py": "guówài",
+      "en": "abroad"
+    },
+    {
+      "w": "等",
+      "py": "děng",
+      "en": "to wait"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; up to; to arrive at"
+    },
+    {
+      "w": "早上",
+      "py": "zǎoshang",
+      "en": "morning"
+    },
+    {
+      "w": "早",
+      "py": "zǎo",
+      "en": "early"
+    },
+    {
+      "w": "一点儿",
+      "py": "yìdiǎnr",
+      "en": "a little"
+    },
+    {
+      "w": "关门",
+      "py": "guānmén",
+      "en": "to close (a shop, an office)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use; by means of"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "想",
+      "py": "xiǎng",
+      "en": "to want to"
+    },
+    {
+      "w": "给",
+      "py": "gěi",
+      "en": "to; for"
+    },
+    {
+      "w": "别的",
+      "py": "biéde",
+      "en": "other"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "最好",
+      "py": "zuìhǎo",
+      "en": "had better"
+    },
+    {
+      "w": "不要",
+      "py": "búyào",
+      "en": "do not"
+    },
+    {
+      "w": "选",
+      "py": "xuǎn",
+      "en": "to choose"
+    },
+    {
+      "w": "段",
+      "py": "duàn",
+      "en": "period; section (measure word)"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time"
+    },
+    {
+      "w": "平时",
+      "py": "píngshí",
+      "en": "usually; everyday"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "there is no; not have"
+    },
+    {
+      "w": "影响",
+      "py": "yǐngxiǎng",
+      "en": "effect; to affect"
+    },
+    {
+      "w": "还",
+      "py": "hái / huán",
+      "en": "hái: also; huán: to repay (还贷款)"
+    },
+    {
+      "w": "提醒",
+      "py": "tíxǐng",
+      "en": "to remind; reminder"
+    },
+    {
+      "w": "应该",
+      "py": "yīnggāi",
+      "en": "should"
+    },
+    {
+      "w": "早点儿",
+      "py": "zǎodiǎnr",
+      "en": "a bit earlier"
+    },
+    {
+      "w": "存",
+      "py": "cún",
+      "en": "to deposit; to keep (money)"
+    },
+    {
+      "w": "好",
+      "py": "hǎo",
+      "en": "well; good"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "还款",
+      "pinyin": "huánkuǎn",
+      "pos": "verb / noun",
+      "en": "to repay a loan; repayment",
+      "note": "还 is read huán here, not hái. Common collocations: 按时还款 (repay on time), 提前还款 (repay early), 还款日 (repayment date), 还款账户 (repayment account).",
+      "examples": [
+        {
+          "zh": "银行提醒客户按时还款。",
+          "py": "Yínháng tíxǐng kèhù ànshí huánkuǎn.",
+          "en": "The bank reminds customers to repay on time."
+        },
+        {
+          "zh": "我的信用卡还款日是每个月十号。",
+          "py": "Wǒ de xìnyòngkǎ huánkuǎn rì shì měi gè yuè shí hào.",
+          "en": "My credit card payment date is the tenth of every month."
+        },
+        {
+          "zh": "我们发现，收到短信的用户更愿意提前还款。",
+          "py": "Wǒmen fāxiàn, shōudào duǎnxìn de yònghù gèng yuànyì tíqián huánkuǎn.",
+          "en": "We found that users who receive a text message are more willing to repay early."
+        }
+      ]
+    },
+    {
+      "hanzi": "汇款",
+      "pinyin": "huìkuǎn",
+      "pos": "verb / noun",
+      "en": "to send money; remittance",
+      "note": "Sending money through a bank, often to another city or country. Common collocations: 跨境汇款 (cross-border remittance), 往国外汇款 (send money abroad), 收到汇款 (receive a remittance). 转账 is the everyday word for a transfer.",
+      "examples": [
+        {
+          "zh": "这家银行降低了往泰国汇款的费用。",
+          "py": "Zhè jiā yínháng jiàngdī le wǎng Tàiguó huìkuǎn de fèiyong.",
+          "en": "This bank has lowered the fee for sending money to Thailand."
+        },
+        {
+          "zh": "爸爸每个月给在北京上学的姐姐汇款。",
+          "py": "Bàba měi gè yuè gěi zài Běijīng shàngxué de jiějie huìkuǎn.",
+          "en": "Every month Dad sends money to my older sister, who studies in Beijing."
+        },
+        {
+          "zh": "这张表格里有上个月每天的汇款数量。",
+          "py": "Zhè zhāng biǎogé lǐ yǒu shàng gè yuè měi tiān de huìkuǎn shùliàng.",
+          "en": "This table has the number of remittances for each day last month."
+        }
+      ]
+    }
+  ]
+}

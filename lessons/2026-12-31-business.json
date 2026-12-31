@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-31",
+  "category": "business",
+  "title_zh": "外卖平台做补贴活动，以后要早7天告诉大家规则",
+  "title_en": "Food delivery platforms will have to tell everyone the rules 7 days before subsidy campaigns",
+  "paragraphs": [
+    {
+      "zh": "点外卖的时候，我们常常能收到平台送的红包。这就是补贴：平台花钱，让顾客买得更便宜。12月30日，国家市场监督管理总局公布了十条规定，专门管理外卖平台的补贴。",
+      "en": "When ordering takeaway food, we often receive red packets (vouchers) from the platform. This is a subsidy: the platform spends money so that customers can buy more cheaply. On December 30, the State Administration for Market Regulation published ten rules specifically to manage food delivery platforms’ subsidies."
+    },
+    {
+      "zh": "平台开始活动以前，至少要提前7天说明主要的规则，比如补贴多少钱、哪天开始、哪天结束。",
+      "en": "Before a campaign starts, a platform must explain the main rules at least 7 days in advance, for example how much the subsidy is, which day it starts and which day it ends."
+    },
+    {
+      "zh": "商家可以自己决定参加不参加，平台不能逼他们。补贴的钱也不能让商家或者骑手来出。另外，平台的活动不能让商家赔钱卖东西，也就是说，价格不能比成本还低。",
+      "en": "Merchants can decide for themselves whether to take part, and platforms cannot force them. Merchants and delivery riders also cannot be made to pay for the subsidies. In addition, platform campaigns cannot make merchants sell at a loss; in other words, prices cannot be lower than cost."
+    },
+    {
+      "zh": "平台之间可以竞争，但是应该比服务和质量，不能长时间用很多补贴来影响别人做生意。如果有人发现平台违反了规定，可以向有关部门举报。",
+      "en": "Platforms can compete with each other, but they should compete on service and quality, and cannot use large subsidies over a long time to affect other companies’ business. Anyone who finds that a platform has broken the rules can report it to the relevant authorities."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道（转载自新华财经）",
+    "name_en": "21st Century Business Herald (republished from Xinhua Finance)",
+    "url": "https://www.21jingji.com/article/20261230/herald/cd527a6763aa134bcdd74d2db4737267.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "外卖",
+      "pinyin": "wàimài",
+      "en": "takeaway food; food delivery",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "平台",
+      "pinyin": "píngtái",
+      "en": "platform",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "补贴",
+      "pinyin": "bǔtiē",
+      "en": "subsidy; to subsidize",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "规则",
+      "pinyin": "guīzé",
+      "en": "rule; regulation",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "红包",
+      "pinyin": "hóngbāo",
+      "en": "red packet; money voucher given in an app",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "国家市场监督管理总局",
+      "pinyin": "Guójiā Shìchǎng Jiāndū Guǎnlǐ Zǒngjú",
+      "en": "State Administration for Market Regulation (SAMR)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "商家",
+      "pinyin": "shāngjiā",
+      "en": "merchant; business",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "逼",
+      "pinyin": "bī",
+      "en": "to force",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "骑手",
+      "pinyin": "qíshǒu",
+      "en": "delivery rider; rider",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "赔钱",
+      "pinyin": "péiqián",
+      "en": "to lose money (in business); to pay compensation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "也就是说",
+      "pinyin": "yě jiùshì shuō",
+      "en": "in other words",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "成本",
+      "pinyin": "chéngběn",
+      "en": "cost",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "之间",
+      "pinyin": "zhījiān",
+      "en": "between; among",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "长时间",
+      "pinyin": "cháng shíjiān",
+      "en": "for a long time",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "做生意",
+      "pinyin": "zuò shēngyi",
+      "en": "to do business",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "违反",
+      "pinyin": "wéifǎn",
+      "en": "to violate; to break (rules)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "en": "relevant; related",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "en": "department; authority",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "举报",
+      "pinyin": "jǔbào",
+      "en": "to report (wrongdoing)",
+      "hsk": "HSK 7–9"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do"
+    },
+    {
+      "w": "活动",
+      "py": "huódòng",
+      "en": "activity; promotion"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to need to; have to"
+    },
+    {
+      "w": "早",
+      "py": "zǎo",
+      "en": "early; earlier"
+    },
+    {
+      "w": "天",
+      "py": "tiān",
+      "en": "day"
+    },
+    {
+      "w": "告诉",
+      "py": "gàosu",
+      "en": "to tell"
+    },
+    {
+      "w": "大家",
+      "py": "dàjiā",
+      "en": "everyone"
+    },
+    {
+      "w": "点",
+      "py": "diǎn",
+      "en": "to order (food)"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "我们",
+      "py": "wǒmen",
+      "en": "we"
+    },
+    {
+      "w": "常常",
+      "py": "chángcháng",
+      "en": "often"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "收到",
+      "py": "shōudào",
+      "en": "to receive"
+    },
+    {
+      "w": "送",
+      "py": "sòng",
+      "en": "to give (as a gift)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this; these"
+    },
+    {
+      "w": "就是",
+      "py": "jiù shì",
+      "en": "is exactly; means"
+    },
+    {
+      "w": "花钱",
+      "py": "huā qián",
+      "en": "to spend money"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; to have"
+    },
+    {
+      "w": "顾客",
+      "py": "gùkè",
+      "en": "customer"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "得",
+      "py": "de",
+      "en": "(links a verb to how it is done)"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "便宜",
+      "py": "piányi",
+      "en": "to be cheaper; cheap"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "十",
+      "py": "shí",
+      "en": "ten"
+    },
+    {
+      "w": "条",
+      "py": "tiáo",
+      "en": "(measure word for rules)"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "rule; regulation"
+    },
+    {
+      "w": "专门",
+      "py": "zhuānmén",
+      "en": "specially"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "至少",
+      "py": "zhìshǎo",
+      "en": "at least"
+    },
+    {
+      "w": "提前",
+      "py": "tíqián",
+      "en": "in advance"
+    },
+    {
+      "w": "说明",
+      "py": "shuōmíng",
+      "en": "to explain"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "多少",
+      "py": "duōshao",
+      "en": "how much"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "哪",
+      "py": "nǎ",
+      "en": "which"
+    },
+    {
+      "w": "结束",
+      "py": "jiéshù",
+      "en": "to end; to finish"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide"
+    },
+    {
+      "w": "参加",
+      "py": "cānjiā",
+      "en": "to take part"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "不能",
+      "py": "bù néng",
+      "en": "cannot"
+    },
+    {
+      "w": "他们",
+      "py": "tāmen",
+      "en": "they; them"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "to; in order to"
+    },
+    {
+      "w": "出",
+      "py": "chū",
+      "en": "to pay; to put up (money)"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "东西",
+      "py": "dōngxi",
+      "en": "things"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than (比成本还低); to compete on (比服务)"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "even (比…还低: even lower than)"
+    },
+    {
+      "w": "低",
+      "py": "dī",
+      "en": "low"
+    },
+    {
+      "w": "竞争",
+      "py": "jìngzhēng",
+      "en": "to compete"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "应该",
+      "py": "yīnggāi",
+      "en": "should"
+    },
+    {
+      "w": "服务",
+      "py": "fúwù",
+      "en": "service"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "质量",
+      "py": "zhìliàng",
+      "en": "quality"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use; by means of"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "影响",
+      "py": "yǐngxiǎng",
+      "en": "to affect"
+    },
+    {
+      "w": "别人",
+      "py": "biérén",
+      "en": "other people"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "有人",
+      "py": "yǒu rén",
+      "en": "someone"
+    },
+    {
+      "w": "发现",
+      "py": "fāxiàn",
+      "en": "to discover; to find"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "to; towards"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "成本",
+      "pinyin": "chéngběn",
+      "pos": "noun",
+      "en": "cost",
+      "note": "The money needed to make or provide something. Common collocations: 降低成本 (cut costs), 成本上升 (costs rise), 低于成本 (below cost), 人工成本 (labour cost).",
+      "examples": [
+        {
+          "zh": "因为电池更便宜了，这家车企的成本下降了百分之五。",
+          "py": "Yīnwèi diànchí gèng piányi le, zhè jiā chēqǐ de chéngběn xiàjiàng le bǎi fēn zhī wǔ.",
+          "en": "Because batteries became cheaper, this carmaker’s costs fell by 5%."
+        },
+        {
+          "zh": "自己做饭的成本比去餐厅低多了。",
+          "py": "Zìjǐ zuòfàn de chéngběn bǐ qù cāntīng dī duō le.",
+          "en": "Cooking for yourself costs much less than going to a restaurant."
+        },
+        {
+          "zh": "我们算了一下，吸引一个新用户的成本是二十块钱。",
+          "py": "Wǒmen suàn le yíxià, xīyǐn yí gè xīn yònghù de chéngběn shì èrshí kuài qián.",
+          "en": "We worked it out: the cost of attracting one new user is 20 yuan."
+        }
+      ]
+    },
+    {
+      "hanzi": "商家",
+      "pinyin": "shāngjiā",
+      "pos": "noun",
+      "en": "merchant; shop; seller",
+      "note": "A shop or business that sells on a platform or offline. Common collocations: 平台商家 (platform merchants), 餐饮商家 (food merchants), 联系商家 (contact the seller). 商户 is similar and more common in payments.",
+      "examples": [
+        {
+          "zh": "这个电商平台今年吸引了三万多个新商家。",
+          "py": "Zhè ge diànshāng píngtái jīnnián xīyǐn le sān wàn duō gè xīn shāngjiā.",
+          "en": "This e-commerce platform has attracted more than 30,000 new merchants this year."
+        },
+        {
+          "zh": "衣服的颜色不对，我马上联系了商家。",
+          "py": "Yīfu de yánsè bú duì, wǒ mǎshàng liánxì le shāngjiā.",
+          "en": "The colour of the clothes was wrong, so I contacted the seller right away."
+        },
+        {
+          "zh": "请把每个商家的订单数量放在表格里。",
+          "py": "Qǐng bǎ měi gè shāngjiā de dìngdān shùliàng fàng zài biǎogé lǐ.",
+          "en": "Please put the number of orders for each merchant in the table."
+        }
+      ]
+    }
+  ]
+}

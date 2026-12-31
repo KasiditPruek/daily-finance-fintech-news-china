@@ -1,0 +1,652 @@
+{
+  "date": "2026-12-31",
+  "category": "finance",
+  "title_zh": "美联储公布会议记录，官员们还在担心物价太高",
+  "title_en": "The Fed publishes its meeting record; officials are still worried that prices are too high",
+  "paragraphs": [
+    {
+      "zh": "北京时间12月31日早上，美联储公布了这个月的会议记录。美联储就是美国的中央银行，它通过提高或者降低利率来管理物价。",
+      "en": "On the morning of December 31, Beijing time, the Federal Reserve published the record of this month’s meeting. The Fed is the central bank of the United States, and it manages prices by raising or lowering interest rates."
+    },
+    {
+      "zh": "在这次会议上，12位官员都同意加息0.25个百分点。现在美国的基准利率在4%到4.25%之间。从今年9月到现在，美联储已经加息两次了。",
+      "en": "At this meeting, all 12 officials agreed to raise rates by 0.25 percentage points. The US benchmark interest rate is now between 4% and 4.25%. From September this year until now, the Fed has raised rates twice."
+    },
+    {
+      "zh": "记录里写着，官员们担心通货膨胀。美联储希望物价一年只涨2%左右，但是最近快六年了，一直没有做到。不算食品和能源，现在的数字是3.4%。官员们说，原因有三个：建数据中心需要很多材料，能源很贵，关税也让成本变高了。",
+      "en": "The record says that officials are worried about inflation. The Fed wants prices to rise by only about 2% a year, but for almost six years now this has not been achieved. Not counting food and energy, the figure is now 3.4%. Officials said there are three reasons: building data centres needs a lot of materials, energy is expensive, and tariffs have also pushed up costs."
+    },
+    {
+      "zh": "差不多所有参加会议的人都表示，如果情况和他们想的一样，以后再加息是合适的。有几位官员还谈到了一次加0.5个百分点，不过最后大家还是选了0.25。",
+      "en": "Almost everyone at the meeting said that if things go as they expect, raising rates again later would be appropriate. A few officials also talked about raising rates by 0.5 percentage points at one time, but in the end everyone still chose 0.25."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103514416.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "美联储",
+      "pinyin": "Měiliánchǔ",
+      "en": "the Federal Reserve (the US central bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "en": "to announce; to publish",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jìlù",
+      "en": "record; to record",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "官员",
+      "pinyin": "guānyuán",
+      "en": "official",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "物价",
+      "pinyin": "wùjià",
+      "en": "prices (of goods in general)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "中央银行",
+      "pinyin": "zhōngyāng yínháng",
+      "en": "central bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "加息",
+      "pinyin": "jiāxī",
+      "en": "to raise interest rates",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "en": "percentage point",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "基准利率",
+      "pinyin": "jīzhǔn lìlǜ",
+      "en": "benchmark interest rate",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "之间",
+      "pinyin": "zhījiān",
+      "en": "between; among",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "通货膨胀",
+      "pinyin": "tōnghuò péngzhàng",
+      "en": "inflation",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "涨",
+      "pinyin": "zhǎng",
+      "en": "to rise (prices, numbers)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "食品",
+      "pinyin": "shípǐn",
+      "en": "food",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "能源",
+      "pinyin": "néngyuán",
+      "en": "energy (oil, gas, power)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "建",
+      "pinyin": "jiàn",
+      "en": "to build",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "数据中心",
+      "pinyin": "shùjù zhōngxīn",
+      "en": "data centre",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "关税",
+      "pinyin": "guānshuì",
+      "en": "tariff; customs duty",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "成本",
+      "pinyin": "chéngběn",
+      "en": "cost",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "会议",
+      "py": "huìyì",
+      "en": "meeting"
+    },
+    {
+      "w": "们",
+      "py": "men",
+      "en": "(plural ending for people)"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "still; also"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at (在担心: is worrying)"
+    },
+    {
+      "w": "担心",
+      "py": "dānxīn",
+      "en": "to worry"
+    },
+    {
+      "w": "太高",
+      "py": "tài gāo",
+      "en": "too high"
+    },
+    {
+      "w": "北京",
+      "py": "Běijīng",
+      "en": "Beijing"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "早上",
+      "py": "zǎoshang",
+      "en": "morning"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or change)"
+    },
+    {
+      "w": "这个",
+      "py": "zhège",
+      "en": "this"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "就是",
+      "py": "jiù shì",
+      "en": "is exactly; means"
+    },
+    {
+      "w": "美国",
+      "py": "Měiguó",
+      "en": "the United States"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "by means of; through"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "降低",
+      "py": "jiàngdī",
+      "en": "to lower"
+    },
+    {
+      "w": "来",
+      "py": "lái",
+      "en": "in order to"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this; these"
+    },
+    {
+      "w": "次",
+      "py": "cì",
+      "en": "time (measure word for events)"
+    },
+    {
+      "w": "上",
+      "py": "shang",
+      "en": "on"
+    },
+    {
+      "w": "位",
+      "py": "wèi",
+      "en": "(polite measure word for people)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "同意",
+      "py": "tóngyì",
+      "en": "to agree"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; up to; to arrive at"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "两次",
+      "py": "liǎng cì",
+      "en": "twice"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "写",
+      "py": "xiě",
+      "en": "to write"
+    },
+    {
+      "w": "着",
+      "py": "zhe",
+      "en": "(shows a continuing state)"
+    },
+    {
+      "w": "希望",
+      "py": "xīwàng",
+      "en": "to hope; to want"
+    },
+    {
+      "w": "一年",
+      "py": "yì nián",
+      "en": "one year"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "左右",
+      "py": "zuǒyòu",
+      "en": "about; around"
+    },
+    {
+      "w": "但是",
+      "py": "dànshì",
+      "en": "but"
+    },
+    {
+      "w": "最近",
+      "py": "zuìjìn",
+      "en": "recently"
+    },
+    {
+      "w": "快",
+      "py": "kuài",
+      "en": "almost; nearly"
+    },
+    {
+      "w": "六",
+      "py": "liù",
+      "en": "six"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "一直",
+      "py": "yìzhí",
+      "en": "all along; the whole time"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "there is no; not have"
+    },
+    {
+      "w": "做到",
+      "py": "zuòdào",
+      "en": "to achieve"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "算",
+      "py": "suàn",
+      "en": "to count; to include"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and; with"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "number; figure"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "说",
+      "py": "shuō",
+      "en": "to say"
+    },
+    {
+      "w": "原因",
+      "py": "yuányīn",
+      "en": "reason"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "三个",
+      "py": "sān gè",
+      "en": "three"
+    },
+    {
+      "w": "需要",
+      "py": "xūyào",
+      "en": "to need"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "材料",
+      "py": "cáiliào",
+      "en": "material"
+    },
+    {
+      "w": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "w": "贵",
+      "py": "guì",
+      "en": "expensive"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "让",
+      "py": "ràng",
+      "en": "to let; to have"
+    },
+    {
+      "w": "变",
+      "py": "biàn",
+      "en": "to become"
+    },
+    {
+      "w": "高",
+      "py": "gāo",
+      "en": "high"
+    },
+    {
+      "w": "差不多",
+      "py": "chàbuduō",
+      "en": "almost"
+    },
+    {
+      "w": "所有",
+      "py": "suǒyǒu",
+      "en": "all"
+    },
+    {
+      "w": "参加",
+      "py": "cānjiā",
+      "en": "to take part"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; people"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to express"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "情况",
+      "py": "qíngkuàng",
+      "en": "situation"
+    },
+    {
+      "w": "他们",
+      "py": "tāmen",
+      "en": "they; them"
+    },
+    {
+      "w": "想",
+      "py": "xiǎng",
+      "en": "to think; to expect"
+    },
+    {
+      "w": "一样",
+      "py": "yíyàng",
+      "en": "the same"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "again"
+    },
+    {
+      "w": "合适",
+      "py": "héshì",
+      "en": "suitable; appropriate"
+    },
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "a few"
+    },
+    {
+      "w": "谈到",
+      "py": "tán dào",
+      "en": "to talk about"
+    },
+    {
+      "w": "一次",
+      "py": "yí cì",
+      "en": "at one time; once"
+    },
+    {
+      "w": "加",
+      "py": "jiā",
+      "en": "to add; to raise by"
+    },
+    {
+      "w": "不过",
+      "py": "búguò",
+      "en": "but"
+    },
+    {
+      "w": "最后",
+      "py": "zuìhòu",
+      "en": "in the end"
+    },
+    {
+      "w": "大家",
+      "py": "dàjiā",
+      "en": "everyone"
+    },
+    {
+      "w": "还是",
+      "py": "háishi",
+      "en": "still; in the end"
+    },
+    {
+      "w": "选",
+      "py": "xuǎn",
+      "en": "to choose"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "加息",
+      "pinyin": "jiāxī",
+      "pos": "verb",
+      "en": "to raise interest rates",
+      "note": "Used mostly for central banks. The opposite is 降息 (to cut rates). Common collocations: 加息0.25个百分点 (raise rates by 0.25 points), 宣布加息 (announce a rate rise), 停止加息 (stop raising rates).",
+      "examples": [
+        {
+          "zh": "中央银行昨天宣布加息，股市马上下跌了。",
+          "py": "Zhōngyāng yínháng zuótiān xuānbù jiāxī, gǔshì mǎshàng xiàdiē le.",
+          "en": "The central bank announced a rate rise yesterday, and the stock market fell right away."
+        },
+        {
+          "zh": "听说要加息，他决定先不买房子了。",
+          "py": "Tīngshuō yào jiāxī, tā juédìng xiān bù mǎi fángzi le.",
+          "en": "Hearing that rates were going to rise, he decided not to buy a home for now."
+        },
+        {
+          "zh": "加息以后，我们平台上申请贷款的人少了。",
+          "py": "Jiāxī yǐhòu, wǒmen píngtái shàng shēnqǐng dàikuǎn de rén shǎo le.",
+          "en": "After the rate rise, fewer people applied for loans on our platform."
+        }
+      ]
+    },
+    {
+      "hanzi": "通货膨胀",
+      "pinyin": "tōnghuò péngzhàng",
+      "pos": "noun",
+      "en": "inflation",
+      "note": "Prices in general keep rising. Often shortened to 通胀. Common collocations: 通货膨胀率 (inflation rate), 控制通货膨胀 (control inflation), 通胀压力 (inflation pressure).",
+      "examples": [
+        {
+          "zh": "这个国家去年的通货膨胀率是百分之三。",
+          "py": "Zhè ge guójiā qùnián de tōnghuò péngzhàng lǜ shì bǎi fēn zhī sān.",
+          "en": "This country’s inflation rate was 3% last year."
+        },
+        {
+          "zh": "因为通货膨胀，一碗面比以前贵了五块钱。",
+          "py": "Yīnwèi tōnghuò péngzhàng, yì wǎn miàn bǐ yǐqián guì le wǔ kuài qián.",
+          "en": "Because of inflation, a bowl of noodles costs 5 yuan more than before."
+        },
+        {
+          "zh": "做报告的时候，别忘了考虑通货膨胀的影响。",
+          "py": "Zuò bàogào de shíhou, bié wàng le kǎolǜ tōnghuò péngzhàng de yǐngxiǎng.",
+          "en": "When you write the report, don’t forget to consider the effect of inflation."
+        }
+      ]
+    }
+  ]
+}
