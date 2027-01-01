@@ -1,0 +1,519 @@
+{
+  "date": "2027-01-01",
+  "category": "banking",
+  "title_zh": "准备了18年，东莞银行这次还是没能上市",
+  "title_en": "After 18 years of preparing, Bank of Dongguan has still not managed to go public",
+  "paragraphs": [
+    {
+      "zh": "12月31日，东莞银行和帮它上市的证券公司一起撤回了申请，所以深圳证券交易所停止了审核。上市就是公司在证券交易所向大家卖自己的股票。",
+      "en": "On December 31, Bank of Dongguan and the securities company helping it go public withdrew the application together, so the Shenzhen Stock Exchange stopped its review. Going public means a company sells its own shares to everyone on a stock exchange."
+    },
+    {
+      "zh": "东莞银行是广东的一家城市商业银行。它最大的股东是东莞市财政局，持有21.16%的股份。银行本来打算通过上市得到84亿元。",
+      "en": "Bank of Dongguan is a city commercial bank in Guangdong. Its largest shareholder is the Dongguan finance bureau, which holds 21.16% of the shares. The bank had originally planned to raise 8.4 billion yuan by going public."
+    },
+    {
+      "zh": "这条路走了很久。2008年，东莞银行第一次交材料。2014年，审核停止了。2018年，它重新开始准备。2023年，它的申请转到了深圳证券交易所。",
+      "en": "It has been a long road. In 2008, Bank of Dongguan handed in its documents for the first time. In 2014, the review stopped. In 2018, it started preparing again. In 2023, its application was transferred to the Shenzhen Stock Exchange."
+    },
+    {
+      "zh": "这几年，银行赚的钱变少了。2023年的净利润是40.67亿元，2025年只有30.82亿元。净息差也从1.61%下降到了1.19%。银行表示，市场利率下降是原因之一。另外，不良贷款率以前是0.93%，后来升到了1.1%。",
+      "en": "In the past few years, the bank has earned less money. Net profit was 4.067 billion yuan in 2023 but only 3.082 billion yuan in 2025. The net interest margin also fell from 1.61% to 1.19%. The bank said that falling market interest rates were one of the reasons. In addition, the bad-loan ratio used to be 0.93% and later rose to 1.1%."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103516087.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "en": "to list on a stock exchange; to come onto the market",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "证券公司",
+      "pinyin": "zhèngquàn gōngsī",
+      "en": "securities company; brokerage",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "撤回",
+      "pinyin": "chèhuí",
+      "en": "to withdraw; to take back",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "证券交易所",
+      "pinyin": "zhèngquàn jiāoyìsuǒ",
+      "en": "stock exchange",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "停止",
+      "pinyin": "tíngzhǐ",
+      "en": "to stop",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "审核",
+      "pinyin": "shěnhé",
+      "en": "to review and check; review",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; shares",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "城市商业银行",
+      "pinyin": "chéngshì shāngyè yínháng",
+      "en": "city commercial bank",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股东",
+      "pinyin": "gǔdōng",
+      "en": "shareholder",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "财政局",
+      "pinyin": "cáizhèngjú",
+      "en": "(local) finance bureau",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "持有",
+      "pinyin": "chíyǒu",
+      "en": "to hold (shares, assets)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "股份",
+      "pinyin": "gǔfèn",
+      "en": "shares; stake",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "净利润",
+      "pinyin": "jìnglìrùn",
+      "en": "net profit",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "净息差",
+      "pinyin": "jìngxīchā",
+      "en": "net interest margin",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "en": "to fall; to go down",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "en": "market",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "en": "interest rate",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "之一",
+      "pinyin": "zhī yī",
+      "en": "one of",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "不良贷款率",
+      "pinyin": "bùliáng dàikuǎn lǜ",
+      "en": "bad-loan ratio; non-performing loan ratio",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "升",
+      "pinyin": "shēng",
+      "en": "to rise",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "准备",
+      "py": "zhǔnbèi",
+      "en": "to prepare"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or a change)"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "东莞银行",
+      "py": "Dōngguǎn Yínháng",
+      "en": "Bank of Dongguan"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "还是",
+      "py": "háishi",
+      "en": "still; in the end"
+    },
+    {
+      "w": "没能",
+      "py": "méi néng",
+      "en": "was not able to"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "帮",
+      "py": "bāng",
+      "en": "to help"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    },
+    {
+      "w": "申请",
+      "py": "shēnqǐng",
+      "en": "application; to apply"
+    },
+    {
+      "w": "所以",
+      "py": "suǒyǐ",
+      "en": "so; therefore"
+    },
+    {
+      "w": "深圳",
+      "py": "Shēnzhèn",
+      "en": "Shenzhen"
+    },
+    {
+      "w": "就是",
+      "py": "jiù shì",
+      "en": "is exactly; means"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "to; towards"
+    },
+    {
+      "w": "大家",
+      "py": "dàjiā",
+      "en": "everyone"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "one's own; oneself"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "广东",
+      "py": "Guǎngdōng",
+      "en": "Guangdong province"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and banks)"
+    },
+    {
+      "w": "最",
+      "py": "zuì",
+      "en": "most"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big"
+    },
+    {
+      "w": "东莞市",
+      "py": "Dōngguǎn Shì",
+      "en": "the city of Dongguan (in Guangdong)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "本来",
+      "py": "běnlái",
+      "en": "originally"
+    },
+    {
+      "w": "打算",
+      "py": "dǎsuàn",
+      "en": "to plan"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "to pass (a law); through"
+    },
+    {
+      "w": "得到",
+      "py": "dédào",
+      "en": "to get"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese money)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this; these"
+    },
+    {
+      "w": "条路",
+      "py": "tiáo lù",
+      "en": "(measure word +) road; path"
+    },
+    {
+      "w": "走",
+      "py": "zǒu",
+      "en": "to walk; to go along"
+    },
+    {
+      "w": "很久",
+      "py": "hěn jiǔ",
+      "en": "a long time"
+    },
+    {
+      "w": "第一",
+      "py": "dì-yī",
+      "en": "first"
+    },
+    {
+      "w": "次",
+      "py": "cì",
+      "en": "(measure word for times)"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to hand in; to pay"
+    },
+    {
+      "w": "材料",
+      "py": "cáiliào",
+      "en": "documents; materials"
+    },
+    {
+      "w": "重新",
+      "py": "chóngxīn",
+      "en": "again; anew"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "转",
+      "py": "zhuǎn",
+      "en": "to transfer"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; up to; by"
+    },
+    {
+      "w": "几",
+      "py": "jǐ",
+      "en": "a few"
+    },
+    {
+      "w": "赚",
+      "py": "zhuàn",
+      "en": "to earn"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "变少",
+      "py": "biàn shǎo",
+      "en": "to become less"
+    },
+    {
+      "w": "只",
+      "py": "zhǐ",
+      "en": "only"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "原因",
+      "py": "yuányīn",
+      "en": "reason"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "other; in addition"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before; in the past"
+    },
+    {
+      "w": "后来",
+      "py": "hòulái",
+      "en": "later; afterwards"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "净息差",
+      "pinyin": "jìngxīchā",
+      "pos": "noun",
+      "en": "net interest margin",
+      "note": "The gap between what a bank earns on loans and what it pays on deposits. Common pairs: 净息差下降 (margin falls), 净息差收窄 (margin narrows).",
+      "examples": [
+        {
+          "zh": "这家银行的净息差只有1.3%。",
+          "py": "Zhè jiā yínháng de jìngxīchā zhǐyǒu bǎi fēn zhī yī diǎn sān.",
+          "en": "This bank's net interest margin is only 1.3%."
+        },
+        {
+          "zh": "贷款利率降低以后，净息差也变小了。",
+          "py": "Dàikuǎn lìlǜ jiàngdī yǐhòu, jìngxīchā yě biàn xiǎo le.",
+          "en": "After loan rates came down, the net interest margin got smaller too."
+        },
+        {
+          "zh": "我朋友在银行工作，吃饭时他给我解释了什么是净息差。",
+          "py": "Wǒ péngyou zài yínháng gōngzuò, chīfàn shí tā gěi wǒ jiěshì le shénme shì jìngxīchā.",
+          "en": "My friend works at a bank, and over dinner he explained to me what a net interest margin is."
+        }
+      ]
+    },
+    {
+      "hanzi": "不良贷款率",
+      "pinyin": "bùliáng dàikuǎn lǜ",
+      "pos": "noun",
+      "en": "bad-loan ratio; non-performing loan ratio",
+      "note": "The share of loans that may not be paid back. Common pairs: 不良贷款率上升 / 下降 (the ratio rises / falls). 不良贷款 = bad loan.",
+      "examples": [
+        {
+          "zh": "去年这家银行的不良贷款率下降到了0.9%。",
+          "py": "Qùnián zhè jiā yínháng de bùliáng dàikuǎn lǜ xiàjiàng dào le bǎi fēn zhī líng diǎn jiǔ.",
+          "en": "Last year this bank's bad-loan ratio fell to 0.9%."
+        },
+        {
+          "zh": "我每个月都要做一张不良贷款率的表格。",
+          "py": "Wǒ měi ge yuè dōu yào zuò yì zhāng bùliáng dàikuǎn lǜ de biǎogé.",
+          "en": "Every month I have to make a table of the bad-loan ratio."
+        },
+        {
+          "zh": "爸爸存钱以前，会先看看银行的不良贷款率高不高。",
+          "py": "Bàba cún qián yǐqián, huì xiān kànkan yínháng de bùliáng dàikuǎn lǜ gāo bu gāo.",
+          "en": "Before Dad deposits money, he first checks whether the bank's bad-loan ratio is high."
+        }
+      ]
+    }
+  ]
+}

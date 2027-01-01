@@ -5880,6 +5880,426 @@
      "en": "This book is written for women."
     }
    ]
+  },
+  {
+   "n": 281,
+   "hanzi": "女生",
+   "pinyin": "nǚshēng",
+   "en": "schoolgirl; female student; girl",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "我们班有十五个女生。",
+     "py": "Wǒmen bān yǒu shíwǔ ge nǚshēng.",
+     "en": "There are fifteen girls in our class."
+    },
+    {
+     "zh": "这个女生学习非常努力。",
+     "py": "Zhège nǚshēng xuéxí fēicháng nǔlì.",
+     "en": "This girl studies very hard."
+    }
+   ]
+  },
+  {
+   "n": 282,
+   "hanzi": "爬",
+   "pinyin": "pá",
+   "en": "to crawl; to climb; to get up or sit up",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "我们明天去爬山。",
+     "py": "Wǒmen míngtiān qù pá shān.",
+     "en": "We are going to climb a mountain tomorrow."
+    },
+    {
+     "zh": "孩子会爬了。",
+     "py": "Háizi huì pá le.",
+     "en": "The baby can crawl now."
+    }
+   ]
+  },
+  {
+   "n": 283,
+   "hanzi": "怕",
+   "pinyin": "pà",
+   "en": "to be afraid; to fear; to be unable to endure",
+   "pos": "verb, adv",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "我怕狗。",
+     "py": "Wǒ pà gǒu.",
+     "en": "I am afraid of dogs."
+    },
+    {
+     "zh": "别怕，我在这儿。",
+     "py": "Bié pà, wǒ zài zhèr.",
+     "en": "Don't be afraid, I'm here."
+    }
+   ]
+  },
+  {
+   "n": 284,
+   "hanzi": "拍照",
+   "pinyin": "pāizhào",
+   "en": "to take a picture",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "这里不能拍照。",
+     "py": "Zhèlǐ bù néng pāizhào.",
+     "en": "You can't take pictures here."
+    },
+    {
+     "zh": "我们一起拍照吧。",
+     "py": "Wǒmen yìqǐ pāizhào ba.",
+     "en": "Let's take a picture together."
+    }
+   ]
+  },
+  {
+   "n": 285,
+   "hanzi": "起",
+   "pinyin": "qǐ",
+   "en": "to rise; to get up",
+   "pos": "verb, measure",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "他从床上起来了。",
+     "py": "Tā cóng chuáng shang qǐlai le.",
+     "en": "He got up from the bed."
+    },
+    {
+     "zh": "大家请起立。",
+     "py": "Dàjiā qǐng qǐlì.",
+     "en": "Everyone, please stand up."
+    }
+   ]
+  },
+  {
+   "n": 286,
+   "hanzi": "汽车",
+   "pinyin": "qìchē",
+   "en": "car; automobile; bus",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "他买了一辆新汽车。",
+     "py": "Tā mǎi le yí liàng xīn qìchē.",
+     "en": "He bought a new car."
+    },
+    {
+     "zh": "路上的汽车真多。",
+     "py": "Lùshang de qìchē zhēn duō.",
+     "en": "There are so many cars on the road."
+    }
+   ]
+  },
+  {
+   "n": 287,
+   "hanzi": "前年",
+   "pinyin": "qiánnián",
+   "en": "the year before last",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "我前年去过北京。",
+     "py": "Wǒ qiánnián qùguo Běijīng.",
+     "en": "I went to Beijing the year before last."
+    },
+    {
+     "zh": "他是前年结婚的。",
+     "py": "Tā shì qiánnián jiéhūn de.",
+     "en": "He got married the year before last."
+    }
+   ]
+  },
+  {
+   "n": 288,
+   "hanzi": "前天",
+   "pinyin": "qiántiān",
+   "en": "the day before yesterday",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "我前天见过他。",
+     "py": "Wǒ qiántiān jiànguo tā.",
+     "en": "I saw him the day before yesterday."
+    },
+    {
+     "zh": "前天下了一场大雨。",
+     "py": "Qiántiān xià le yì cháng dàyǔ.",
+     "en": "It rained heavily the day before yesterday."
+    }
+   ]
+  },
+  {
+   "n": 289,
+   "hanzi": "请客",
+   "pinyin": "qǐngkè",
+   "en": "to give a dinner party; to entertain guests; to invite to dinner",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "今天我请客。",
+     "py": "Jīntiān wǒ qǐngkè.",
+     "en": "Today it's my treat."
+    },
+    {
+     "zh": "他考上大学了，他爸爸要请客。",
+     "py": "Tā kǎoshàng dàxué le, tā bàba yào qǐngkè.",
+     "en": "He got into university, and his dad is going to treat everyone to a meal."
+    }
+   ]
+  },
+  {
+   "n": 290,
+   "hanzi": "秋天",
+   "pinyin": "qiūtiān",
+   "en": "autumn",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "北京的秋天很美。",
+     "py": "Běijīng de qiūtiān hěn měi.",
+     "en": "Autumn in Beijing is beautiful."
+    },
+    {
+     "zh": "秋天天气凉快。",
+     "py": "Qiūtiān tiānqì liángkuai.",
+     "en": "The weather is cool in autumn."
+    }
+   ]
+  },
+  {
+   "n": 291,
+   "hanzi": "球场",
+   "pinyin": "qiúchǎng",
+   "en": "stadium; sports ground; court",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "学校里有两个球场。",
+     "py": "Xuéxiào li yǒu liǎng ge qiúchǎng.",
+     "en": "There are two sports grounds in the school."
+    },
+    {
+     "zh": "他们在球场上踢足球。",
+     "py": "Tāmen zài qiúchǎng shang tī zúqiú.",
+     "en": "They are playing football on the field."
+    }
+   ]
+  },
+  {
+   "n": 292,
+   "hanzi": "认得",
+   "pinyin": "rènde",
+   "en": "to recognize; to remember sth (or sb) on seeing it; to know",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "你还认得我吗？",
+     "py": "Nǐ hái rènde wǒ ma?",
+     "en": "Do you still recognise me?"
+    },
+    {
+     "zh": "这个字我不认得。",
+     "py": "Zhège zì wǒ bú rènde.",
+     "en": "I don't know this character."
+    }
+   ]
+  },
+  {
+   "n": 293,
+   "hanzi": "扫",
+   "pinyin": "sǎo",
+   "en": "to sweep (with a brush or broom); to sweep away; to wipe out",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "我每天扫地。",
+     "py": "Wǒ měi tiān sǎo dì.",
+     "en": "I sweep the floor every day."
+    },
+    {
+     "zh": "请扫一下这个二维码。",
+     "py": "Qǐng sǎo yíxià zhège èrwéimǎ.",
+     "en": "Please scan this QR code."
+    }
+   ]
+  },
+  {
+   "n": 294,
+   "hanzi": "山",
+   "pinyin": "shān",
+   "en": "mountain, hill",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "这座山很高。",
+     "py": "Zhè zuò shān hěn gāo.",
+     "en": "This mountain is very high."
+    },
+    {
+     "zh": "山上有很多树。",
+     "py": "Shān shang yǒu hěn duō shù.",
+     "en": "There are many trees on the mountain."
+    }
+   ]
+  },
+  {
+   "n": 295,
+   "hanzi": "上衣",
+   "pinyin": "shàngyī",
+   "en": "jacket; upper outer garment",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "这件上衣多少钱？",
+     "py": "Zhè jiàn shàngyī duōshao qián?",
+     "en": "How much is this top?"
+    },
+    {
+     "zh": "他穿着一件白色的上衣。",
+     "py": "Tā chuānzhe yí jiàn báisè de shàngyī.",
+     "en": "He is wearing a white top."
+    }
+   ]
+  },
+  {
+   "n": 296,
+   "hanzi": "身边",
+   "pinyin": "shēnbiān",
+   "en": "at one's side; on hand",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "他的身边有很多朋友。",
+     "py": "Tā de shēnbiān yǒu hěn duō péngyou.",
+     "en": "He has many friends around him."
+    },
+    {
+     "zh": "我身边没带钱。",
+     "py": "Wǒ shēnbiān méi dài qián.",
+     "en": "I don't have any money on me."
+    }
+   ]
+  },
+  {
+   "n": 297,
+   "hanzi": "身高",
+   "pinyin": "shēngāo",
+   "en": "(a person's) height",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "你的身高是多少？",
+     "py": "Nǐ de shēngāo shì duōshao?",
+     "en": "How tall are you?"
+    },
+    {
+     "zh": "他身高一米八。",
+     "py": "Tā shēngāo yì mǐ bā.",
+     "en": "He is 1.8 metres tall."
+    }
+   ]
+  },
+  {
+   "n": 298,
+   "hanzi": "声",
+   "pinyin": "shēng",
+   "en": "sound; classifier for sounds; voice",
+   "pos": "noun, measure",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "我听见有人叫了我一声。",
+     "py": "Wǒ tīngjiàn yǒu rén jiào le wǒ yì shēng.",
+     "en": "I heard someone call me."
+    },
+    {
+     "zh": "外面的雨声很大。",
+     "py": "Wàimiàn de yǔshēng hěn dà.",
+     "en": "The sound of the rain outside is loud."
+    }
+   ]
+  },
+  {
+   "n": 299,
+   "hanzi": "市",
+   "pinyin": "shì",
+   "en": "city",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "上海市有两千多万人。",
+     "py": "Shànghǎi Shì yǒu liǎngqiān duō wàn rén.",
+     "en": "Shanghai has more than twenty million people."
+    },
+    {
+     "zh": "他在市里工作。",
+     "py": "Tā zài shì li gōngzuò.",
+     "en": "He works in the city."
+    }
+   ]
+  },
+  {
+   "n": 300,
+   "hanzi": "室",
+   "pinyin": "shì",
+   "en": "room",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-01",
+   "examples": [
+    {
+     "zh": "请到会议室开会。",
+     "py": "Qǐng dào huìyìshì kāihuì.",
+     "en": "Please come to the meeting room for the meeting."
+    },
+    {
+     "zh": "老师在办公室里。",
+     "py": "Lǎoshī zài bàngōngshì li.",
+     "en": "The teacher is in the office."
+    }
+   ]
   }
  ]
 }

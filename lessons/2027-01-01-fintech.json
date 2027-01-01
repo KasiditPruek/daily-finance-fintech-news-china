@@ -1,0 +1,497 @@
+{
+  "date": "2027-01-01",
+  "category": "fintech",
+  "title_zh": "江苏银行的客户，现在也能开数字人民币钱包了",
+  "title_en": "Bank of Jiangsu customers can now open a digital yuan wallet too",
+  "paragraphs": [
+    {
+      "zh": "数字人民币App在12月30日更新了。更新以后，用户可以在App里开江苏银行的钱包。用户有手机号就行，不需要先办这家银行的银行卡。",
+      "en": "On December 30, the digital yuan app was updated. After the update, users can open a Bank of Jiangsu wallet in the app. A mobile phone number is enough; users do not need to get one of the bank's cards first."
+    },
+    {
+      "zh": "数字人民币是人民币的数字形式，由中国人民银行管理。从2026年1月开始，如果是实名钱包，里面的钱也有利息了。",
+      "en": "The digital yuan is the digital form of the renminbi and is managed by the People's Bank of China. Since January 2026, money in real-name wallets has earned interest too."
+    },
+    {
+      "zh": "2026年4月，中国人民银行批准12家银行做这项业务，江苏银行和中信银行都在其中。8月又增加了一些银行，现在一共有30家运营机构。中信银行的钱包也已经可以开了。",
+      "en": "In April 2026, the People's Bank of China approved 12 banks to do this business, with Bank of Jiangsu and China CITIC Bank both among them. More banks were added in August, and there are now 30 operating institutions in total. China CITIC Bank wallets can already be opened as well."
+    },
+    {
+      "zh": "用户可以用数字人民币交生活费用，也可以在食堂吃饭、买菜。公司也能开钱包，用它收款和付款。这次更新还增加了乘车码，在石家庄和青岛，大家可以用手机扫码坐车。",
+      "en": "Users can pay household bills with the digital yuan, and can also use it to eat in canteens and buy groceries. Companies can open wallets too, and use them to receive and make payments. This update also added a transport QR code: in Shijiazhuang and Qingdao, people can scan with their phones to ride."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202612/31182024.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "en": "customer; client",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "数字人民币",
+      "pinyin": "shùzì rénmínbì",
+      "en": "digital yuan; e-CNY",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "钱包",
+      "pinyin": "qiánbāo",
+      "en": "wallet",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "更新",
+      "pinyin": "gēngxīn",
+      "en": "to update",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "en": "user",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "银行卡",
+      "pinyin": "yínhángkǎ",
+      "en": "bank card",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi; Chinese money",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "形式",
+      "pinyin": "xíngshì",
+      "en": "form",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "实名",
+      "pinyin": "shímíng",
+      "en": "real-name (registered with your ID)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "利息",
+      "pinyin": "lìxī",
+      "en": "interest (on money)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "批准",
+      "pinyin": "pīzhǔn",
+      "en": "to approve",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "项",
+      "pinyin": "xiàng",
+      "en": "(measure word for tasks, business, items)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "en": "business; service",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "运营机构",
+      "pinyin": "yùnyíng jīgòu",
+      "en": "operating institution (a bank allowed to run e-CNY)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "费用",
+      "pinyin": "fèiyong",
+      "en": "cost; fee",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "食堂",
+      "pinyin": "shítáng",
+      "en": "canteen",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "收款",
+      "pinyin": "shōukuǎn",
+      "en": "to receive payment",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "乘车码",
+      "pinyin": "chéngchēmǎ",
+      "en": "QR code for taking public transport",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "扫码",
+      "pinyin": "sǎomǎ",
+      "en": "to scan a QR code",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "江苏银行",
+      "py": "Jiāngsū Yínháng",
+      "en": "Bank of Jiangsu"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "现在",
+      "py": "xiànzài",
+      "en": "now"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "能",
+      "py": "néng",
+      "en": "can"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to open (an account, a wallet)"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or a change)"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "里",
+      "py": "lǐ",
+      "en": "in; inside"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "手机号",
+      "py": "shǒujīhào",
+      "en": "mobile phone number"
+    },
+    {
+      "w": "就行",
+      "py": "jiù xíng",
+      "en": "is enough; will do"
+    },
+    {
+      "w": "不",
+      "py": "bù",
+      "en": "not"
+    },
+    {
+      "w": "需要",
+      "py": "xūyào",
+      "en": "to need"
+    },
+    {
+      "w": "先",
+      "py": "xiān",
+      "en": "first"
+    },
+    {
+      "w": "办",
+      "py": "bàn",
+      "en": "to get; to apply for (a card)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this; these"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and banks)"
+    },
+    {
+      "w": "银行",
+      "py": "yínháng",
+      "en": "bank"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "digital; number"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by"
+    },
+    {
+      "w": "中国人民银行",
+      "py": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)"
+    },
+    {
+      "w": "管理",
+      "py": "guǎnlǐ",
+      "en": "to manage; to govern"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "里面",
+      "py": "lǐmiàn",
+      "en": "inside"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "中信银行",
+      "py": "Zhōngxìn Yínháng",
+      "en": "China CITIC Bank"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "w": "其中",
+      "py": "qízhōng",
+      "en": "among them"
+    },
+    {
+      "w": "又",
+      "py": "yòu",
+      "en": "again; more"
+    },
+    {
+      "w": "增加",
+      "py": "zēngjiā",
+      "en": "to add; to increase"
+    },
+    {
+      "w": "一些",
+      "py": "yìxiē",
+      "en": "some"
+    },
+    {
+      "w": "一共",
+      "py": "yígòng",
+      "en": "in total"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to hand in; to pay"
+    },
+    {
+      "w": "生活",
+      "py": "shēnghuó",
+      "en": "daily life"
+    },
+    {
+      "w": "吃饭",
+      "py": "chīfàn",
+      "en": "to eat"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "菜",
+      "py": "cài",
+      "en": "vegetables; food"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "付款",
+      "py": "fùkuǎn",
+      "en": "to pay"
+    },
+    {
+      "w": "这次",
+      "py": "zhè cì",
+      "en": "this time"
+    },
+    {
+      "w": "还",
+      "py": "hái",
+      "en": "also"
+    },
+    {
+      "w": "石家庄",
+      "py": "Shíjiāzhuāng",
+      "en": "Shijiazhuang (a city in Hebei)"
+    },
+    {
+      "w": "青岛",
+      "py": "Qīngdǎo",
+      "en": "Qingdao (a city in Shandong)"
+    },
+    {
+      "w": "大家",
+      "py": "dàjiā",
+      "en": "everyone"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "坐车",
+      "py": "zuò chē",
+      "en": "to take a bus or other transport"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "数字人民币",
+      "pinyin": "shùzì rénmínbì",
+      "pos": "noun",
+      "en": "digital yuan; e-CNY",
+      "note": "Common pairs: 数字人民币钱包 (e-CNY wallet), 用数字人民币付款 (pay with e-CNY), 开通数字人民币 (activate e-CNY).",
+      "examples": [
+        {
+          "zh": "这家银行开始向公司客户提供数字人民币业务。",
+          "py": "Zhè jiā yínháng kāishǐ xiàng gōngsī kèhù tígōng shùzì rénmínbì yèwù.",
+          "en": "This bank has started offering digital yuan services to company customers."
+        },
+        {
+          "zh": "我昨天用数字人民币买了一杯咖啡。",
+          "py": "Wǒ zuótiān yòng shùzì rénmínbì mǎi le yì bēi kāfēi.",
+          "en": "Yesterday I bought a cup of coffee with digital yuan."
+        },
+        {
+          "zh": "请统计一下这个月用数字人民币付款的用户有多少。",
+          "py": "Qǐng tǒngjì yíxià zhège yuè yòng shùzì rénmínbì fùkuǎn de yònghù yǒu duōshao.",
+          "en": "Please count how many users paid with digital yuan this month."
+        }
+      ]
+    },
+    {
+      "hanzi": "扫码",
+      "pinyin": "sǎomǎ",
+      "pos": "verb",
+      "en": "to scan a QR code",
+      "note": "Common pairs: 扫码支付 / 扫码付款 (pay by QR code), 扫码点餐 (scan to order food), 扫码登录 (scan to log in).",
+      "examples": [
+        {
+          "zh": "在中国，很多小商店都可以扫码付款。",
+          "py": "Zài Zhōngguó, hěn duō xiǎo shāngdiàn dōu kěyǐ sǎomǎ fùkuǎn.",
+          "en": "In China, you can pay by QR code at many small shops."
+        },
+        {
+          "zh": "服务员，我们是扫码点菜吗？",
+          "py": "Fúwùyuán, wǒmen shì sǎomǎ diǎn cài ma?",
+          "en": "Waiter, do we scan the code to order?"
+        },
+        {
+          "zh": "数据显示，周末扫码支付的次数比平时多。",
+          "py": "Shùjù xiǎnshì, zhōumò sǎomǎ zhīfù de cìshù bǐ píngshí duō.",
+          "en": "The data shows there are more QR payments at weekends than on normal days."
+        }
+      ]
+    }
+  ]
+}
