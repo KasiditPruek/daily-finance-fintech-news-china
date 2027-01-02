@@ -1,0 +1,582 @@
+{
+  "date": "2027-01-02",
+  "category": "business",
+  "title_zh": "欠的钱还不上，恒大地产被法院宣告破产",
+  "title_en": "Evergrande Real Estate cannot pay off its debts, and a court declares it bankrupt",
+  "paragraphs": [
+    {
+      "zh": "去年12月31日，广州市中级人民法院宣告恒大地产破产。法院表示，这家公司有很多到期的债务还不上，而且它的资产比债务少。",
+      "en": "On December 31 last year, the Guangzhou Intermediate People's Court declared Evergrande Real Estate bankrupt. The court said that the company has many debts that are due and cannot be paid, and that its assets are less than its debts."
+    },
+    {
+      "zh": "恒大地产是恒大集团的房地产公司，主要的生意是盖房子和卖房子。恒大以前是中国最大的房地产企业之一。",
+      "en": "Evergrande Real Estate is the property company of Evergrande Group, and its main business is building and selling homes. Evergrande used to be one of the biggest property companies in China."
+    },
+    {
+      "zh": "这个案子是去年8月开始的。8月21日，广州农商银行的一家支行向法院提出了破产申请，法院当天就受理了。后来，清算组做管理人，检查了公司的资产和债务。在这段时间里，没有人申请重整或者和解。",
+      "en": "This case started in August last year. On August 21, a sub-branch of Guangzhou Rural Commercial Bank filed a bankruptcy application with the court, and the court accepted it the same day. Later, a liquidation team acted as administrator and checked the company's assets and debts. During this time, nobody applied for a reorganization or a settlement."
+    },
+    {
+      "zh": "宣告破产以后，管理人要处理公司的资产，再按照法律规定的顺序把钱还给债权人。另外，去年8月20日，深圳的法院在一审中判恒大地产交70亿元罚金，恒大的创始人许家印被判了无期徒刑。",
+      "en": "After the declaration of bankruptcy, the administrator has to deal with the company's assets and then pay creditors back in the order set by law. In addition, on August 20 last year, a court in Shenzhen ordered Evergrande Real Estate in a first-instance ruling to pay a criminal fine of 7 billion yuan, and Evergrande's founder Xu Jiayin was sentenced to life imprisonment."
+    }
+  ],
+  "source": {
+    "name": "21世纪经济报道（转载自南方+）",
+    "name_en": "21st Century Business Herald (republished from Nanfang Plus)",
+    "url": "https://m.21jingji.com/article/20270101/herald/b6ef41854bba751e5a50c51ead546a98.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "欠",
+      "pinyin": "qiàn",
+      "en": "to owe",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "法院",
+      "pinyin": "fǎyuàn",
+      "en": "court (of law)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "宣告",
+      "pinyin": "xuāngào",
+      "en": "to declare",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "破产",
+      "pinyin": "pòchǎn",
+      "en": "to go bankrupt; bankruptcy",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "中级人民法院",
+      "pinyin": "zhōngjí rénmín fǎyuàn",
+      "en": "intermediate people's court",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "到期",
+      "pinyin": "dàoqī",
+      "en": "to become due; to expire",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "债务",
+      "pinyin": "zhàiwù",
+      "en": "debt",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "资产",
+      "pinyin": "zīchǎn",
+      "en": "assets",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "房地产",
+      "pinyin": "fángdìchǎn",
+      "en": "real estate",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "盖",
+      "pinyin": "gài",
+      "en": "to build; to cover",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "en": "company; enterprise",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "之一",
+      "pinyin": "zhī yī",
+      "en": "one of",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "案子",
+      "pinyin": "ànzi",
+      "en": "(legal) case",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "支行",
+      "pinyin": "zhīháng",
+      "en": "sub-branch (of a bank)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "提出",
+      "pinyin": "tíchū",
+      "en": "to put forward; to propose",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "当天",
+      "pinyin": "dàngtiān",
+      "en": "that day; the same day",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "受理",
+      "pinyin": "shòulǐ",
+      "en": "to accept (a case or an application)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "清算组",
+      "pinyin": "qīngsuànzǔ",
+      "en": "liquidation team",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "管理人",
+      "pinyin": "guǎnlǐrén",
+      "en": "administrator (who manages a bankrupt company's assets)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "重整",
+      "pinyin": "chóngzhěng",
+      "en": "(debt) reorganization; to restructure",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "和解",
+      "pinyin": "héjiě",
+      "en": "settlement; to reach a settlement",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔlǐ",
+      "en": "to handle; to deal with",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "债权人",
+      "pinyin": "zhàiquánrén",
+      "en": "creditor",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "一审",
+      "pinyin": "yīshěn",
+      "en": "first trial; first instance",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "判",
+      "pinyin": "pàn",
+      "en": "to sentence; to rule (in court)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "en": "hundred million",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "罚金",
+      "pinyin": "fájīn",
+      "en": "criminal fine",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "创始人",
+      "pinyin": "chuàngshǐrén",
+      "en": "founder",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "无期徒刑",
+      "pinyin": "wúqī túxíng",
+      "en": "life imprisonment",
+      "hsk": "超纲"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "还不上",
+      "py": "huán bú shàng",
+      "en": "unable to pay back"
+    },
+    {
+      "w": "恒大地产",
+      "py": "Héngdà Dìchǎn",
+      "en": "Evergrande Real Estate (a property company)"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(shows the passive: by)"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "广州市",
+      "py": "Guǎngzhōu Shì",
+      "en": "the city of Guangzhou"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this; these"
+    },
+    {
+      "w": "家",
+      "py": "jiā",
+      "en": "(measure word for companies and banks)"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "而且",
+      "py": "érqiě",
+      "en": "and also"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "比",
+      "py": "bǐ",
+      "en": "than; compared with"
+    },
+    {
+      "w": "少",
+      "py": "shǎo",
+      "en": "less; few"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "恒大集团",
+      "py": "Héngdà Jítuán",
+      "en": "China Evergrande Group"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main; mainly"
+    },
+    {
+      "w": "生意",
+      "py": "shēngyi",
+      "en": "business"
+    },
+    {
+      "w": "房子",
+      "py": "fángzi",
+      "en": "house; flat"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "卖",
+      "py": "mài",
+      "en": "to sell"
+    },
+    {
+      "w": "恒大",
+      "py": "Héngdà",
+      "en": "Evergrande"
+    },
+    {
+      "w": "以前",
+      "py": "yǐqián",
+      "en": "before"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "最",
+      "py": "zuì",
+      "en": "most"
+    },
+    {
+      "w": "大",
+      "py": "dà",
+      "en": "big; large"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "广州农商银行",
+      "py": "Guǎngzhōu Nóngshāng Yínháng",
+      "en": "Guangzhou Rural Commercial Bank"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "向",
+      "py": "xiàng",
+      "en": "to; towards"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or a change)"
+    },
+    {
+      "w": "申请",
+      "py": "shēnqǐng",
+      "en": "application; to apply"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then"
+    },
+    {
+      "w": "后来",
+      "py": "hòulái",
+      "en": "later; afterwards"
+    },
+    {
+      "w": "做",
+      "py": "zuò",
+      "en": "to do; to act as"
+    },
+    {
+      "w": "检查",
+      "py": "jiǎnchá",
+      "en": "to check"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "段",
+      "py": "duàn",
+      "en": "(measure word for a period)"
+    },
+    {
+      "w": "时间",
+      "py": "shíjiān",
+      "en": "time"
+    },
+    {
+      "w": "里",
+      "py": "li",
+      "en": "in; inside"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not have; no"
+    },
+    {
+      "w": "人",
+      "py": "rén",
+      "en": "person; people"
+    },
+    {
+      "w": "或者",
+      "py": "huòzhě",
+      "en": "or"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "要",
+      "py": "yào",
+      "en": "to need to; will"
+    },
+    {
+      "w": "再",
+      "py": "zài",
+      "en": "then; again"
+    },
+    {
+      "w": "按照",
+      "py": "ànzhào",
+      "en": "according to"
+    },
+    {
+      "w": "法律",
+      "py": "fǎlǜ",
+      "en": "law"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "to state (in a rule); rule"
+    },
+    {
+      "w": "顺序",
+      "py": "shùnxù",
+      "en": "order"
+    },
+    {
+      "w": "把",
+      "py": "bǎ",
+      "en": "(puts the object before the verb)"
+    },
+    {
+      "w": "还给",
+      "py": "huángěi",
+      "en": "to give back to"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "深圳",
+      "py": "Shēnzhèn",
+      "en": "Shenzhen"
+    },
+    {
+      "w": "中",
+      "py": "zhōng",
+      "en": "in; during"
+    },
+    {
+      "w": "交",
+      "py": "jiāo",
+      "en": "to hand in; to pay"
+    },
+    {
+      "w": "元",
+      "py": "yuán",
+      "en": "yuan (Chinese money)"
+    },
+    {
+      "w": "许家印",
+      "py": "Xǔ Jiāyìn",
+      "en": "Xu Jiayin (Hui Ka Yan)"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "破产",
+      "pinyin": "pòchǎn",
+      "pos": "verb, noun",
+      "en": "to go bankrupt; bankruptcy",
+      "note": "Used when a company or person cannot pay their debts. Common pairs: 宣告破产 (declare bankrupt), 申请破产 (file for bankruptcy), 公司破产 (a company goes bankrupt).",
+      "examples": [
+        {
+          "zh": "去年有一家大公司向法院申请破产。",
+          "py": "Qùnián yǒu yì jiā dà gōngsī xiàng fǎyuàn shēnqǐng pòchǎn.",
+          "en": "Last year a big company applied to the court for bankruptcy."
+        },
+        {
+          "zh": "那家商店破产了，我的会员卡不能用了。",
+          "py": "Nà jiā shāngdiàn pòchǎn le, wǒ de huìyuánkǎ bù néng yòng le.",
+          "en": "That shop went bankrupt, and my membership card no longer works."
+        },
+        {
+          "zh": "我们在研究这些公司破产的原因。",
+          "py": "Wǒmen zài yánjiū zhèxiē gōngsī pòchǎn de yuányīn.",
+          "en": "We are studying the reasons these companies went bankrupt."
+        }
+      ]
+    },
+    {
+      "hanzi": "债务",
+      "pinyin": "zhàiwù",
+      "pos": "noun",
+      "en": "debt",
+      "note": "Money that a person, company or country owes; more formal than 欠的钱. Common pairs: 还债务 (repay debt), 债务到期 (debt comes due), 债务太多 (too much debt).",
+      "examples": [
+        {
+          "zh": "这家公司的债务下个月到期。",
+          "py": "Zhè jiā gōngsī de zhàiwù xià ge yuè dàoqī.",
+          "en": "This company's debt is due next month."
+        },
+        {
+          "zh": "他努力工作三年，还清了所有债务。",
+          "py": "Tā nǔlì gōngzuò sān nián, huánqīng le suǒyǒu zhàiwù.",
+          "en": "He worked hard for three years and paid off all his debts."
+        },
+        {
+          "zh": "经理让我总结一下这些企业的债务情况。",
+          "py": "Jīnglǐ ràng wǒ zǒngjié yíxià zhèxiē qǐyè de zhàiwù qíngkuàng.",
+          "en": "My manager asked me to summarise the debt situation of these companies."
+        }
+      ]
+    }
+  ]
+}

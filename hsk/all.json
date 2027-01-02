@@ -6300,6 +6300,426 @@
      "en": "The teacher is in the office."
     }
    ]
+  },
+  {
+   "n": 301,
+   "hanzi": "收到",
+   "pinyin": "shōudào",
+   "en": "to receive",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "我收到了你的邮件。",
+     "py": "Wǒ shōudào le nǐ de yóujiàn.",
+     "en": "I received your email."
+    },
+    {
+     "zh": "你收到我的礼物了吗？",
+     "py": "Nǐ shōudào wǒ de lǐwù le ma?",
+     "en": "Did you receive my gift?"
+    }
+   ]
+  },
+  {
+   "n": 302,
+   "hanzi": "受",
+   "pinyin": "shòu",
+   "en": "to receive; to suffer; subjected to",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "这个歌手很受年轻人欢迎。",
+     "py": "Zhège gēshǒu hěn shòu niánqīngrén huānyíng.",
+     "en": "This singer is very popular with young people."
+    },
+    {
+     "zh": "他受了很多苦。",
+     "py": "Tā shòu le hěn duō kǔ.",
+     "en": "He has suffered a lot."
+    }
+   ]
+  },
+  {
+   "n": 303,
+   "hanzi": "刷",
+   "pinyin": "shuā",
+   "en": "to swipe (a card); to paint; to daub",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "睡觉以前要刷牙。",
+     "py": "Shuìjiào yǐqián yào shuāyá.",
+     "en": "You should brush your teeth before going to bed."
+    },
+    {
+     "zh": "我可以刷信用卡吗？",
+     "py": "Wǒ kěyǐ shuā xìnyòngkǎ ma?",
+     "en": "Can I pay by credit card?"
+    }
+   ]
+  },
+  {
+   "n": 304,
+   "hanzi": "四季",
+   "pinyin": "sìjì",
+   "en": "the four seasons",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "这里四季都很暖和。",
+     "py": "Zhèlǐ sìjì dōu hěn nuǎnhuo.",
+     "en": "It is warm here in all four seasons."
+    },
+    {
+     "zh": "一年四季我最喜欢秋天。",
+     "py": "Yì nián sìjì wǒ zuì xǐhuan qiūtiān.",
+     "en": "Of the four seasons of the year, I like autumn best."
+    }
+   ]
+  },
+  {
+   "n": 305,
+   "hanzi": "体育馆",
+   "pinyin": "tǐyùguǎn",
+   "en": "gym; gymnasium; stadium",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "我们在体育馆打篮球。",
+     "py": "Wǒmen zài tǐyùguǎn dǎ lánqiú.",
+     "en": "We play basketball at the gym."
+    },
+    {
+     "zh": "体育馆周末人很多。",
+     "py": "Tǐyùguǎn zhōumò rén hěn duō.",
+     "en": "The gym is crowded at weekends."
+    }
+   ]
+  },
+  {
+   "n": 306,
+   "hanzi": "跳",
+   "pinyin": "tiào",
+   "en": "to jump; to palpitate; to bounce",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "他高兴得跳了起来。",
+     "py": "Tā gāoxìng de tiào le qǐlái.",
+     "en": "He was so happy that he jumped up."
+    },
+    {
+     "zh": "这个孩子跳得真高。",
+     "py": "Zhège háizi tiào de zhēn gāo.",
+     "en": "This child jumps really high."
+    }
+   ]
+  },
+  {
+   "n": 307,
+   "hanzi": "听说",
+   "pinyin": "tīngshuō",
+   "en": "one hears (that); to hear (sth said); hearsay",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "听说你要去中国？",
+     "py": "Tīngshuō nǐ yào qù Zhōngguó?",
+     "en": "I hear you're going to China?"
+    },
+    {
+     "zh": "我听说他已经结婚了。",
+     "py": "Wǒ tīngshuō tā yǐjīng jiéhūn le.",
+     "en": "I heard that he is already married."
+    }
+   ]
+  },
+  {
+   "n": 308,
+   "hanzi": "外地",
+   "pinyin": "wàidì",
+   "en": "other places (outside one's own city)",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "他去外地出差了。",
+     "py": "Tā qù wàidì chūchāi le.",
+     "en": "He has gone to another city on a business trip."
+    },
+    {
+     "zh": "很多外地人来这儿工作。",
+     "py": "Hěn duō wàidìrén lái zhèr gōngzuò.",
+     "en": "Many people from other places come here to work."
+    }
+   ]
+  },
+  {
+   "n": 309,
+   "hanzi": "外卖",
+   "pinyin": "wàimài",
+   "en": "takeout; food delivery",
+   "pos": "verb, noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "今天不想做饭，叫外卖吧。",
+     "py": "Jīntiān bù xiǎng zuòfàn, jiào wàimài ba.",
+     "en": "I don't feel like cooking today; let's order takeout."
+    },
+    {
+     "zh": "我的外卖到了。",
+     "py": "Wǒ de wàimài dào le.",
+     "en": "My takeout has arrived."
+    }
+   ]
+  },
+  {
+   "n": 310,
+   "hanzi": "外语",
+   "pinyin": "wàiyǔ",
+   "en": "foreign language",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "他会说三种外语。",
+     "py": "Tā huì shuō sān zhǒng wàiyǔ.",
+     "en": "He can speak three foreign languages."
+    },
+    {
+     "zh": "学习外语需要多练习。",
+     "py": "Xuéxí wàiyǔ xūyào duō liànxí.",
+     "en": "Learning a foreign language takes a lot of practice."
+    }
+   ]
+  },
+  {
+   "n": 311,
+   "hanzi": "晚点",
+   "pinyin": "wǎndiǎn",
+   "en": "(of trains etc) late; delayed; behind schedule",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "飞机晚点了一个小时。",
+     "py": "Fēijī wǎndiǎn le yí gè xiǎoshí.",
+     "en": "The plane was an hour late."
+    },
+    {
+     "zh": "对不起，火车晚点了。",
+     "py": "Duìbuqǐ, huǒchē wǎndiǎn le.",
+     "en": "Sorry, the train was late."
+    }
+   ]
+  },
+  {
+   "n": 312,
+   "hanzi": "晚会",
+   "pinyin": "wǎnhuì",
+   "en": "evening party",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "今天晚上学校有晚会。",
+     "py": "Jīntiān wǎnshang xuéxiào yǒu wǎnhuì.",
+     "en": "There is an evening party at school tonight."
+    },
+    {
+     "zh": "她在晚会上唱了一个歌。",
+     "py": "Tā zài wǎnhuì shang chàng le yí gè gē.",
+     "en": "She sang a song at the evening party."
+    }
+   ]
+  },
+  {
+   "n": 313,
+   "hanzi": "屋子",
+   "pinyin": "wūzi",
+   "en": "house; room",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "屋子里很暖和。",
+     "py": "Wūzi li hěn nuǎnhuo.",
+     "en": "It is warm in the room."
+    },
+    {
+     "zh": "这间屋子有点儿小。",
+     "py": "Zhè jiān wūzi yǒudiǎnr xiǎo.",
+     "en": "This room is a bit small."
+    }
+   ]
+  },
+  {
+   "n": 314,
+   "hanzi": "西北",
+   "pinyin": "xīběi",
+   "en": "northwest",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "我家在城市的西北边。",
+     "py": "Wǒ jiā zài chéngshì de xīběi bian.",
+     "en": "My home is in the northwest of the city."
+    },
+    {
+     "zh": "他在中国的西北地区工作。",
+     "py": "Tā zài Zhōngguó de xīběi dìqū gōngzuò.",
+     "en": "He works in the northwest region of China."
+    }
+   ]
+  },
+  {
+   "n": 315,
+   "hanzi": "西方",
+   "pinyin": "xīfāng",
+   "en": "the West; the Occident; Western countries",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "太阳从西方下山。",
+     "py": "Tàiyáng cóng xīfāng xià shān.",
+     "en": "The sun sets in the west."
+    },
+    {
+     "zh": "他对西方历史很感兴趣。",
+     "py": "Tā duì xīfāng lìshǐ hěn gǎn xìngqù.",
+     "en": "He is very interested in Western history."
+    }
+   ]
+  },
+  {
+   "n": 316,
+   "hanzi": "西南",
+   "pinyin": "xīnán",
+   "en": "southwest",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "图书馆在学校的西南边。",
+     "py": "Túshūguǎn zài xuéxiào de xīnán bian.",
+     "en": "The library is on the southwest side of the school."
+    },
+    {
+     "zh": "我去过中国西南的很多地方。",
+     "py": "Wǒ qùguo Zhōngguó xīnán de hěn duō dìfang.",
+     "en": "I have been to many places in southwest China."
+    }
+   ]
+  },
+  {
+   "n": 317,
+   "hanzi": "喜爱",
+   "pinyin": "xǐ’ài",
+   "en": "to like; to love; to be fond of",
+   "pos": "verb",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "这是孩子们最喜爱的节目。",
+     "py": "Zhè shì háizimen zuì xǐ'ài de jiémù.",
+     "en": "This is the children's favourite programme."
+    },
+    {
+     "zh": "他很喜爱音乐。",
+     "py": "Tā hěn xǐ'ài yīnyuè.",
+     "en": "He loves music."
+    }
+   ]
+  },
+  {
+   "n": 318,
+   "hanzi": "洗衣机",
+   "pinyin": "xǐyījī",
+   "en": "washing machine; washer",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "我家的洗衣机坏了。",
+     "py": "Wǒ jiā de xǐyījī huài le.",
+     "en": "Our washing machine is broken."
+    },
+    {
+     "zh": "把衣服放进洗衣机里吧。",
+     "py": "Bǎ yīfu fàngjìn xǐyījī li ba.",
+     "en": "Put the clothes in the washing machine."
+    }
+   ]
+  },
+  {
+   "n": 319,
+   "hanzi": "夏天",
+   "pinyin": "xiàtiān",
+   "en": "summer",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "这里的夏天非常热。",
+     "py": "Zhèlǐ de xiàtiān fēicháng rè.",
+     "en": "Summer here is very hot."
+    },
+    {
+     "zh": "夏天我喜欢吃西瓜。",
+     "py": "Xiàtiān wǒ xǐhuan chī xīguā.",
+     "en": "In summer I like to eat watermelon."
+    }
+   ]
+  },
+  {
+   "n": 320,
+   "hanzi": "箱子",
+   "pinyin": "xiāngzi",
+   "en": "suitcase; box; chest",
+   "pos": "noun",
+   "level": "HSK 3",
+   "date": "2027-01-02",
+   "examples": [
+    {
+     "zh": "这个箱子太重了。",
+     "py": "Zhège xiāngzi tài zhòng le.",
+     "en": "This suitcase is too heavy."
+    },
+    {
+     "zh": "箱子里放着很多书。",
+     "py": "Xiāngzi li fàngzhe hěn duō shū.",
+     "en": "There are many books in the box."
+    }
+   ]
   }
  ]
 }

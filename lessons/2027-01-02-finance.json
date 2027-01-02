@@ -1,0 +1,506 @@
+{
+  "date": "2027-01-02",
+  "category": "finance",
+  "title_zh": "去年最后一天，美股跌了，但全年还是涨了",
+  "title_en": "US stocks fell on the last day of last year, but still rose for the whole year",
+  "paragraphs": [
+    {
+      "zh": "12月31日是美国股市去年最后一个交易日。这一天，三个主要的股票指数都跌了：纳指跌了0.96%，标普500跌了0.9%，道指跌了0.88%。股票指数是一个数字，用来表示很多股票的价格一起怎么变化。",
+      "en": "December 31 was the last trading day of last year for the US stock market. On this day, the three main stock indexes all fell: the Nasdaq fell 0.96%, the S&P 500 fell 0.9% and the Dow fell 0.88%. A stock index is a number used to show how the prices of many stocks change together."
+    },
+    {
+      "zh": "到这一天，它们已经连续跌了四个交易日。不过，从全年来看，三个指数都是上涨的。标普500涨了6.14%，纳指涨了5.38%，道指涨了3.03%。",
+      "en": "By this day, they had fallen for four trading days in a row. However, looking at the whole year, all three indexes rose. The S&P 500 rose 6.14%, the Nasdaq rose 5.38% and the Dow rose 3.03%."
+    },
+    {
+      "zh": "铜的价格那天大涨。美国政府决定，从1月1日起，对进口的精炼铜收15%的关税。到2028年1月，关税会提高到30%。同一天，不少铜矿公司的股票也涨了。",
+      "en": "The price of copper rose sharply that day. The US government decided to charge a 15% tariff on imported refined copper from January 1. In January 2028, the tariff will be raised to 30%. On the same day, the stocks of quite a few copper mining companies also rose."
+    },
+    {
+      "zh": "石油也更贵了。布伦特原油涨了7%以上，一桶超过90美元。另外，10年期美国国债的收益率升到了5.204%。",
+      "en": "Oil became more expensive too. Brent crude rose more than 7%, to over 90 US dollars a barrel. In addition, the yield on the 10-year US Treasury bond rose to 5.204%."
+    }
+  ],
+  "source": {
+    "name": "第一财经",
+    "name_en": "Yicai (China Business Network)",
+    "url": "https://www.yicai.com/news/103516257.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "美股",
+      "pinyin": "měigǔ",
+      "en": "US stocks",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "跌",
+      "pinyin": "diē",
+      "en": "to fall (of prices)",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "全年",
+      "pinyin": "quánnián",
+      "en": "the whole year",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "涨",
+      "pinyin": "zhǎng",
+      "en": "to rise (prices, numbers)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "股市",
+      "pinyin": "gǔshì",
+      "en": "stock market",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "交易日",
+      "pinyin": "jiāoyìrì",
+      "en": "trading day",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "en": "stock; shares",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "指数",
+      "pinyin": "zhǐshù",
+      "en": "index",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "纳指",
+      "pinyin": "Nàzhǐ",
+      "en": "Nasdaq Composite index (short name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "道指",
+      "pinyin": "Dàozhǐ",
+      "en": "Dow Jones Industrial Average (short name)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "连续",
+      "pinyin": "liánxù",
+      "en": "in a row; continuous",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "上涨",
+      "pinyin": "shàngzhǎng",
+      "en": "to rise (of prices)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "铜",
+      "pinyin": "tóng",
+      "en": "copper",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "大涨",
+      "pinyin": "dà zhǎng",
+      "en": "to rise sharply",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "en": "government",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "起",
+      "pinyin": "qǐ",
+      "en": "starting from (a time)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "进口",
+      "pinyin": "jìnkǒu",
+      "en": "to import; import",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "精炼铜",
+      "pinyin": "jīngliàntóng",
+      "en": "refined copper",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "关税",
+      "pinyin": "guānshuì",
+      "en": "tariff; customs duty",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "铜矿",
+      "pinyin": "tóngkuàng",
+      "en": "copper mine",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "石油",
+      "pinyin": "shíyóu",
+      "en": "oil; petroleum",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "原油",
+      "pinyin": "yuányóu",
+      "en": "crude oil",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "以上",
+      "pinyin": "yǐshàng",
+      "en": "more than; above",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "桶",
+      "pinyin": "tǒng",
+      "en": "barrel; bucket",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "美元",
+      "pinyin": "měiyuán",
+      "en": "US dollar",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "国债",
+      "pinyin": "guózhài",
+      "en": "government bond; treasury bond",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "收益率",
+      "pinyin": "shōuyìlǜ",
+      "en": "rate of return; yield",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "升",
+      "pinyin": "shēng",
+      "en": "to rise",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "最后",
+      "py": "zuìhòu",
+      "en": "last"
+    },
+    {
+      "w": "一天",
+      "py": "yì tiān",
+      "en": "one day"
+    },
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or a change)"
+    },
+    {
+      "w": "但",
+      "py": "dàn",
+      "en": "but"
+    },
+    {
+      "w": "还是",
+      "py": "háishi",
+      "en": "still; in the end"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "美国",
+      "py": "Měiguó",
+      "en": "the United States"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "这",
+      "py": "zhè",
+      "en": "this; these"
+    },
+    {
+      "w": "三",
+      "py": "sān",
+      "en": "three"
+    },
+    {
+      "w": "主要",
+      "py": "zhǔyào",
+      "en": "main; mainly"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "标普500",
+      "py": "Biāopǔ wǔbǎi",
+      "en": "S&P 500"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "digital; number"
+    },
+    {
+      "w": "用来",
+      "py": "yònglái",
+      "en": "to be used for"
+    },
+    {
+      "w": "表示",
+      "py": "biǎoshì",
+      "en": "to say; to state"
+    },
+    {
+      "w": "很多",
+      "py": "hěn duō",
+      "en": "many"
+    },
+    {
+      "w": "价格",
+      "py": "jiàgé",
+      "en": "price"
+    },
+    {
+      "w": "一起",
+      "py": "yìqǐ",
+      "en": "together"
+    },
+    {
+      "w": "怎么",
+      "py": "zěnme",
+      "en": "how"
+    },
+    {
+      "w": "变化",
+      "py": "biànhuà",
+      "en": "to change; change"
+    },
+    {
+      "w": "到",
+      "py": "dào",
+      "en": "to; up to"
+    },
+    {
+      "w": "它们",
+      "py": "tāmen",
+      "en": "they; them (things)"
+    },
+    {
+      "w": "已经",
+      "py": "yǐjīng",
+      "en": "already"
+    },
+    {
+      "w": "四",
+      "py": "sì",
+      "en": "four"
+    },
+    {
+      "w": "不过",
+      "py": "búguò",
+      "en": "but; however"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "来看",
+      "py": "lái kàn",
+      "en": "judging from; looking at"
+    },
+    {
+      "w": "那天",
+      "py": "nà tiān",
+      "en": "that day"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide; decision"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "对",
+      "py": "duì",
+      "en": "on; to; for"
+    },
+    {
+      "w": "收",
+      "py": "shōu",
+      "en": "to collect; to receive"
+    },
+    {
+      "w": "年",
+      "py": "nián",
+      "en": "year"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "提高",
+      "py": "tígāo",
+      "en": "to raise"
+    },
+    {
+      "w": "同一天",
+      "py": "tóng yì tiān",
+      "en": "the same day"
+    },
+    {
+      "w": "不少",
+      "py": "bùshǎo",
+      "en": "quite a few"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "更",
+      "py": "gèng",
+      "en": "more"
+    },
+    {
+      "w": "贵",
+      "py": "guì",
+      "en": "expensive"
+    },
+    {
+      "w": "布伦特",
+      "py": "Bùlúntè",
+      "en": "Brent (a type of oil used as a price benchmark)"
+    },
+    {
+      "w": "超过",
+      "py": "chāoguò",
+      "en": "to exceed; to go above"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "年期",
+      "py": "nián qī",
+      "en": "-year term (of a bond)"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "指数",
+      "pinyin": "zhǐshù",
+      "pos": "noun",
+      "en": "index",
+      "note": "A number that shows how a group of prices changes. Common pairs: 股票指数 (stock index), 指数上涨 / 下跌 (the index rises / falls), 物价指数 (price index).",
+      "examples": [
+        {
+          "zh": "今天三个指数都上涨了。",
+          "py": "Jīntiān sān gè zhǐshù dōu shàngzhǎng le.",
+          "en": "All three indexes rose today."
+        },
+        {
+          "zh": "我们用一个指数来表示客户满意不满意。",
+          "py": "Wǒmen yòng yí gè zhǐshù lái biǎoshì kèhù mǎnyì bu mǎnyì.",
+          "en": "We use an index to show whether customers are satisfied."
+        },
+        {
+          "zh": "出门跑步以前，她会先看空气质量指数。",
+          "py": "Chūmén pǎobù yǐqián, tā huì xiān kàn kōngqì zhìliàng zhǐshù.",
+          "en": "Before going out for a run, she checks the air quality index first."
+        }
+      ]
+    },
+    {
+      "hanzi": "收益率",
+      "pinyin": "shōuyìlǜ",
+      "pos": "noun",
+      "en": "rate of return; yield",
+      "note": "How much an investment earns, as a percentage. Common pairs: 国债收益率 (government bond yield), 收益率上升 / 下降 (the yield rises / falls), 年化收益率 (annualized return).",
+      "examples": [
+        {
+          "zh": "上个月国债的收益率下降了一点儿。",
+          "py": "Shàng ge yuè guózhài de shōuyìlǜ xiàjiàng le yìdiǎnr.",
+          "en": "Last month the yield on government bonds fell a little."
+        },
+        {
+          "zh": "妈妈问我，这个产品一年的收益率是多少。",
+          "py": "Māma wèn wǒ, zhège chǎnpǐn yì nián de shōuyìlǜ shì duōshao.",
+          "en": "Mum asked me what the yearly return on this product is."
+        },
+        {
+          "zh": "请把这五个产品的收益率放在一张表格里。",
+          "py": "Qǐng bǎ zhè wǔ gè chǎnpǐn de shōuyìlǜ fàng zài yì zhāng biǎogé li.",
+          "en": "Please put the returns of these five products in one table."
+        }
+      ]
+    }
+  ]
+}

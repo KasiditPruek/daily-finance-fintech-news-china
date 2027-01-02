@@ -1,0 +1,590 @@
+{
+  "date": "2027-01-02",
+  "category": "fintech",
+  "title_zh": "数字人民币写进了法律，今年4月开始生效",
+  "title_en": "The digital yuan is written into law, taking effect from April",
+  "paragraphs": [
+    {
+      "zh": "去年12月31日，全国人大常委会通过了一个决定，修改了中国人民银行法。修改以后的法律从今年4月1日起生效。",
+      "en": "On December 31 last year, the Standing Committee of the National People's Congress passed a decision that amended the Law on the People's Bank of China. The amended law takes effect from April 1 this year."
+    },
+    {
+      "zh": "新法律明确规定，人民币有两种形式：一种是实物，比如纸币和硬币；另一种是数字的。这样，数字人民币就有了法律地位。在中国国内，如果有人用人民币付款，任何单位和个人都不能拒收。",
+      "en": "The new law clearly states that the renminbi has two forms: one is physical, such as banknotes and coins; the other is digital. In this way, the digital yuan now has legal status. Inside China, if someone pays in renminbi, no organisation or individual may refuse to accept it."
+    },
+    {
+      "zh": "数字人民币是中国人民银行发行的钱，和现金一样，都是国家的法定货币。人们可以在手机里开一个数字钱包，买东西的时候用它付款。",
+      "en": "The digital yuan is money issued by the People's Bank of China. Like cash, it is the country's legal tender. People can open a digital wallet on their phone and use it to pay when they buy things."
+    },
+    {
+      "zh": "新法律也提到了支付公司。中国人民银行负责监管非银行支付机构和清算机构。如果没有得到批准，就不能自己办支付机构，违反规定的会被取缔。另外，金融科技的相关工作也由中国人民银行负责。",
+      "en": "The new law also mentions payment companies. The People's Bank of China is responsible for supervising non-bank payment institutions and clearing institutions. Without approval, nobody may set up their own payment institution, and those that break the rule will be shut down. In addition, the People's Bank of China is also responsible for work related to fintech."
+    }
+  ],
+  "source": {
+    "name": "移动支付网",
+    "name_en": "Mpaypass (China Mobile Payment Network)",
+    "url": "https://www.mpaypass.com.cn/news/202701/01104015.html"
+  },
+  "vocab": [
+    {
+      "hanzi": "数字人民币",
+      "pinyin": "shùzì rénmínbì",
+      "en": "digital yuan; e-CNY",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "写进",
+      "pinyin": "xiějìn",
+      "en": "to write into",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "生效",
+      "pinyin": "shēngxiào",
+      "en": "to take effect",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "人大常委会",
+      "pinyin": "Réndà Chángwěihuì",
+      "en": "Standing Committee of the National People's Congress",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "修改",
+      "pinyin": "xiūgǎi",
+      "en": "to revise; to amend",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "起",
+      "pinyin": "qǐ",
+      "en": "starting from (a time)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "明确",
+      "pinyin": "míngquè",
+      "en": "clearly; to make clear",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "en": "renminbi; Chinese money",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "形式",
+      "pinyin": "xíngshì",
+      "en": "form",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "实物",
+      "pinyin": "shíwù",
+      "en": "physical object; real thing",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "纸币",
+      "pinyin": "zhǐbì",
+      "en": "paper money; banknote",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "硬币",
+      "pinyin": "yìngbì",
+      "en": "coin",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "地位",
+      "pinyin": "dìwèi",
+      "en": "status; position",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "国内",
+      "pinyin": "guónèi",
+      "en": "domestic; in the country",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "付款",
+      "pinyin": "fùkuǎn",
+      "en": "to pay; payment",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "单位",
+      "pinyin": "dānwèi",
+      "en": "unit; organisation",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "en": "individual; personal",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "拒收",
+      "pinyin": "jùshōu",
+      "en": "to refuse to accept",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "发行",
+      "pinyin": "fāxíng",
+      "en": "to issue",
+      "hsk": "HSK 6"
+    },
+    {
+      "hanzi": "法定货币",
+      "pinyin": "fǎdìng huòbì",
+      "en": "legal tender",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "钱包",
+      "pinyin": "qiánbāo",
+      "en": "wallet",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "提到",
+      "pinyin": "tídào",
+      "en": "to mention",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "en": "payment; to pay",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "en": "regulation; to supervise",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "非银行支付机构",
+      "pinyin": "fēi yínháng zhīfù jīgòu",
+      "en": "non-bank payment institution",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "清算机构",
+      "pinyin": "qīngsuàn jīgòu",
+      "en": "clearing institution",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "批准",
+      "pinyin": "pīzhǔn",
+      "en": "to approve",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "支付机构",
+      "pinyin": "zhīfù jīgòu",
+      "en": "payment institution (a non-bank payment company)",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "违反",
+      "pinyin": "wéifǎn",
+      "en": "to violate; to break (rules)",
+      "hsk": "HSK 5"
+    },
+    {
+      "hanzi": "取缔",
+      "pinyin": "qǔdì",
+      "en": "to shut down; to ban (something illegal)",
+      "hsk": "HSK 7–9"
+    },
+    {
+      "hanzi": "金融科技",
+      "pinyin": "jīnróng kējì",
+      "en": "fintech; financial technology",
+      "hsk": "超纲"
+    },
+    {
+      "hanzi": "相关",
+      "pinyin": "xiāngguān",
+      "en": "related",
+      "hsk": "HSK 5"
+    }
+  ],
+  "glossary": [
+    {
+      "w": "了",
+      "py": "le",
+      "en": "(shows a completed action or a change)"
+    },
+    {
+      "w": "法律",
+      "py": "fǎlǜ",
+      "en": "law"
+    },
+    {
+      "w": "今年",
+      "py": "jīnnián",
+      "en": "this year"
+    },
+    {
+      "w": "月",
+      "py": "yuè",
+      "en": "month"
+    },
+    {
+      "w": "开始",
+      "py": "kāishǐ",
+      "en": "to start"
+    },
+    {
+      "w": "去年",
+      "py": "qùnián",
+      "en": "last year"
+    },
+    {
+      "w": "12月",
+      "py": "shí'èr yuè",
+      "en": "December"
+    },
+    {
+      "w": "日",
+      "py": "rì",
+      "en": "day (of the month)"
+    },
+    {
+      "w": "全国",
+      "py": "quánguó",
+      "en": "the whole country"
+    },
+    {
+      "w": "通过",
+      "py": "tōngguò",
+      "en": "to pass (a law or decision)"
+    },
+    {
+      "w": "一",
+      "py": "yī",
+      "en": "one; a"
+    },
+    {
+      "w": "个",
+      "py": "gè",
+      "en": "(general measure word)"
+    },
+    {
+      "w": "决定",
+      "py": "juédìng",
+      "en": "to decide; decision"
+    },
+    {
+      "w": "中国人民银行法",
+      "py": "Zhōngguó Rénmín Yínháng Fǎ",
+      "en": "Law on the People's Bank of China"
+    },
+    {
+      "w": "以后",
+      "py": "yǐhòu",
+      "en": "after; later"
+    },
+    {
+      "w": "的",
+      "py": "de",
+      "en": "(links a description to a noun)"
+    },
+    {
+      "w": "从",
+      "py": "cóng",
+      "en": "from"
+    },
+    {
+      "w": "新",
+      "py": "xīn",
+      "en": "new"
+    },
+    {
+      "w": "规定",
+      "py": "guīdìng",
+      "en": "to state (in a rule); rule"
+    },
+    {
+      "w": "有",
+      "py": "yǒu",
+      "en": "to have; there is"
+    },
+    {
+      "w": "两种",
+      "py": "liǎng zhǒng",
+      "en": "two kinds"
+    },
+    {
+      "w": "种",
+      "py": "zhǒng",
+      "en": "kind; type"
+    },
+    {
+      "w": "是",
+      "py": "shì",
+      "en": "to be"
+    },
+    {
+      "w": "比如",
+      "py": "bǐrú",
+      "en": "for example"
+    },
+    {
+      "w": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "w": "另",
+      "py": "lìng",
+      "en": "the other; another"
+    },
+    {
+      "w": "数字",
+      "py": "shùzì",
+      "en": "digital; number"
+    },
+    {
+      "w": "这样",
+      "py": "zhèyàng",
+      "en": "like this; such"
+    },
+    {
+      "w": "就",
+      "py": "jiù",
+      "en": "then"
+    },
+    {
+      "w": "在",
+      "py": "zài",
+      "en": "in; at; on"
+    },
+    {
+      "w": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "w": "如果",
+      "py": "rúguǒ",
+      "en": "if"
+    },
+    {
+      "w": "有人",
+      "py": "yǒu rén",
+      "en": "someone"
+    },
+    {
+      "w": "用",
+      "py": "yòng",
+      "en": "to use"
+    },
+    {
+      "w": "任何",
+      "py": "rènhé",
+      "en": "any"
+    },
+    {
+      "w": "都",
+      "py": "dōu",
+      "en": "all; both"
+    },
+    {
+      "w": "不能",
+      "py": "bù néng",
+      "en": "cannot"
+    },
+    {
+      "w": "中国人民银行",
+      "py": "Zhōngguó Rénmín Yínháng",
+      "en": "People's Bank of China (the central bank)"
+    },
+    {
+      "w": "钱",
+      "py": "qián",
+      "en": "money"
+    },
+    {
+      "w": "现金",
+      "py": "xiànjīn",
+      "en": "cash"
+    },
+    {
+      "w": "一样",
+      "py": "yíyàng",
+      "en": "the same"
+    },
+    {
+      "w": "国家",
+      "py": "guójiā",
+      "en": "country; state"
+    },
+    {
+      "w": "人们",
+      "py": "rénmen",
+      "en": "people"
+    },
+    {
+      "w": "可以",
+      "py": "kěyǐ",
+      "en": "can; may"
+    },
+    {
+      "w": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "w": "里",
+      "py": "li",
+      "en": "in; inside"
+    },
+    {
+      "w": "开",
+      "py": "kāi",
+      "en": "to open"
+    },
+    {
+      "w": "买",
+      "py": "mǎi",
+      "en": "to buy"
+    },
+    {
+      "w": "东西",
+      "py": "dōngxi",
+      "en": "things"
+    },
+    {
+      "w": "时候",
+      "py": "shíhou",
+      "en": "time; when"
+    },
+    {
+      "w": "它",
+      "py": "tā",
+      "en": "it"
+    },
+    {
+      "w": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "w": "公司",
+      "py": "gōngsī",
+      "en": "company"
+    },
+    {
+      "w": "负责",
+      "py": "fùzé",
+      "en": "to be responsible for"
+    },
+    {
+      "w": "没有",
+      "py": "méiyǒu",
+      "en": "not have; no"
+    },
+    {
+      "w": "得到",
+      "py": "dédào",
+      "en": "to get"
+    },
+    {
+      "w": "自己",
+      "py": "zìjǐ",
+      "en": "oneself; one's own"
+    },
+    {
+      "w": "办",
+      "py": "bàn",
+      "en": "to set up; to run"
+    },
+    {
+      "w": "会",
+      "py": "huì",
+      "en": "will"
+    },
+    {
+      "w": "被",
+      "py": "bèi",
+      "en": "(shows the passive: by)"
+    },
+    {
+      "w": "另外",
+      "py": "lìngwài",
+      "en": "in addition"
+    },
+    {
+      "w": "工作",
+      "py": "gōngzuò",
+      "en": "work; job"
+    },
+    {
+      "w": "由",
+      "py": "yóu",
+      "en": "by (someone); to be done by"
+    }
+  ],
+  "featured": [
+    {
+      "hanzi": "数字人民币",
+      "pinyin": "shùzì rénmínbì",
+      "pos": "noun",
+      "en": "digital yuan; e-CNY",
+      "note": "The digital form of China's money, issued by the central bank. Common pairs: 数字人民币钱包 (e-CNY wallet), 用数字人民币付款 (pay with e-CNY).",
+      "examples": [
+        {
+          "zh": "新法律写明了数字人民币的地位。",
+          "py": "Xīn fǎlǜ xiěmíng le shùzì rénmínbì de dìwèi.",
+          "en": "The new law states the status of the digital yuan."
+        },
+        {
+          "zh": "我昨天在超市用数字人民币买了水果。",
+          "py": "Wǒ zuótiān zài chāoshì yòng shùzì rénmínbì mǎi le shuǐguǒ.",
+          "en": "Yesterday I bought fruit at the supermarket with digital yuan."
+        },
+        {
+          "zh": "这张表格写着每天有多少人用数字人民币付款。",
+          "py": "Zhè zhāng biǎogé xiězhe měi tiān yǒu duōshao rén yòng shùzì rénmínbì fùkuǎn.",
+          "en": "This table shows how many people pay with digital yuan each day."
+        }
+      ]
+    },
+    {
+      "hanzi": "支付机构",
+      "pinyin": "zhīfù jīgòu",
+      "pos": "noun",
+      "en": "payment institution",
+      "note": "A company with a licence to handle payments; it is not a bank. Common pairs: 非银行支付机构 (non-bank payment institution), 监管支付机构 (supervise payment institutions).",
+      "examples": [
+        {
+          "zh": "央行每年都会检查支付机构。",
+          "py": "Yāngháng měi nián dōu huì jiǎnchá zhīfù jīgòu.",
+          "en": "The central bank checks payment institutions every year."
+        },
+        {
+          "zh": "我们公司打算跟一家支付机构合作。",
+          "py": "Wǒmen gōngsī dǎsuàn gēn yì jiā zhīfù jīgòu hézuò.",
+          "en": "Our company plans to work with a payment institution."
+        },
+        {
+          "zh": "我忘了密码，只好给支付机构打电话。",
+          "py": "Wǒ wàng le mìmǎ, zhǐhǎo gěi zhīfù jīgòu dǎ diànhuà.",
+          "en": "I forgot my password, so I had to call the payment institution."
+        }
+      ]
+    }
+  ]
+}
